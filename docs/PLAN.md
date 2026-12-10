@@ -1,0 +1,104 @@
+# Plan de trabajo — Explorador de Marte (nombre provisional)
+
+> Complementa a [ARCHITECTURE.md](./ARCHITECTURE.md). Fecha de creación: 2026-12-10.
+> La fecha límite de la competencia no se conoce todavía (D6). Las fases están ordenadas por
+> prioridad: **si el tiempo se acaba, se corta desde abajo y lo anterior sigue siendo presentable.**
+
+## Objetivo
+
+Un sitio visualmente memorable, minimalista y con color, que use datos reales de NASA y que tenga
+al menos una interacción que no se vea en otros proyectos ("Tu día en Marte").
+
+## Criterio de éxito (para jurado y demo)
+
+1. Primera impresión fuerte en los primeros 5 segundos (hero, tipografía, resplandor).
+2. Datos reales y vivos: la galería muestra fotos del sol más reciente.
+3. Una interacción memorable (`/my-sol`).
+4. Funciona el día de la demo aunque NASA falle (modo respaldo).
+5. Rápido, accesible y responsive.
+
+## Fases
+
+### Fase 0 — Preparación (media jornada)
+- [ ] Leer la doc de Next 16.5 (confirmado: `next/cache` exporta `cacheLife` y `cacheTag` estables) sobre `"use cache"`, `cacheLife`, `cacheTag`, Route Handlers.
+- [x] Resolver la sintaxis de filtros del feed (sol, cámara) y comprobar CORS. Anotar el resultado
+      en `ARCHITECTURE.md` §3. → `&sol=N` funciona; cámara se filtra en servidor; CORS abierto.
+- [x] Verificar la fórmula del sol → era incorrecta; corregida en `ARCHITECTURE.md` §9.
+- [ ] Definir nombre, tagline e idioma (D5, D7) y conseguir los criterios de la competencia (D6).
+- [x] Limpiar el contenido de `page.tsx` y `layout.tsx` (metadata, `lang`).
+- [ ] Borrar `public/*.svg` (sin uso; pendiente de hacer a mano).
+- [x] Configurar `images.remotePatterns` en `next.config.ts`.
+
+**Hecho cuando:** `pnpm build` pasa con una página vacía y las imágenes de NASA cargan con `next/image`.
+
+### Fase 1 — Cimientos visuales (1 jornada)
+- [x] Tokens de color, tipografía y espaciado en `globals.css` (`@theme`).
+- [x] Componentes base: `Section`, `Button`, `Chip`, `GlowBackground` (manchas + grano).
+- [x] Layout global: cabecera mínima, pie con créditos de NASA.
+- [x] Portada con hero estático (título grande + resplandor + una imagen real).
+
+Código escrito 2026-12-10; falta verlo en `npm run dev`.
+
+**Hecho cuando:** la portada ya se ve "terminada" en móvil y escritorio, aunque aún sin datos vivos.
+
+### Fase 2 — Capa de datos (1 jornada)
+- [ ] `lib/nasa/types.ts` y `lib/mars/rovers.ts` (datos estáticos de misiones).
+- [ ] `lib/nasa/mars-feed.ts`: fetch, timeout, reintento y normalización a `MarsPhoto`. Dos formas
+      de respuesta: listado general (`total_results`) y por sol (`&sol=N`, `num_images`).
+- [ ] `lib/nasa/image-library.ts` con consultas curadas.
+- [ ] `scripts/make-snapshot.mjs` + `data/snapshot/*.json` + `lib/nasa/fallback.ts`.
+- [ ] `api/health/route.ts`.
+- [ ] Tests unitarios de los normalizadores con respuestas guardadas como fixtures.
+
+**Hecho cuando:** con la red cortada (o NASA simulada caída) las funciones devuelven el snapshot
+con `origin: "snapshot"`.
+
+### Fase 3 — Galería (1–1,5 jornadas)  ← **MVP termina aquí**
+- [ ] `/gallery` con filtros por rover, cámara y sol (en la URL vía `searchParams`).
+- [ ] `PhotoGrid` con esqueleto de carga (`<Suspense>`) y "cargar más" vía `/api/photos`.
+- [ ] Lightbox con teclado, crédito, sol, cámara y enlace a la imagen completa.
+- [ ] La portada pasa a mostrar "Última foto desde Marte" (sol más reciente).
+
+**Hecho cuando:** un usuario puede abrir `/gallery`, filtrar y ver una foto ampliada con su crédito.
+
+### Fase 4 — "Tu día en Marte" (1 jornada)  ← **el diferenciador**
+- [ ] `lib/mars/sol.ts` con tests (casos: fecha previa al aterrizaje, hoy, sol sin fotos, cambio de
+      sol dentro del mismo día). Usar Mars Sol Date + longitud, ver `ARCHITECTURE.md` §9.
+- [ ] `/my-sol`: selector de fecha, resultado por rover, estados vacíos amables.
+- [ ] Tarjeta compartible (opcional): imagen + "Tu cumpleaños fue el sol N en Marte".
+
+**Hecho cuando:** ingresar 2026-12-10 devuelve sol 2064 (Perseverance) y 5099 (Curiosity).
+
+### Fase 5 — Misiones y narrativa (1 jornada)
+- [ ] `/missions`: línea de tiempo (Viking → Spirit/Opportunity → Curiosity → Perseverance).
+- [ ] `/missions/[rover]`: ficha, fechas, instrumentos, fotos destacadas de la Image Library.
+- [ ] `/about`: fuentes, licencias, cómo se construyó.
+
+### Fase 6 — Pulido y entrega (1 jornada)
+- [ ] Animaciones sutiles + `prefers-reduced-motion`.
+- [ ] Revisión de accesibilidad y de rendimiento (Lighthouse en móvil).
+- [ ] Metadata, Open Graph, favicon, textos finales.
+- [ ] Despliegue en Vercel y prueba con la red de NASA bloqueada.
+- [ ] Guion de demo de 2–3 minutos y capturas.
+
+## Riesgos y mitigación
+
+| Riesgo | Prob. | Impacto | Mitigación |
+|---|---|---|---|
+| NASA no responde el día de la demo | Media (ya hubo 404 y 503) | Alto | Snapshot + `/api/health` + probar antes |
+| Filtros del feed no documentados | Alta | Medio | Filtrar en servidor; Fase 0 lo resuelve |
+| Next 16 cambia APIs de caché | Media | Medio | Leer la doc en Fase 0; aislar en `lib/nasa` |
+| Imágenes pesadas = sitio lento | Media | Medio | Variantes `small/medium`, `sizes`, lazy |
+| Exceso de alcance | Alta | Alto | Cortar desde la Fase 5/6 hacia arriba |
+| Aspecto genérico "de IA" | Media | Alto | Un solo adorno (resplandor), tipografía grande, revisar contra referencias |
+
+## Referencias visuales ya recopiladas
+
+Monopo Saigon (color en movimiento sobre oscuro), Lumen Atlas (superficies casi negras con
+degradado), guías de aurora gradient (2–4 manchas + grano), y el minimalismo monocromo de Grok como
+base. Ver la conversación original; al elegir nombre y paleta final, guardar aquí los enlaces
+definitivos.
+
+## Siguiente paso inmediato
+
+Ejecutar la **Fase 0**. Antes de empezar, confirmar D4–D7 de `ARCHITECTURE.md` §13.
