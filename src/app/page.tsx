@@ -1,4 +1,3 @@
-import Image from "next/image";
 import { Suspense } from "react";
 import { EarthIndexRow, EarthPreview } from "@/components/sky/EarthPanels";
 import { EventsIndexRow, EventsPreview } from "@/components/sky/EventsPanels";
@@ -7,16 +6,6 @@ import { IndexRow, RoverSols } from "@/components/sky/TodayIndex";
 import { ButtonLink } from "@/components/ui/Button";
 import { Loading } from "@/components/ui/Unavailable";
 import { Section } from "@/components/ui/Section";
-
-// Foto fija de la portada (Image Library). En la Fase 3 se suma "Última foto desde Marte" en vivo.
-const heroPhoto = {
-  src: "https://images-assets.nasa.gov/image/PIA24921/PIA24921~large.jpg",
-  width: 1920,
-  height: 538,
-  alt: "Panorámica del antiguo delta del cráter Jezero, con rocas en primer plano, tomada por la cámara Mastcam-Z de Perseverance",
-  credit: "NASA/JPL-Caltech/ASU/MSSS",
-  caption: "Delta del cráter Jezero · Perseverance · Mastcam-Z",
-};
 
 function PendingRow({ term }: { term: string }) {
   return <IndexRow href="#" term={term} value="consultando…" />;
@@ -62,24 +51,6 @@ export default function Home() {
             </Suspense>
           </ul>
         </aside>
-      </section>
-
-      <section className="mx-auto w-full max-w-page px-6 sm:px-10">
-        <figure>
-          <Image
-            src={heroPhoto.src}
-            width={heroPhoto.width}
-            height={heroPhoto.height}
-            alt={heroPhoto.alt}
-            sizes="(min-width: 80rem) 80rem, 100vw"
-            preload
-            className="h-auto w-full"
-          />
-          <figcaption className="mt-3 flex flex-col gap-1 sm:flex-row sm:justify-between">
-            <span className="label text-sand">Fig. 01 · {heroPhoto.caption}</span>
-            <span className="label">Crédito: {heroPhoto.credit}</span>
-          </figcaption>
-        </figure>
       </section>
 
       <Section index="02" eyebrow="Tierra · EPIC" title="Nuestro planeta, desde un millón y medio de km">
