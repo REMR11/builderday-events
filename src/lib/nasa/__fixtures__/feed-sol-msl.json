@@ -1,0 +1,59 @@
+{
+  "sol": 5000,
+  "images": [
+    {
+      "sol": 5000,
+      "image_files": {
+        "medium": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05000/opgs/edr/ccam/CR0_841360657EDR_F1241978CCAM03999M_-br.jpg",
+        "small": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05000/opgs/edr/ccam/CR0_841360657EDR_F1241978CCAM03999M_-thm.jpg",
+        "full_res": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05000/opgs/edr/ccam/CR0_841360657EDR_F1241978CCAM03999M_.JPG",
+        "large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05000/opgs/edr/ccam/CR0_841360657EDR_F1241978CCAM03999M_-br2.jpg"
+      },
+      "imageid": "CR0_841360657EDR_F1241978CCAM03999M_",
+      "camera": {
+        "instrument": "CHEMCAM_RMI",
+        "filter_name": "UNK"
+      },
+      "caption": "NASA's Mars Curiosity rover acquired this image using its onboard Chemistry & Camera (ChemCam). \n\nThis image was acquired on Aug. 30, 2026 (Sol 5000) at the local mean solar time of 11:23:49.",
+      "sample_type": "full",
+      "date_taken_mars": "Sol-05000M11:23:49.436",
+      "credit": "NASA/JPL-Caltech/LANL",
+      "date_taken_utc": "2026-08-30T12:29:37.38683",
+      "json_link": "https://mars.nasa.gov/rss/api/?feed=raw_images&category=msl&feedtype=json&id=CR0_841360657EDR_F1241978CCAM03999M_",
+      "link": "https://mars.nasa.gov/msl/multimedia/raw-images/CR0_841360657EDR_F1241978CCAM03999M_",
+      "drive": "",
+      "title": "Mars Curiosity Sol 5000: Chemistry & Camera (ChemCam)",
+      "site": "",
+      "date_received": "2026-09-02T23:03:11Z"
+    },
+    {
+      "sol": 5000,
+      "image_files": {
+        "medium": "https://mars.nasa.gov/msl-raw-images/msss/05000/mhli/5000MH0001220001803862C00_DXXX-br.jpg",
+        "small": "https://mars.nasa.gov/msl-raw-images/msss/05000/mhli/5000MH0001220001803862C00_DXXX-thm.jpg",
+        "full_res": "https://mars.nasa.gov/msl-raw-images/msss/05000/mhli/5000MH0001220001803862C00_DXXX.jpg",
+        "large": "https://mars.nasa.gov/msl-raw-images/msss/05000/mhli/5000MH0001220001803862C00_DXXX-br2.jpg"
+      },
+      "imageid": "5000MH0001220001803862C00_DXXX",
+      "camera": {
+        "instrument": "MAHLI",
+        "filter_name": "focus_motor_count:14054;vis1:off;vis2:off;uv:off;product_category:image"
+      },
+      "caption": "NASA's Mars Curiosity rover acquired this image using its onboard Mars Hand Lens Imager (MAHLI). \n\nThis image was acquired on Aug. 30, 2026 (Sol 5000).",
+      "sample_type": "subframe",
+      "date_taken_mars": "UNK",
+      "credit": "NASA/JPL-Caltech/MSSS",
+      "date_taken_utc": "2026-08-30T15:09:29",
+      "json_link": "https://mars.nasa.gov/rss/api/?feed=raw_images&category=msl&feedtype=json&id=5000MH0001220001803862C00_DXXX",
+      "link": "https://mars.nasa.gov/msl/multimedia/raw-images/5000MH0001220001803862C00_DXXX",
+      "drive": "",
+      "title": "Mars Curiosity Sol 5000: Mars Hand Lens Imager (MAHLI)",
+      "site": "",
+      "date_received": "2026-09-02T12:30:23Z"
+    }
+  ],
+  "num_images": 479,
+  "type": "msl-images-1.1",
+  "most_recent": "2026-08-30T15:09:29",
+  "mission": "msl"
+}

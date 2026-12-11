@@ -1,0 +1,1848 @@
+{
+  "generatedAt": "2026-12-11T00:29:50.349Z",
+  "rovers": {
+    "perseverance": {
+      "latestSol": 2064,
+      "recentSols": [
+        2064,
+        2063,
+        2062,
+        2061,
+        2060,
+        2059,
+        2058,
+        2057
+      ],
+      "photos": [
+        {
+          "id": "SI3_2064_0850201241_457ECM_N0930254SRLC08061_0000LMJ",
+          "rover": "perseverance",
+          "sol": 2064,
+          "camera": "SHERLOC_WATSON",
+          "takenAt": "2026-12-10T19:26:31.035Z",
+          "title": "Mars Perseverance Sol 2064: WATSON Camera",
+          "caption": "NASA's Mars Perseverance rover acquired this image using its SHERLOC WATSON camera, located on the turret at the end of the rover's robotic arm.\n\nThis image was acquired on Dec. 10, 2026 (Sol 2064) at the local mean solar time of 20:39:45.",
+          "credit": "NASA/JPL-Caltech",
+          "sources": {
+            "small": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/shrlc/SI3_2064_0850201241_457ECM_N0930254SRLC08061_0000LMJ01_320.jpg",
+            "medium": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/shrlc/SI3_2064_0850201241_457ECM_N0930254SRLC08061_0000LMJ01_800.jpg",
+            "large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/shrlc/SI3_2064_0850201241_457ECM_N0930254SRLC08061_0000LMJ01_1200.jpg",
+            "full": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/shrlc/SI3_2064_0850201241_457ECM_N0930254SRLC08061_0000LMJ01.png"
+          },
+          "link": "https://mars.nasa.gov/mars2020/multimedia/raw-images/SI3_2064_0850201241_457ECM_N0930254SRLC08061_0000LMJ",
+          "origin": "snapshot"
+        },
+        {
+          "id": "SIF_2064_0850201241_457EBY_N0930254SRLC08061_0000LMJ",
+          "rover": "perseverance",
+          "sol": 2064,
+          "camera": "SHERLOC_WATSON",
+          "takenAt": "2026-12-10T19:26:31.035Z",
+          "title": "Mars Perseverance Sol 2064: WATSON Camera",
+          "caption": "NASA's Mars Perseverance rover acquired this image using its SHERLOC WATSON camera, located on the turret at the end of the rover's robotic arm.\n\nThis image was acquired on Dec. 10, 2026 (Sol 2064) at the local mean solar time of 20:39:45.",
+          "credit": "NASA/JPL-Caltech",
+          "sources": {
+            "small": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/shrlc/SIF_2064_0850201241_457EBY_N0930254SRLC08061_0000LMJ01_320.jpg",
+            "medium": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/shrlc/SIF_2064_0850201241_457EBY_N0930254SRLC08061_0000LMJ01_800.jpg",
+            "large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/shrlc/SIF_2064_0850201241_457EBY_N0930254SRLC08061_0000LMJ01_1200.jpg",
+            "full": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/shrlc/SIF_2064_0850201241_457EBY_N0930254SRLC08061_0000LMJ01.png"
+          },
+          "link": "https://mars.nasa.gov/mars2020/multimedia/raw-images/SIF_2064_0850201241_457EBY_N0930254SRLC08061_0000LMJ",
+          "origin": "snapshot"
+        },
+        {
+          "id": "SI1_2064_0850174668_933ECM_N0930254SRLC08069_000025J",
+          "rover": "perseverance",
+          "sol": 2064,
+          "camera": "SHERLOC_WATSON",
+          "takenAt": "2026-12-10T12:03:36.819Z",
+          "title": "Mars Perseverance Sol 2064: WATSON Camera",
+          "caption": "NASA's Mars Perseverance rover acquired this image using its SHERLOC WATSON camera, located on the turret at the end of the rover's robotic arm.\n\nThis image was acquired on Dec. 10, 2026 (Sol 2064) at the local mean solar time of 13:28:43.",
+          "credit": "NASA/JPL-Caltech",
+          "sources": {
+            "small": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/shrlc/SI1_2064_0850174668_933ECM_N0930254SRLC08069_000025J01_320.jpg",
+            "medium": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/shrlc/SI1_2064_0850174668_933ECM_N0930254SRLC08069_000025J01_800.jpg",
+            "large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/shrlc/SI1_2064_0850174668_933ECM_N0930254SRLC08069_000025J01_1200.jpg",
+            "full": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/shrlc/SI1_2064_0850174668_933ECM_N0930254SRLC08069_000025J01.png"
+          },
+          "link": "https://mars.nasa.gov/mars2020/multimedia/raw-images/SI1_2064_0850174668_933ECM_N0930254SRLC08069_000025J",
+          "origin": "snapshot"
+        },
+        {
+          "id": "SIF_2064_0850174493_425EBY_N0930254SRLC01037_0000LMJ",
+          "rover": "perseverance",
+          "sol": 2064,
+          "camera": "SHERLOC_WATSON",
+          "takenAt": "2026-12-10T12:00:41.810Z",
+          "title": "Mars Perseverance Sol 2064: WATSON Camera",
+          "caption": "NASA's Mars Perseverance rover acquired this image using its SHERLOC WATSON camera, located on the turret at the end of the rover's robotic arm.\n\nThis image was acquired on Dec. 10, 2026 (Sol 2064) at the local mean solar time of 13:25:53.",
+          "credit": "NASA/JPL-Caltech",
+          "sources": {
+            "small": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/shrlc/SIF_2064_0850174493_425EBY_N0930254SRLC01037_0000LMJ01_320.jpg",
+            "medium": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/shrlc/SIF_2064_0850174493_425EBY_N0930254SRLC01037_0000LMJ01_800.jpg",
+            "large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/shrlc/SIF_2064_0850174493_425EBY_N0930254SRLC01037_0000LMJ01_1200.jpg",
+            "full": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/shrlc/SIF_2064_0850174493_425EBY_N0930254SRLC01037_0000LMJ01.png"
+          },
+          "link": "https://mars.nasa.gov/mars2020/multimedia/raw-images/SIF_2064_0850174493_425EBY_N0930254SRLC01037_0000LMJ",
+          "origin": "snapshot"
+        },
+        {
+          "id": "FLF_2064_0850173357_566ECM_N0930254FHAZ02008_08_090J",
+          "rover": "perseverance",
+          "sol": 2064,
+          "camera": "FRONT_HAZCAM_LEFT_A",
+          "takenAt": "2026-12-10T11:41:42.254Z",
+          "title": "Mars Perseverance Sol 2064: Front Left Hazard Avoidance Camera (Hazcam)",
+          "caption": "NASA's Mars Perseverance rover acquired this image of the area in front of it using its onboard Front Left Hazard Avoidance Camera A.\n\nThis image was acquired on Dec. 10, 2026 (Sol 2064) at the local mean solar time of 13:07:23.",
+          "credit": "NASA/JPL-Caltech",
+          "sources": {
+            "small": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/fcam/FLF_2064_0850173357_566ECM_N0930254FHAZ02008_08_090J01_320.jpg",
+            "medium": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/fcam/FLF_2064_0850173357_566ECM_N0930254FHAZ02008_08_090J01_800.jpg",
+            "large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/fcam/FLF_2064_0850173357_566ECM_N0930254FHAZ02008_08_090J01_1200.jpg",
+            "full": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/fcam/FLF_2064_0850173357_566ECM_N0930254FHAZ02008_08_090J01.png"
+          },
+          "link": "https://mars.nasa.gov/mars2020/multimedia/raw-images/FLF_2064_0850173357_566ECM_N0930254FHAZ02008_08_090J",
+          "origin": "snapshot"
+        },
+        {
+          "id": "FLF_2064_0850173357_566ECM_N0930254FHAZ02008_10_090J",
+          "rover": "perseverance",
+          "sol": 2064,
+          "camera": "FRONT_HAZCAM_LEFT_A",
+          "takenAt": "2026-12-10T11:41:42.254Z",
+          "title": "Mars Perseverance Sol 2064: Front Left Hazard Avoidance Camera (Hazcam)",
+          "caption": "NASA's Mars Perseverance rover acquired this image of the area in front of it using its onboard Front Left Hazard Avoidance Camera A.\n\nThis image was acquired on Dec. 10, 2026 (Sol 2064) at the local mean solar time of 13:07:23.",
+          "credit": "NASA/JPL-Caltech",
+          "sources": {
+            "small": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/fcam/FLF_2064_0850173357_566ECM_N0930254FHAZ02008_10_090J01_320.jpg",
+            "medium": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/fcam/FLF_2064_0850173357_566ECM_N0930254FHAZ02008_10_090J01_800.jpg",
+            "large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/fcam/FLF_2064_0850173357_566ECM_N0930254FHAZ02008_10_090J01_1200.jpg",
+            "full": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/fcam/FLF_2064_0850173357_566ECM_N0930254FHAZ02008_10_090J01.png"
+          },
+          "link": "https://mars.nasa.gov/mars2020/multimedia/raw-images/FLF_2064_0850173357_566ECM_N0930254FHAZ02008_10_090J",
+          "origin": "snapshot"
+        },
+        {
+          "id": "FLF_2064_0850173357_566ECM_N0930254FHAZ02008_11_090J",
+          "rover": "perseverance",
+          "sol": 2064,
+          "camera": "FRONT_HAZCAM_LEFT_A",
+          "takenAt": "2026-12-10T11:41:42.254Z",
+          "title": "Mars Perseverance Sol 2064: Front Left Hazard Avoidance Camera (Hazcam)",
+          "caption": "NASA's Mars Perseverance rover acquired this image of the area in front of it using its onboard Front Left Hazard Avoidance Camera A.\n\nThis image was acquired on Dec. 10, 2026 (Sol 2064) at the local mean solar time of 13:07:23.",
+          "credit": "NASA/JPL-Caltech",
+          "sources": {
+            "small": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/fcam/FLF_2064_0850173357_566ECM_N0930254FHAZ02008_11_090J01_320.jpg",
+            "medium": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/fcam/FLF_2064_0850173357_566ECM_N0930254FHAZ02008_11_090J01_800.jpg",
+            "large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/fcam/FLF_2064_0850173357_566ECM_N0930254FHAZ02008_11_090J01_1200.jpg",
+            "full": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/fcam/FLF_2064_0850173357_566ECM_N0930254FHAZ02008_11_090J01.png"
+          },
+          "link": "https://mars.nasa.gov/mars2020/multimedia/raw-images/FLF_2064_0850173357_566ECM_N0930254FHAZ02008_11_090J",
+          "origin": "snapshot"
+        },
+        {
+          "id": "FLF_2064_0850173357_566ECM_N0930254FHAZ02008_12_090J",
+          "rover": "perseverance",
+          "sol": 2064,
+          "camera": "FRONT_HAZCAM_LEFT_A",
+          "takenAt": "2026-12-10T11:41:42.254Z",
+          "title": "Mars Perseverance Sol 2064: Front Left Hazard Avoidance Camera (Hazcam)",
+          "caption": "NASA's Mars Perseverance rover acquired this image of the area in front of it using its onboard Front Left Hazard Avoidance Camera A.\n\nThis image was acquired on Dec. 10, 2026 (Sol 2064) at the local mean solar time of 13:07:23.",
+          "credit": "NASA/JPL-Caltech",
+          "sources": {
+            "small": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/fcam/FLF_2064_0850173357_566ECM_N0930254FHAZ02008_12_090J01_320.jpg",
+            "medium": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/fcam/FLF_2064_0850173357_566ECM_N0930254FHAZ02008_12_090J01_800.jpg",
+            "large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/fcam/FLF_2064_0850173357_566ECM_N0930254FHAZ02008_12_090J01_1200.jpg",
+            "full": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/fcam/FLF_2064_0850173357_566ECM_N0930254FHAZ02008_12_090J01.png"
+          },
+          "link": "https://mars.nasa.gov/mars2020/multimedia/raw-images/FLF_2064_0850173357_566ECM_N0930254FHAZ02008_12_090J",
+          "origin": "snapshot"
+        },
+        {
+          "id": "FRF_2064_0850173357_566ECM_N0930254FHAZ02008_02_090J",
+          "rover": "perseverance",
+          "sol": 2064,
+          "camera": "FRONT_HAZCAM_RIGHT_A",
+          "takenAt": "2026-12-10T11:41:42.193Z",
+          "title": "Mars Perseverance Sol 2064: Front Right Hazard Avoidance Camera (Hazcam)",
+          "caption": "NASA's Mars Perseverance rover acquired this image of the area in front of it using its onboard Front Right Hazard Avoidance Camera A.\n\nThis image was acquired on Dec. 10, 2026 (Sol 2064) at the local mean solar time of 13:07:23.",
+          "credit": "NASA/JPL-Caltech",
+          "sources": {
+            "small": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/fcam/FRF_2064_0850173357_566ECM_N0930254FHAZ02008_02_090J01_320.jpg",
+            "medium": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/fcam/FRF_2064_0850173357_566ECM_N0930254FHAZ02008_02_090J01_800.jpg",
+            "large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/fcam/FRF_2064_0850173357_566ECM_N0930254FHAZ02008_02_090J01_1200.jpg",
+            "full": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/fcam/FRF_2064_0850173357_566ECM_N0930254FHAZ02008_02_090J01.png"
+          },
+          "link": "https://mars.nasa.gov/mars2020/multimedia/raw-images/FRF_2064_0850173357_566ECM_N0930254FHAZ02008_02_090J",
+          "origin": "snapshot"
+        },
+        {
+          "id": "FRF_2064_0850173357_566ECM_N0930254FHAZ02008_03_090J",
+          "rover": "perseverance",
+          "sol": 2064,
+          "camera": "FRONT_HAZCAM_RIGHT_A",
+          "takenAt": "2026-12-10T11:41:42.193Z",
+          "title": "Mars Perseverance Sol 2064: Front Right Hazard Avoidance Camera (Hazcam)",
+          "caption": "NASA's Mars Perseverance rover acquired this image of the area in front of it using its onboard Front Right Hazard Avoidance Camera A.\n\nThis image was acquired on Dec. 10, 2026 (Sol 2064) at the local mean solar time of 13:07:23.",
+          "credit": "NASA/JPL-Caltech",
+          "sources": {
+            "small": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/fcam/FRF_2064_0850173357_566ECM_N0930254FHAZ02008_03_090J01_320.jpg",
+            "medium": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/fcam/FRF_2064_0850173357_566ECM_N0930254FHAZ02008_03_090J01_800.jpg",
+            "large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/fcam/FRF_2064_0850173357_566ECM_N0930254FHAZ02008_03_090J01_1200.jpg",
+            "full": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/fcam/FRF_2064_0850173357_566ECM_N0930254FHAZ02008_03_090J01.png"
+          },
+          "link": "https://mars.nasa.gov/mars2020/multimedia/raw-images/FRF_2064_0850173357_566ECM_N0930254FHAZ02008_03_090J",
+          "origin": "snapshot"
+        },
+        {
+          "id": "FRF_2064_0850173357_566ECM_N0930254FHAZ02008_10_090J",
+          "rover": "perseverance",
+          "sol": 2064,
+          "camera": "FRONT_HAZCAM_RIGHT_A",
+          "takenAt": "2026-12-10T11:41:42.193Z",
+          "title": "Mars Perseverance Sol 2064: Front Right Hazard Avoidance Camera (Hazcam)",
+          "caption": "NASA's Mars Perseverance rover acquired this image of the area in front of it using its onboard Front Right Hazard Avoidance Camera A.\n\nThis image was acquired on Dec. 10, 2026 (Sol 2064) at the local mean solar time of 13:07:23.",
+          "credit": "NASA/JPL-Caltech",
+          "sources": {
+            "small": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/fcam/FRF_2064_0850173357_566ECM_N0930254FHAZ02008_10_090J01_320.jpg",
+            "medium": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/fcam/FRF_2064_0850173357_566ECM_N0930254FHAZ02008_10_090J01_800.jpg",
+            "large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/fcam/FRF_2064_0850173357_566ECM_N0930254FHAZ02008_10_090J01_1200.jpg",
+            "full": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/fcam/FRF_2064_0850173357_566ECM_N0930254FHAZ02008_10_090J01.png"
+          },
+          "link": "https://mars.nasa.gov/mars2020/multimedia/raw-images/FRF_2064_0850173357_566ECM_N0930254FHAZ02008_10_090J",
+          "origin": "snapshot"
+        },
+        {
+          "id": "FRF_2064_0850173357_566ECM_N0930254FHAZ02008_11_090J",
+          "rover": "perseverance",
+          "sol": 2064,
+          "camera": "FRONT_HAZCAM_RIGHT_A",
+          "takenAt": "2026-12-10T11:41:42.193Z",
+          "title": "Mars Perseverance Sol 2064: Front Right Hazard Avoidance Camera (Hazcam)",
+          "caption": "NASA's Mars Perseverance rover acquired this image of the area in front of it using its onboard Front Right Hazard Avoidance Camera A.\n\nThis image was acquired on Dec. 10, 2026 (Sol 2064) at the local mean solar time of 13:07:23.",
+          "credit": "NASA/JPL-Caltech",
+          "sources": {
+            "small": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/fcam/FRF_2064_0850173357_566ECM_N0930254FHAZ02008_11_090J01_320.jpg",
+            "medium": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/fcam/FRF_2064_0850173357_566ECM_N0930254FHAZ02008_11_090J01_800.jpg",
+            "large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/fcam/FRF_2064_0850173357_566ECM_N0930254FHAZ02008_11_090J01_1200.jpg",
+            "full": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/fcam/FRF_2064_0850173357_566ECM_N0930254FHAZ02008_11_090J01.png"
+          },
+          "link": "https://mars.nasa.gov/mars2020/multimedia/raw-images/FRF_2064_0850173357_566ECM_N0930254FHAZ02008_11_090J",
+          "origin": "snapshot"
+        },
+        {
+          "id": "NLF_2064_0850173255_489ECM_N0930254NCAM00709_09_090J",
+          "rover": "perseverance",
+          "sol": 2064,
+          "camera": "NAVCAM_LEFT",
+          "takenAt": "2026-12-10T11:40:00.157Z",
+          "title": "Mars Perseverance Sol 2064: Left Navigation Camera (Navcam)",
+          "caption": "NASA's Mars Perseverance rover acquired this image using its onboard Left Navigation Camera (Navcam). The camera is located high on the rover's mast and aids in driving.\n\nThis image was acquired on Dec. 10, 2026 (Sol 2064) at the local mean solar time of 13:05:43.",
+          "credit": "NASA/JPL-Caltech",
+          "sources": {
+            "small": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/ncam/NLF_2064_0850173255_489ECM_N0930254NCAM00709_09_090J01_320.jpg",
+            "medium": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/ncam/NLF_2064_0850173255_489ECM_N0930254NCAM00709_09_090J01_800.jpg",
+            "large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/ncam/NLF_2064_0850173255_489ECM_N0930254NCAM00709_09_090J01_1200.jpg",
+            "full": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/ncam/NLF_2064_0850173255_489ECM_N0930254NCAM00709_09_090J01.png"
+          },
+          "link": "https://mars.nasa.gov/mars2020/multimedia/raw-images/NLF_2064_0850173255_489ECM_N0930254NCAM00709_09_090J",
+          "origin": "snapshot"
+        },
+        {
+          "id": "NLF_2064_0850173255_489ECM_N0930254NCAM00709_02_090J",
+          "rover": "perseverance",
+          "sol": 2064,
+          "camera": "NAVCAM_LEFT",
+          "takenAt": "2026-12-10T11:40:00.157Z",
+          "title": "Mars Perseverance Sol 2064: Left Navigation Camera (Navcam)",
+          "caption": "NASA's Mars Perseverance rover acquired this image using its onboard Left Navigation Camera (Navcam). The camera is located high on the rover's mast and aids in driving.\n\nThis image was acquired on Dec. 10, 2026 (Sol 2064) at the local mean solar time of 13:05:43.",
+          "credit": "NASA/JPL-Caltech",
+          "sources": {
+            "small": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/ncam/NLF_2064_0850173255_489ECM_N0930254NCAM00709_02_090J01_320.jpg",
+            "medium": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/ncam/NLF_2064_0850173255_489ECM_N0930254NCAM00709_02_090J01_800.jpg",
+            "large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/ncam/NLF_2064_0850173255_489ECM_N0930254NCAM00709_02_090J01_1200.jpg",
+            "full": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/ncam/NLF_2064_0850173255_489ECM_N0930254NCAM00709_02_090J01.png"
+          },
+          "link": "https://mars.nasa.gov/mars2020/multimedia/raw-images/NLF_2064_0850173255_489ECM_N0930254NCAM00709_02_090J",
+          "origin": "snapshot"
+        },
+        {
+          "id": "NLF_2064_0850173255_489ECM_N0930254NCAM00709_05_090J",
+          "rover": "perseverance",
+          "sol": 2064,
+          "camera": "NAVCAM_LEFT",
+          "takenAt": "2026-12-10T11:40:00.157Z",
+          "title": "Mars Perseverance Sol 2064: Left Navigation Camera (Navcam)",
+          "caption": "NASA's Mars Perseverance rover acquired this image using its onboard Left Navigation Camera (Navcam). The camera is located high on the rover's mast and aids in driving.\n\nThis image was acquired on Dec. 10, 2026 (Sol 2064) at the local mean solar time of 13:05:43.",
+          "credit": "NASA/JPL-Caltech",
+          "sources": {
+            "small": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/ncam/NLF_2064_0850173255_489ECM_N0930254NCAM00709_05_090J01_320.jpg",
+            "medium": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/ncam/NLF_2064_0850173255_489ECM_N0930254NCAM00709_05_090J01_800.jpg",
+            "large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/ncam/NLF_2064_0850173255_489ECM_N0930254NCAM00709_05_090J01_1200.jpg",
+            "full": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/ncam/NLF_2064_0850173255_489ECM_N0930254NCAM00709_05_090J01.png"
+          },
+          "link": "https://mars.nasa.gov/mars2020/multimedia/raw-images/NLF_2064_0850173255_489ECM_N0930254NCAM00709_05_090J",
+          "origin": "snapshot"
+        },
+        {
+          "id": "NLF_2064_0850173255_489ECM_N0930254NCAM00709_07_090J",
+          "rover": "perseverance",
+          "sol": 2064,
+          "camera": "NAVCAM_LEFT",
+          "takenAt": "2026-12-10T11:40:00.157Z",
+          "title": "Mars Perseverance Sol 2064: Left Navigation Camera (Navcam)",
+          "caption": "NASA's Mars Perseverance rover acquired this image using its onboard Left Navigation Camera (Navcam). The camera is located high on the rover's mast and aids in driving.\n\nThis image was acquired on Dec. 10, 2026 (Sol 2064) at the local mean solar time of 13:05:43.",
+          "credit": "NASA/JPL-Caltech",
+          "sources": {
+            "small": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/ncam/NLF_2064_0850173255_489ECM_N0930254NCAM00709_07_090J01_320.jpg",
+            "medium": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/ncam/NLF_2064_0850173255_489ECM_N0930254NCAM00709_07_090J01_800.jpg",
+            "large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/ncam/NLF_2064_0850173255_489ECM_N0930254NCAM00709_07_090J01_1200.jpg",
+            "full": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/ncam/NLF_2064_0850173255_489ECM_N0930254NCAM00709_07_090J01.png"
+          },
+          "link": "https://mars.nasa.gov/mars2020/multimedia/raw-images/NLF_2064_0850173255_489ECM_N0930254NCAM00709_07_090J",
+          "origin": "snapshot"
+        },
+        {
+          "id": "NRF_2064_0850173255_489ECM_N0930254NCAM00709_02_090J",
+          "rover": "perseverance",
+          "sol": 2064,
+          "camera": "NAVCAM_RIGHT",
+          "takenAt": "2026-12-10T11:40:00.101Z",
+          "title": "Mars Perseverance Sol 2064: Right Navigation Camera (Navcam)",
+          "caption": "NASA's Mars Perseverance rover acquired this image using its onboard Right Navigation Camera (Navcam). The camera is located high on the rover's mast and aids in driving.\n\nThis image was acquired on Dec. 10, 2026 (Sol 2064) at the local mean solar time of 13:05:43.",
+          "credit": "NASA/JPL-Caltech",
+          "sources": {
+            "small": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/ncam/NRF_2064_0850173255_489ECM_N0930254NCAM00709_02_090J01_320.jpg",
+            "medium": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/ncam/NRF_2064_0850173255_489ECM_N0930254NCAM00709_02_090J01_800.jpg",
+            "large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/ncam/NRF_2064_0850173255_489ECM_N0930254NCAM00709_02_090J01_1200.jpg",
+            "full": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/ncam/NRF_2064_0850173255_489ECM_N0930254NCAM00709_02_090J01.png"
+          },
+          "link": "https://mars.nasa.gov/mars2020/multimedia/raw-images/NRF_2064_0850173255_489ECM_N0930254NCAM00709_02_090J",
+          "origin": "snapshot"
+        },
+        {
+          "id": "NRF_2064_0850173255_489ECM_N0930254NCAM00709_03_090J",
+          "rover": "perseverance",
+          "sol": 2064,
+          "camera": "NAVCAM_RIGHT",
+          "takenAt": "2026-12-10T11:40:00.101Z",
+          "title": "Mars Perseverance Sol 2064: Right Navigation Camera (Navcam)",
+          "caption": "NASA's Mars Perseverance rover acquired this image using its onboard Right Navigation Camera (Navcam). The camera is located high on the rover's mast and aids in driving.\n\nThis image was acquired on Dec. 10, 2026 (Sol 2064) at the local mean solar time of 13:05:43.",
+          "credit": "NASA/JPL-Caltech",
+          "sources": {
+            "small": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/ncam/NRF_2064_0850173255_489ECM_N0930254NCAM00709_03_090J01_320.jpg",
+            "medium": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/ncam/NRF_2064_0850173255_489ECM_N0930254NCAM00709_03_090J01_800.jpg",
+            "large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/ncam/NRF_2064_0850173255_489ECM_N0930254NCAM00709_03_090J01_1200.jpg",
+            "full": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/ncam/NRF_2064_0850173255_489ECM_N0930254NCAM00709_03_090J01.png"
+          },
+          "link": "https://mars.nasa.gov/mars2020/multimedia/raw-images/NRF_2064_0850173255_489ECM_N0930254NCAM00709_03_090J",
+          "origin": "snapshot"
+        },
+        {
+          "id": "NRF_2064_0850173255_489ECM_N0930254NCAM00709_08_090J",
+          "rover": "perseverance",
+          "sol": 2064,
+          "camera": "NAVCAM_RIGHT",
+          "takenAt": "2026-12-10T11:40:00.101Z",
+          "title": "Mars Perseverance Sol 2064: Right Navigation Camera (Navcam)",
+          "caption": "NASA's Mars Perseverance rover acquired this image using its onboard Right Navigation Camera (Navcam). The camera is located high on the rover's mast and aids in driving.\n\nThis image was acquired on Dec. 10, 2026 (Sol 2064) at the local mean solar time of 13:05:43.",
+          "credit": "NASA/JPL-Caltech",
+          "sources": {
+            "small": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/ncam/NRF_2064_0850173255_489ECM_N0930254NCAM00709_08_090J01_320.jpg",
+            "medium": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/ncam/NRF_2064_0850173255_489ECM_N0930254NCAM00709_08_090J01_800.jpg",
+            "large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/ncam/NRF_2064_0850173255_489ECM_N0930254NCAM00709_08_090J01_1200.jpg",
+            "full": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/ncam/NRF_2064_0850173255_489ECM_N0930254NCAM00709_08_090J01.png"
+          },
+          "link": "https://mars.nasa.gov/mars2020/multimedia/raw-images/NRF_2064_0850173255_489ECM_N0930254NCAM00709_08_090J",
+          "origin": "snapshot"
+        },
+        {
+          "id": "NRF_2064_0850173255_489ECM_N0930254NCAM00709_09_090J",
+          "rover": "perseverance",
+          "sol": 2064,
+          "camera": "NAVCAM_RIGHT",
+          "takenAt": "2026-12-10T11:40:00.101Z",
+          "title": "Mars Perseverance Sol 2064: Right Navigation Camera (Navcam)",
+          "caption": "NASA's Mars Perseverance rover acquired this image using its onboard Right Navigation Camera (Navcam). The camera is located high on the rover's mast and aids in driving.\n\nThis image was acquired on Dec. 10, 2026 (Sol 2064) at the local mean solar time of 13:05:43.",
+          "credit": "NASA/JPL-Caltech",
+          "sources": {
+            "small": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/ncam/NRF_2064_0850173255_489ECM_N0930254NCAM00709_09_090J01_320.jpg",
+            "medium": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/ncam/NRF_2064_0850173255_489ECM_N0930254NCAM00709_09_090J01_800.jpg",
+            "large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/ncam/NRF_2064_0850173255_489ECM_N0930254NCAM00709_09_090J01_1200.jpg",
+            "full": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/ncam/NRF_2064_0850173255_489ECM_N0930254NCAM00709_09_090J01.png"
+          },
+          "link": "https://mars.nasa.gov/mars2020/multimedia/raw-images/NRF_2064_0850173255_489ECM_N0930254NCAM00709_09_090J",
+          "origin": "snapshot"
+        },
+        {
+          "id": "RLF_2063_0850083706_722ECM_N0930254RHAZ02420_01_295J",
+          "rover": "perseverance",
+          "sol": 2063,
+          "camera": "REAR_HAZCAM_LEFT",
+          "takenAt": "2026-12-09T10:47:32.050Z",
+          "title": "Mars Perseverance Sol 2063: Rear Left Hazard Avoidance Camera (Hazcam)",
+          "caption": "NASA's Mars Perseverance rover acquired this image of the area in back of it using its onboard Rear Left Hazard Avoidance Camera.\n\nThis image was acquired on Dec. 9, 2026 (Sol 2063) at the local mean solar time of 12:53:10.",
+          "credit": "NASA/JPL-Caltech",
+          "sources": {
+            "small": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02063/ids/edr/browse/rcam/RLF_2063_0850083706_722ECM_N0930254RHAZ02420_01_295J01_320.jpg",
+            "medium": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02063/ids/edr/browse/rcam/RLF_2063_0850083706_722ECM_N0930254RHAZ02420_01_295J01_800.jpg",
+            "large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02063/ids/edr/browse/rcam/RLF_2063_0850083706_722ECM_N0930254RHAZ02420_01_295J01_1200.jpg",
+            "full": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02063/ids/edr/browse/rcam/RLF_2063_0850083706_722ECM_N0930254RHAZ02420_01_295J01.png"
+          },
+          "link": "https://mars.nasa.gov/mars2020/multimedia/raw-images/RLF_2063_0850083706_722ECM_N0930254RHAZ02420_01_295J",
+          "origin": "snapshot"
+        },
+        {
+          "id": "RRF_2063_0850083706_722ECM_N0930254RHAZ02420_01_295J",
+          "rover": "perseverance",
+          "sol": 2063,
+          "camera": "REAR_HAZCAM_RIGHT",
+          "takenAt": "2026-12-09T10:47:31.646Z",
+          "title": "Mars Perseverance Sol 2063: Rear Right Hazard Avoidance Camera (Hazcam)",
+          "caption": "NASA's Mars Perseverance rover acquired this image of the area in back of it using its onboard Rear Right Hazard Avoidance Camera.\n\nThis image was acquired on Dec. 9, 2026 (Sol 2063) at the local mean solar time of 12:53:10.",
+          "credit": "NASA/JPL-Caltech",
+          "sources": {
+            "small": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02063/ids/edr/browse/rcam/RRF_2063_0850083706_722ECM_N0930254RHAZ02420_01_295J01_320.jpg",
+            "medium": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02063/ids/edr/browse/rcam/RRF_2063_0850083706_722ECM_N0930254RHAZ02420_01_295J01_800.jpg",
+            "large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02063/ids/edr/browse/rcam/RRF_2063_0850083706_722ECM_N0930254RHAZ02420_01_295J01_1200.jpg",
+            "full": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02063/ids/edr/browse/rcam/RRF_2063_0850083706_722ECM_N0930254RHAZ02420_01_295J01.png"
+          },
+          "link": "https://mars.nasa.gov/mars2020/multimedia/raw-images/RRF_2063_0850083706_722ECM_N0930254RHAZ02420_01_295J",
+          "origin": "snapshot"
+        }
+      ]
+    },
+    "curiosity": {
+      "latestSol": 5099,
+      "recentSols": [
+        5099,
+        5098,
+        5096
+      ],
+      "photos": [
+        {
+          "id": "RLB_850163422EDR_F1270726RHAZ00337M_",
+          "rover": "curiosity",
+          "sol": 5099,
+          "camera": "RHAZ_LEFT_B",
+          "takenAt": "2026-12-10T09:43:46.714Z",
+          "title": "Mars Curiosity Sol 5099: Rear Left Hazard Avoidance Camera (Rear Hazcam)",
+          "caption": "NASA's Mars Curiosity rover acquired this image using its onboard Rear Left Hazard Avoidance Camera (Rear Hazcam B).\n\nThis image was acquired on Dec. 10, 2026 (Sol 5099) at the local mean solar time of 15:12:32.",
+          "credit": "NASA/JPL-Caltech",
+          "sources": {
+            "small": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/rcam/RLB_850163422EDR_F1270726RHAZ00337M_-thm.jpg",
+            "medium": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/rcam/RLB_850163422EDR_F1270726RHAZ00337M_-br.jpg",
+            "large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/rcam/RLB_850163422EDR_F1270726RHAZ00337M_-br2.jpg",
+            "full": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/rcam/RLB_850163422EDR_F1270726RHAZ00337M_.JPG"
+          },
+          "link": "https://mars.nasa.gov/msl/multimedia/raw-images/RLB_850163422EDR_F1270726RHAZ00337M_",
+          "origin": "snapshot"
+        },
+        {
+          "id": "RRB_850163422EDR_F1270726RHAZ00337M_",
+          "rover": "curiosity",
+          "sol": 5099,
+          "camera": "RHAZ_RIGHT_B",
+          "takenAt": "2026-12-10T09:43:46.714Z",
+          "title": "Mars Curiosity Sol 5099: Rear Right Hazard Avoidance Camera (Rear Hazcam)",
+          "caption": "NASA's Mars Curiosity rover acquired this image using its onboard Rear Right Hazard Avoidance Camera (Rear Hazcam B).\n\nThis image was acquired on Dec. 10, 2026 (Sol 5099) at the local mean solar time of 15:12:32.",
+          "credit": "NASA/JPL-Caltech",
+          "sources": {
+            "small": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/rcam/RRB_850163422EDR_F1270726RHAZ00337M_-thm.jpg",
+            "medium": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/rcam/RRB_850163422EDR_F1270726RHAZ00337M_-br.jpg",
+            "large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/rcam/RRB_850163422EDR_F1270726RHAZ00337M_-br2.jpg",
+            "full": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/rcam/RRB_850163422EDR_F1270726RHAZ00337M_.JPG"
+          },
+          "link": "https://mars.nasa.gov/msl/multimedia/raw-images/RRB_850163422EDR_F1270726RHAZ00337M_",
+          "origin": "snapshot"
+        },
+        {
+          "id": "FLB_850163374EDR_F1270726FHAZ00337M_",
+          "rover": "curiosity",
+          "sol": 5099,
+          "camera": "FHAZ_LEFT_B",
+          "takenAt": "2026-12-10T09:42:58.804Z",
+          "title": "Mars Curiosity Sol 5099: Front Left Hazard Avoidance Camera (Front Hazcam)",
+          "caption": "NASA's Mars Curiosity rover acquired this image using its onboard Front Left Hazard Avoidance Camera (Front Hazcam B).\n\nThis image was acquired on Dec. 10, 2026 (Sol 5099) at the local mean solar time of 15:11:45.",
+          "credit": "NASA/JPL-Caltech",
+          "sources": {
+            "small": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/fcam/FLB_850163374EDR_F1270726FHAZ00337M_-thm.jpg",
+            "medium": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/fcam/FLB_850163374EDR_F1270726FHAZ00337M_-br.jpg",
+            "large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/fcam/FLB_850163374EDR_F1270726FHAZ00337M_-br2.jpg",
+            "full": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/fcam/FLB_850163374EDR_F1270726FHAZ00337M_.JPG"
+          },
+          "link": "https://mars.nasa.gov/msl/multimedia/raw-images/FLB_850163374EDR_F1270726FHAZ00337M_",
+          "origin": "snapshot"
+        },
+        {
+          "id": "FRB_850163374EDR_F1270726FHAZ00337M_",
+          "rover": "curiosity",
+          "sol": 5099,
+          "camera": "FHAZ_RIGHT_B",
+          "takenAt": "2026-12-10T09:42:58.804Z",
+          "title": "Mars Curiosity Sol 5099: Front Right Hazard Avoidance Camera (Front Hazcam)",
+          "caption": "NASA's Mars Curiosity rover acquired this image using its onboard Front Right Hazard Avoidance Camera (Front Hazcam B).\n\nThis image was acquired on Dec. 10, 2026 (Sol 5099) at the local mean solar time of 15:11:45.",
+          "credit": "NASA/JPL-Caltech",
+          "sources": {
+            "small": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/fcam/FRB_850163374EDR_F1270726FHAZ00337M_-thm.jpg",
+            "medium": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/fcam/FRB_850163374EDR_F1270726FHAZ00337M_-br.jpg",
+            "large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/fcam/FRB_850163374EDR_F1270726FHAZ00337M_-br2.jpg",
+            "full": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/fcam/FRB_850163374EDR_F1270726FHAZ00337M_.JPG"
+          },
+          "link": "https://mars.nasa.gov/msl/multimedia/raw-images/FRB_850163374EDR_F1270726FHAZ00337M_",
+          "origin": "snapshot"
+        },
+        {
+          "id": "NRB_850162602EDR_F1270726NCAM00200M_",
+          "rover": "curiosity",
+          "sol": 5099,
+          "camera": "NAV_RIGHT_B",
+          "takenAt": "2026-12-10T09:30:06.556Z",
+          "title": "Mars Curiosity Sol 5099: Right Navigation Camera (Navcam)",
+          "caption": "NASA's Mars Curiosity rover acquired this image using its onboard Right Navigation Camera (Navcam B).\n\nThis image was acquired on Dec. 10, 2026 (Sol 5099) at the local mean solar time of 14:59:14.",
+          "credit": "NASA/JPL-Caltech",
+          "sources": {
+            "small": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/ncam/NRB_850162602EDR_F1270726NCAM00200M_-thm.jpg",
+            "medium": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/ncam/NRB_850162602EDR_F1270726NCAM00200M_-br.jpg",
+            "large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/ncam/NRB_850162602EDR_F1270726NCAM00200M_-br2.jpg",
+            "full": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/ncam/NRB_850162602EDR_F1270726NCAM00200M_.JPG"
+          },
+          "link": "https://mars.nasa.gov/msl/multimedia/raw-images/NRB_850162602EDR_F1270726NCAM00200M_",
+          "origin": "snapshot"
+        },
+        {
+          "id": "FLB_850162565EDR_F1270726FHAZ00200M_",
+          "rover": "curiosity",
+          "sol": 5099,
+          "camera": "FHAZ_LEFT_B",
+          "takenAt": "2026-12-10T09:29:30.021Z",
+          "title": "Mars Curiosity Sol 5099: Front Left Hazard Avoidance Camera (Front Hazcam)",
+          "caption": "NASA's Mars Curiosity rover acquired this image using its onboard Front Left Hazard Avoidance Camera (Front Hazcam B).\n\nThis image was acquired on Dec. 10, 2026 (Sol 5099) at the local mean solar time of 14:58:38.",
+          "credit": "NASA/JPL-Caltech",
+          "sources": {
+            "small": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/fcam/FLB_850162565EDR_F1270726FHAZ00200M_-thm.jpg",
+            "medium": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/fcam/FLB_850162565EDR_F1270726FHAZ00200M_-br.jpg",
+            "large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/fcam/FLB_850162565EDR_F1270726FHAZ00200M_-br2.jpg",
+            "full": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/fcam/FLB_850162565EDR_F1270726FHAZ00200M_.JPG"
+          },
+          "link": "https://mars.nasa.gov/msl/multimedia/raw-images/FLB_850162565EDR_F1270726FHAZ00200M_",
+          "origin": "snapshot"
+        },
+        {
+          "id": "NRB_850162118EDR_F1270726NCAM00200M_",
+          "rover": "curiosity",
+          "sol": 5099,
+          "camera": "NAV_RIGHT_B",
+          "takenAt": "2026-12-10T09:22:02.824Z",
+          "title": "Mars Curiosity Sol 5099: Right Navigation Camera (Navcam)",
+          "caption": "NASA's Mars Curiosity rover acquired this image using its onboard Right Navigation Camera (Navcam B).\n\nThis image was acquired on Dec. 10, 2026 (Sol 5099) at the local mean solar time of 14:51:23.",
+          "credit": "NASA/JPL-Caltech",
+          "sources": {
+            "small": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/ncam/NRB_850162118EDR_F1270726NCAM00200M_-thm.jpg",
+            "medium": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/ncam/NRB_850162118EDR_F1270726NCAM00200M_-br.jpg",
+            "large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/ncam/NRB_850162118EDR_F1270726NCAM00200M_-br2.jpg",
+            "full": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/ncam/NRB_850162118EDR_F1270726NCAM00200M_.JPG"
+          },
+          "link": "https://mars.nasa.gov/msl/multimedia/raw-images/NRB_850162118EDR_F1270726NCAM00200M_",
+          "origin": "snapshot"
+        },
+        {
+          "id": "FLB_850162093EDR_F1270726FHAZ00200M_",
+          "rover": "curiosity",
+          "sol": 5099,
+          "camera": "FHAZ_LEFT_B",
+          "takenAt": "2026-12-10T09:21:37.745Z",
+          "title": "Mars Curiosity Sol 5099: Front Left Hazard Avoidance Camera (Front Hazcam)",
+          "caption": "NASA's Mars Curiosity rover acquired this image using its onboard Front Left Hazard Avoidance Camera (Front Hazcam B).\n\nThis image was acquired on Dec. 10, 2026 (Sol 5099) at the local mean solar time of 14:50:58.",
+          "credit": "NASA/JPL-Caltech",
+          "sources": {
+            "small": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/fcam/FLB_850162093EDR_F1270726FHAZ00200M_-thm.jpg",
+            "medium": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/fcam/FLB_850162093EDR_F1270726FHAZ00200M_-br.jpg",
+            "large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/fcam/FLB_850162093EDR_F1270726FHAZ00200M_-br2.jpg",
+            "full": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/fcam/FLB_850162093EDR_F1270726FHAZ00200M_.JPG"
+          },
+          "link": "https://mars.nasa.gov/msl/multimedia/raw-images/FLB_850162093EDR_F1270726FHAZ00200M_",
+          "origin": "snapshot"
+        },
+        {
+          "id": "NRB_850161703EDR_F1270726NCAM00200M_",
+          "rover": "curiosity",
+          "sol": 5099,
+          "camera": "NAV_RIGHT_B",
+          "takenAt": "2026-12-10T09:15:07.414Z",
+          "title": "Mars Curiosity Sol 5099: Right Navigation Camera (Navcam)",
+          "caption": "NASA's Mars Curiosity rover acquired this image using its onboard Right Navigation Camera (Navcam B).\n\nThis image was acquired on Dec. 10, 2026 (Sol 5099) at the local mean solar time of 14:44:39.",
+          "credit": "NASA/JPL-Caltech",
+          "sources": {
+            "small": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/ncam/NRB_850161703EDR_F1270726NCAM00200M_-thm.jpg",
+            "medium": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/ncam/NRB_850161703EDR_F1270726NCAM00200M_-br.jpg",
+            "large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/ncam/NRB_850161703EDR_F1270726NCAM00200M_-br2.jpg",
+            "full": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/ncam/NRB_850161703EDR_F1270726NCAM00200M_.JPG"
+          },
+          "link": "https://mars.nasa.gov/msl/multimedia/raw-images/NRB_850161703EDR_F1270726NCAM00200M_",
+          "origin": "snapshot"
+        },
+        {
+          "id": "FLB_850161675EDR_F1270726FHAZ00200M_",
+          "rover": "curiosity",
+          "sol": 5099,
+          "camera": "FHAZ_LEFT_B",
+          "takenAt": "2026-12-10T09:14:39.868Z",
+          "title": "Mars Curiosity Sol 5099: Front Left Hazard Avoidance Camera (Front Hazcam)",
+          "caption": "NASA's Mars Curiosity rover acquired this image using its onboard Front Left Hazard Avoidance Camera (Front Hazcam B).\n\nThis image was acquired on Dec. 10, 2026 (Sol 5099) at the local mean solar time of 14:44:12.",
+          "credit": "NASA/JPL-Caltech",
+          "sources": {
+            "small": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/fcam/FLB_850161675EDR_F1270726FHAZ00200M_-thm.jpg",
+            "medium": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/fcam/FLB_850161675EDR_F1270726FHAZ00200M_-br.jpg",
+            "large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/fcam/FLB_850161675EDR_F1270726FHAZ00200M_-br2.jpg",
+            "full": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/fcam/FLB_850161675EDR_F1270726FHAZ00200M_.JPG"
+          },
+          "link": "https://mars.nasa.gov/msl/multimedia/raw-images/FLB_850161675EDR_F1270726FHAZ00200M_",
+          "origin": "snapshot"
+        },
+        {
+          "id": "NRB_850160426EDR_F1270726NCAM00200M_",
+          "rover": "curiosity",
+          "sol": 5099,
+          "camera": "NAV_RIGHT_B",
+          "takenAt": "2026-12-10T08:53:50.874Z",
+          "title": "Mars Curiosity Sol 5099: Right Navigation Camera (Navcam)",
+          "caption": "NASA's Mars Curiosity rover acquired this image using its onboard Right Navigation Camera (Navcam B).\n\nThis image was acquired on Dec. 10, 2026 (Sol 5099) at the local mean solar time of 14:23:56.",
+          "credit": "NASA/JPL-Caltech",
+          "sources": {
+            "small": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/ncam/NRB_850160426EDR_F1270726NCAM00200M_-thm.jpg",
+            "medium": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/ncam/NRB_850160426EDR_F1270726NCAM00200M_-br.jpg",
+            "large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/ncam/NRB_850160426EDR_F1270726NCAM00200M_-br2.jpg",
+            "full": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/ncam/NRB_850160426EDR_F1270726NCAM00200M_.JPG"
+          },
+          "link": "https://mars.nasa.gov/msl/multimedia/raw-images/NRB_850160426EDR_F1270726NCAM00200M_",
+          "origin": "snapshot"
+        },
+        {
+          "id": "CR0_850151341EDR_F1270726CCAM02099M_",
+          "rover": "curiosity",
+          "sol": 5099,
+          "camera": "CHEMCAM_RMI",
+          "takenAt": "2026-12-10T06:22:25.786Z",
+          "title": "Mars Curiosity Sol 5099: Chemistry & Camera (ChemCam)",
+          "caption": "NASA's Mars Curiosity rover acquired this image using its onboard Chemistry & Camera (ChemCam).\n\nThis image was acquired on Dec. 10, 2026 (Sol 5099) at the local mean solar time of 11:56:34.",
+          "credit": "NASA/JPL-Caltech/LANL",
+          "sources": {
+            "small": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/ccam/CR0_850151341EDR_F1270726CCAM02099M_-thm.jpg",
+            "medium": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/ccam/CR0_850151341EDR_F1270726CCAM02099M_-br.jpg",
+            "large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/ccam/CR0_850151341EDR_F1270726CCAM02099M_-br2.jpg",
+            "full": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/ccam/CR0_850151341EDR_F1270726CCAM02099M_.JPG"
+          },
+          "link": "https://mars.nasa.gov/msl/multimedia/raw-images/CR0_850151341EDR_F1270726CCAM02099M_",
+          "origin": "snapshot"
+        },
+        {
+          "id": "CR0_850151299EDR_F1270726CCAM02099M_",
+          "rover": "curiosity",
+          "sol": 5099,
+          "camera": "CHEMCAM_RMI",
+          "takenAt": "2026-12-10T06:21:43.785Z",
+          "title": "Mars Curiosity Sol 5099: Chemistry & Camera (ChemCam)",
+          "caption": "NASA's Mars Curiosity rover acquired this image using its onboard Chemistry & Camera (ChemCam).\n\nThis image was acquired on Dec. 10, 2026 (Sol 5099) at the local mean solar time of 11:55:53.",
+          "credit": "NASA/JPL-Caltech/LANL",
+          "sources": {
+            "small": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/ccam/CR0_850151299EDR_F1270726CCAM02099M_-thm.jpg",
+            "medium": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/ccam/CR0_850151299EDR_F1270726CCAM02099M_-br.jpg",
+            "large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/ccam/CR0_850151299EDR_F1270726CCAM02099M_-br2.jpg",
+            "full": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/ccam/CR0_850151299EDR_F1270726CCAM02099M_.JPG"
+          },
+          "link": "https://mars.nasa.gov/msl/multimedia/raw-images/CR0_850151299EDR_F1270726CCAM02099M_",
+          "origin": "snapshot"
+        },
+        {
+          "id": "CR0_850151257EDR_F1270726CCAM02099M_",
+          "rover": "curiosity",
+          "sol": 5099,
+          "camera": "CHEMCAM_RMI",
+          "takenAt": "2026-12-10T06:21:01.784Z",
+          "title": "Mars Curiosity Sol 5099: Chemistry & Camera (ChemCam)",
+          "caption": "NASA's Mars Curiosity rover acquired this image using its onboard Chemistry & Camera (ChemCam).\n\nThis image was acquired on Dec. 10, 2026 (Sol 5099) at the local mean solar time of 11:55:12.",
+          "credit": "NASA/JPL-Caltech/LANL",
+          "sources": {
+            "small": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/ccam/CR0_850151257EDR_F1270726CCAM02099M_-thm.jpg",
+            "medium": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/ccam/CR0_850151257EDR_F1270726CCAM02099M_-br.jpg",
+            "large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/ccam/CR0_850151257EDR_F1270726CCAM02099M_-br2.jpg",
+            "full": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/ccam/CR0_850151257EDR_F1270726CCAM02099M_.JPG"
+          },
+          "link": "https://mars.nasa.gov/msl/multimedia/raw-images/CR0_850151257EDR_F1270726CCAM02099M_",
+          "origin": "snapshot"
+        },
+        {
+          "id": "CR0_850151215EDR_F1270726CCAM02099M_",
+          "rover": "curiosity",
+          "sol": 5099,
+          "camera": "CHEMCAM_RMI",
+          "takenAt": "2026-12-10T06:20:19.807Z",
+          "title": "Mars Curiosity Sol 5099: Chemistry & Camera (ChemCam)",
+          "caption": "NASA's Mars Curiosity rover acquired this image using its onboard Chemistry & Camera (ChemCam).\n\nThis image was acquired on Dec. 10, 2026 (Sol 5099) at the local mean solar time of 11:54:32.",
+          "credit": "NASA/JPL-Caltech/LANL",
+          "sources": {
+            "small": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/ccam/CR0_850151215EDR_F1270726CCAM02099M_-thm.jpg",
+            "medium": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/ccam/CR0_850151215EDR_F1270726CCAM02099M_-br.jpg",
+            "large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/ccam/CR0_850151215EDR_F1270726CCAM02099M_-br2.jpg",
+            "full": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/ccam/CR0_850151215EDR_F1270726CCAM02099M_.JPG"
+          },
+          "link": "https://mars.nasa.gov/msl/multimedia/raw-images/CR0_850151215EDR_F1270726CCAM02099M_",
+          "origin": "snapshot"
+        }
+      ]
+    }
+  },
+  "archive": {
+    "perseverance": [
+      {
+        "id": "PIA24348",
+        "rover": "perseverance",
+        "sol": null,
+        "camera": null,
+        "takenAt": "2020-12-21T00:00:00.000Z",
+        "title": "Mars Perseverance Rover (Gradient Illustration)",
+        "caption": "An illustration of the planet Mars, highlighting NASA's Mars Perseverance rover mission. https://photojournal.jpl.nasa.gov/catalog/PIA24348",
+        "credit": "NASA/JPL-Caltech",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA24348/PIA24348~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA24348/PIA24348~medium.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA24348/PIA24348~large.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA24348",
+        "width": 1920,
+        "height": 906,
+        "origin": "snapshot"
+      },
+      {
+        "id": "PIA24343",
+        "rover": "perseverance",
+        "sol": null,
+        "camera": null,
+        "takenAt": "2020-12-21T00:00:00.000Z",
+        "title": "Perseverance Rover on Mars (Illustration)",
+        "caption": "This illustration shows NASA's Mars Perseverance rover on the surface of the Red Planet. Perseverance will search for signs of ancient microbial life. It will also characterize the planet's climate and geology, collect samples for future return to Earth and pave the way for human exploration of the Red Planet. https://photojournal.jpl.nasa.gov/catalog/PIA24343",
+        "credit": "NASA/JPL-Caltech",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA24343/PIA24343~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA24343/PIA24343~medium.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA24343/PIA24343~large.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA24343",
+        "width": 1920,
+        "height": 1079,
+        "origin": "snapshot"
+      },
+      {
+        "id": "PIA24346",
+        "rover": "perseverance",
+        "sol": null,
+        "camera": null,
+        "takenAt": "2020-12-21T00:00:00.000Z",
+        "title": "Perseverance Rover on Mars (Gradient Illustration)",
+        "caption": "This illustration shows NASA's Mars Perseverance rover on the surface of the Red Planet. Perseverance will search for signs of ancient microbial life. It will also characterize the planet's climate and geology, collect samples for future return to Earth and pave the way for human exploration of the Red Planet. https://photojournal.jpl.nasa.gov/catalog/PIA24346",
+        "credit": "NASA/JPL-Caltech",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA24346/PIA24346~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA24346/PIA24346~medium.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA24346/PIA24346~large.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA24346",
+        "width": 1920,
+        "height": 1080,
+        "origin": "snapshot"
+      },
+      {
+        "id": "PIA24347",
+        "rover": "perseverance",
+        "sol": null,
+        "camera": null,
+        "takenAt": "2020-12-21T00:00:00.000Z",
+        "title": "Mars Perseverance Rover Mission (Humans and Robots Illustration)",
+        "caption": "An illustration of the planet Mars, highlighting NASA's Mars Perseverance rover and future human explorers. https://photojournal.jpl.nasa.gov/catalog/PIA24347",
+        "credit": "NASA/JPL-Caltech",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA24347/PIA24347~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA24347/PIA24347~medium.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA24347/PIA24347~large.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA24347",
+        "width": 1920,
+        "height": 906,
+        "origin": "snapshot"
+      },
+      {
+        "id": "PIA23824",
+        "rover": "perseverance",
+        "sol": null,
+        "camera": null,
+        "takenAt": "2020-04-10T00:00:00.000Z",
+        "title": "Mars Helicopter and Perseverance Rover",
+        "caption": "The Mars Helicopter, visible in lower center of the image, was attached to the belly of NASA's Perseverance rover at Kennedy Space Center on April 6, 2020. The helicopter will be deployed onto the Martian surface about two-and-a-half months after Perseverance lands. https://photojournal.jpl.nasa.gov/catalog/PIA23824",
+        "credit": "NASA/JPL-Caltech",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA23824/PIA23824~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA23824/PIA23824~medium.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA23824/PIA23824~large.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA23824",
+        "width": 1920,
+        "height": 1080,
+        "origin": "snapshot"
+      },
+      {
+        "id": "PIA24311",
+        "rover": "perseverance",
+        "sol": null,
+        "camera": null,
+        "takenAt": "2020-12-16T00:00:00.000Z",
+        "title": "Perseverance Rover Approaches Mars (Illustration)",
+        "caption": "This illustration shows NASA's Mars 2020 spacecraft carrying the Perseverance rover as it approaches Mars. Hundreds of critical events must execute perfectly and exactly on time for the rover to land on Mars safely on Feb. 18, 2021. Solar panels powering the spacecraft are visible on the cruise state at the top. The cruise stage is attached to the aeroshell, which encloses the rover and descent stage. Entry, Descent, and Landing, or \"EDL,\" begins when the aeroshell reaches the top of the Martian atmosphere, traveling nearly 12,500 mph (20,000 kph). It ends about seven minutes later, with Perseverance stationary on the Martian surface. https://photojournal.jpl.nasa.gov/catalog/PIA24311",
+        "credit": "NASA/JPL-Caltech",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA24311/PIA24311~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA24311/PIA24311~medium.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA24311/PIA24311~large.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA24311",
+        "width": 1920,
+        "height": 1080,
+        "origin": "snapshot"
+      },
+      {
+        "id": "PIA24268",
+        "rover": "perseverance",
+        "sol": null,
+        "camera": null,
+        "takenAt": "2021-02-18T00:00:00.000Z",
+        "title": "Perseverance Rover's First Image from Mars",
+        "caption": "This is one of the first images NASA's Perseverance rover sent back after touching down on Mars on Feb. 18, 2021. The view, from one of Perseverance's Hazard Cameras, is partially obscured by a dust cover. The rover's shadow can be seen at left. A key objective for Perseverance's mission on Mars is astrobiology, including the search for signs of ancient microbial life. The rover will characterize the planet's geology and past climate, pave the way for human exploration of the Red Planet, and be the first mission to collect and cache Martian rock and regolith. Subsequent missions, currently under consideration by NASA in cooperation with ESA (European Space Agency), would send spacecraft to Mars to collect these cached samples from the surface and return them to Earth for in-depth analysis. https://photojournal.jpl.nasa.gov/catalog/PIA24268",
+        "credit": "NASA/JPL-Caltech",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA24268/PIA24268~thumb.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA24268/PIA24268~thumb.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA24268/PIA24268~thumb.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA24268",
+        "width": 320,
+        "height": 240,
+        "origin": "snapshot"
+      },
+      {
+        "id": "PIA25970",
+        "rover": "perseverance",
+        "sol": null,
+        "camera": null,
+        "takenAt": "2023-08-16T00:00:00.000Z",
+        "title": "Perseverance Rover Watches Ingenuity Mars Helicopter's 54th Flight",
+        "caption": "NASA's Perseverance Mars rover captured this video of the Ingenuity Mars Helicopter's 54th flight on Aug. 3, 2023. After performing a preflight \"wiggle check\" with its rotors, the helicopter takes off, hovers at an altitude of 16 feet (5 meters), and rotates to the left, before touching back down. The mission conducted the short pop-up flight to check Ingenuity's navigation system. The video was captured by the rover's Mastcam-Z imager from a distance of about 180 feet (55 meters). Arizona State University in Tempe leads the operations of the Mastcam-Z instrument, working in collaboration with Malin Space Science Systems in San Diego, on the design, fabrication, testing, and operation of the cameras, and in collaboration with the Niels Bohr Institute of the University of Copenhagen on the design, fabrication, and testing of the calibration targets. A key objective for Perseverance's mission on Mars is astrobiology, including the search for signs of ancient microbial life. The rover will characterize the planet's geology and past climate, pave the way for human exploration of the Red Planet, and be the first mission to collect and cache Martian rock and regolith (broken rock and dust). Subsequent NASA missions, in cooperation with ESA (European Space Agency), would send spacecraft to Mars to collect these sealed samples from the surface and return them to Earth for in-depth analysis. The Mars 2020 Perseverance mission is part of NASA's Moon to Mars exploration approach, which includes Artemis missions to the Moon that will help prepare for human exploration of the Red Planet. Movie available at https://photojournal.jpl.nasa.gov/catalog/PIA25970",
+        "credit": "NASA/JPL-Caltech/ASU/MSSS",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA25970/PIA25970~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA25970/PIA25970~small.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA25970/PIA25970~small.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA25970",
+        "width": 640,
+        "height": 354,
+        "origin": "snapshot"
+      },
+      {
+        "id": "PIA24525",
+        "rover": "perseverance",
+        "sol": null,
+        "camera": null,
+        "takenAt": "2021-11-17T00:00:00.000Z",
+        "title": "Twin Rover Twins",
+        "caption": "The engineering models of both the Curiosity Mars rover (foreground) and the Perseverance Mars rover share space in the recently expanded garage at the Mars Yard. Curiosity's Earthy double is called MAGGIE, short for Mars Automated Giant Gizmo for Integrated Engineering; Perseverance's double goes by OPTIMISM (Operational Perseverance Twin for Integration of Mechanisms and Instruments Sent to Mars). The Mars Yard simulates Martian terrain and has served as a testing ground for many fully-engineered rover twins – from the very first, tiny Sojourner that landed on Mars in 1997 to the Spirit and Opportunity missions that began in 2004 to the Curiosity and Perseverance rovers exploring Mars today. Each is generically referred to as a vehicle system test bed. A key objective for Perseverance's mission on Mars is astrobiology, including the search for signs of ancient microbial life. The rover will characterize the planet's geology and past climate, pave the way for human exploration of the Red Planet, and be the first mission to collect and cache Martian rock and regolith (broken rock and dust). Subsequent NASA missions, in cooperation with ESA (European Space Agency), would send spacecraft to Mars to collect these sealed samples from the surface and return them to Earth for in-depth analysis. The Mars 2020 Perseverance mission is part of NASA's Moon to Mars exploration approach, which includes Artemis missions to the Moon that will help prepare for human exploration of the Red Planet. https://photojournal.jpl.nasa.gov/catalog/PIA24525",
+        "credit": "NASA/JPL-Caltech",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA24525/PIA24525~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA24525/PIA24525~medium.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA24525/PIA24525~large.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA24525",
+        "width": 1440,
+        "height": 1920,
+        "origin": "snapshot"
+      },
+      {
+        "id": "PIA23968",
+        "rover": "perseverance",
+        "sol": null,
+        "camera": null,
+        "takenAt": "2021-01-20T00:00:00.000Z",
+        "title": "Mars Helicopter Base Station on Perseverance Rover",
+        "caption": "The Mars Helicopter Base Station, seen here as the upper, gold-colored box near the back of NASA's Perseverance rover, stores and routes communications between NASA's Ingenuity Mars Helicopter and mission controllers on Earth. (An annotated version of the image circles the base station in blue.) Ingenuity will attempt the first powered, controlled flight at Mars. https://photojournal.jpl.nasa.gov/catalog/PIA23968",
+        "credit": "NASA/JPL-Caltech",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA23968/PIA23968~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA23968/PIA23968~medium.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA23968/PIA23968~large.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA23968",
+        "width": 1440,
+        "height": 1920,
+        "origin": "snapshot"
+      },
+      {
+        "id": "PIA24342",
+        "rover": "perseverance",
+        "sol": null,
+        "camera": null,
+        "takenAt": "2020-12-21T00:00:00.000Z",
+        "title": "Perseverance Rover Touchdown (Illustration)",
+        "caption": "An illustration of NASA's Perseverance rover landing on Mars. Hundreds of critical events must execute perfectly and exactly on time for the rover to land safely on Feb. 18, 2021. https://photojournal.jpl.nasa.gov/catalog/PIA24342",
+        "credit": "NASA/JPL-Caltech",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA24342/PIA24342~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA24342/PIA24342~medium.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA24342/PIA24342~large.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA24342",
+        "width": 1920,
+        "height": 1080,
+        "origin": "snapshot"
+      },
+      {
+        "id": "PIA24345",
+        "rover": "perseverance",
+        "sol": null,
+        "camera": null,
+        "takenAt": "2020-12-21T00:00:00.000Z",
+        "title": "Perseverance Rover Touchdown (Gradient Illustration)",
+        "caption": "An illustration of NASA's Perseverance rover landing on Mars. Hundreds of critical events must execute perfectly and exactly on time for the rover to land safely on Feb. 18, 2021. https://photojournal.jpl.nasa.gov/catalog/PIA24345",
+        "credit": "NASA/JPL-Caltech",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA24345/PIA24345~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA24345/PIA24345~medium.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA24345/PIA24345~large.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA24345",
+        "width": 1920,
+        "height": 1080,
+        "origin": "snapshot"
+      }
+    ],
+    "curiosity": [
+      {
+        "id": "PIA15106",
+        "rover": "curiosity",
+        "sol": null,
+        "camera": null,
+        "takenAt": "2011-11-28T18:22:34.000Z",
+        "title": "Head of Mast on Mars Rover Curiosity",
+        "caption": "This view of the head of the remote sensing mast on the Mars Science Laboratory mission rover, Curiosity, shows seven of the 17 cameras on the rover.",
+        "credit": "NASA/JPL-Caltech/LANL",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA15106/PIA15106~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA15106/PIA15106~small.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA15106/PIA15106~small.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA15106",
+        "width": 640,
+        "height": 480,
+        "origin": "snapshot"
+      },
+      {
+        "id": "PIA17068",
+        "rover": "curiosity",
+        "sol": null,
+        "camera": null,
+        "takenAt": "2013-06-05T18:30:04.000Z",
+        "title": "Curiosity Mars Rover Drilling Into Its Second Rock",
+        "caption": "This frame from an animation from NASA Mars rover Curiosity shows the rover drilling into rock target Cumberland. The drilling was performed during the 279th Martian day, or sol, of the Curiosity work on Mars May 19, 2013.",
+        "credit": "NASA/JPL-Caltech",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA17068/PIA17068~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA17068/PIA17068~small.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA17068/PIA17068~small.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA17068",
+        "width": 640,
+        "height": 357,
+        "origin": "snapshot"
+      },
+      {
+        "id": "PIA14253",
+        "rover": "curiosity",
+        "sol": null,
+        "camera": null,
+        "takenAt": "2011-06-13T19:00:02.000Z",
+        "title": "Mars Rover Curiosity Raising Turret",
+        "caption": "This photograph of the NASA Mars Science Laboratory rover, Curiosity, was taken during testing on June 3, 2011. The turret at the end of Curiosity robotic arm holds five devices.",
+        "credit": "NASA/JPL-Caltech",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA14253/PIA14253~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA14253/PIA14253~medium.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA14253/PIA14253~large.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA14253",
+        "width": 1451,
+        "height": 1920,
+        "origin": "snapshot"
+      },
+      {
+        "id": "PIA13809",
+        "rover": "curiosity",
+        "sol": null,
+        "camera": null,
+        "takenAt": "2011-04-06T21:00:02.000Z",
+        "title": "Top of Mars Rover Curiosity Remote Sensing Mast",
+        "caption": "The remote sensing mast on NASA Mars rover Curiosity holds two science instruments for studying the rover surroundings and two stereo navigation cameras for use in driving the rover and planning rover activities.",
+        "credit": "NASA/JPL-Caltech",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA13809/PIA13809~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA13809/PIA13809~medium.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA13809/PIA13809~large.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA13809",
+        "width": 1920,
+        "height": 1300,
+        "origin": "snapshot"
+      },
+      {
+        "id": "PIA14165",
+        "rover": "curiosity",
+        "sol": null,
+        "camera": null,
+        "takenAt": "2011-05-26T18:17:18.000Z",
+        "title": "Mars Rover Curiosity in Artist Concept, Wide",
+        "caption": "This artist concept features NASA Mars Science Laboratory Curiosity rover, a mobile robot for investigating Mars past or present ability to sustain microbial life. Curiosity is being tested in preparation for launch in the fall of 2011.",
+        "credit": "NASA/JPL-Caltech",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA14165/PIA14165~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA14165/PIA14165~medium.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA14165/PIA14165~large.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA14165",
+        "width": 1920,
+        "height": 1080,
+        "origin": "snapshot"
+      },
+      {
+        "id": "PIA14164",
+        "rover": "curiosity",
+        "sol": null,
+        "camera": null,
+        "takenAt": "2011-05-26T18:17:17.000Z",
+        "title": "Mars Rover Curiosity in Artist Concept, Tall",
+        "caption": "This artist concept features NASA Mars Science Laboratory Curiosity rover, a mobile robot for investigating Mars past or present ability to sustain microbial life. Curiosity is being tested in preparation for launch in the fall of 2011.",
+        "credit": "NASA/JPL-Caltech",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA14164/PIA14164~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA14164/PIA14164~small.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA14164/PIA14164~small.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA14164",
+        "width": 512,
+        "height": 640,
+        "origin": "snapshot"
+      },
+      {
+        "id": "PIA14304",
+        "rover": "curiosity",
+        "sol": null,
+        "camera": null,
+        "takenAt": "2011-07-22T14:00:13.000Z",
+        "title": "Diverse Science Payload on Mars Rover Curiosity",
+        "caption": "This drawing of the Mars Science Laboratory mission rover, Curiosity, indicates the location of science instruments and some other tools on the car-size rover.",
+        "credit": "NASA/JPL-Caltech",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA14304/PIA14304~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA14304/PIA14304~small.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA14304/PIA14304~small.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA14304",
+        "width": 640,
+        "height": 360,
+        "origin": "snapshot"
+      },
+      {
+        "id": "PIA13389",
+        "rover": "curiosity",
+        "sol": null,
+        "camera": null,
+        "takenAt": "2010-09-16T16:00:05.000Z",
+        "title": "Arm Stretch by Curiosity Mars Rover",
+        "caption": "NASA next Mars rover, Curiosity, stretches its robotic arm upward during tests on a tilt table in a clean room at NASA Jet Propulsion Labotatory.",
+        "credit": "NASA/JPL-Caltech",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA13389/PIA13389~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA13389/PIA13389~medium.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA13389/PIA13389~large.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA13389",
+        "width": 1397,
+        "height": 1920,
+        "origin": "snapshot"
+      },
+      {
+        "id": "PIA13806",
+        "rover": "curiosity",
+        "sol": null,
+        "camera": null,
+        "takenAt": "2011-03-18T15:00:42.000Z",
+        "title": "Bright Days Ahead for Curiosity Mars Rover",
+        "caption": "This image shows preparation for March 2011 testing of the Mars Science Laboratory rover, Curiosity, in a space-simulation chamber; the rover will go through operational sequences in environmental conditions similar to what it will experience on Mars.",
+        "credit": "NASA/JPL-Caltech",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA13806/PIA13806~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA13806/PIA13806~small.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA13806/PIA13806~small.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA13806",
+        "width": 640,
+        "height": 480,
+        "origin": "snapshot"
+      },
+      {
+        "id": "PIA13805",
+        "rover": "curiosity",
+        "sol": null,
+        "camera": null,
+        "takenAt": "2011-03-18T15:00:41.000Z",
+        "title": "Preparing for Solar and Thermal Testing of Curiosity Mars Rover",
+        "caption": "This image shows preparation for March 2011 testing of the Mars Science Laboratory rover, Curiosity, in a space-simulation chamber; the rover will go through operational sequences in environmental conditions similar to what it will experience on Mars.",
+        "credit": "NASA/JPL-Caltech",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA13805/PIA13805~thumb.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA13805/PIA13805~thumb.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA13805/PIA13805~thumb.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA13805",
+        "width": 553,
+        "height": 883,
+        "origin": "snapshot"
+      },
+      {
+        "id": "PIA15293",
+        "rover": "curiosity",
+        "sol": null,
+        "camera": null,
+        "takenAt": "2012-03-28T18:00:02.000Z",
+        "title": "Destination for Mars Rover Curiosity",
+        "caption": "This image shows the target landing area for Curiosity, the rover of NASA Mars Science Laboratory mission. The target, called Mount Sharp, is near the foot of a mountain inside Gale Crater.",
+        "credit": "NASA/JPL-Caltech/ESA/DLR/FU Berlin/MSSS",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA15293/PIA15293~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA15293/PIA15293~medium.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA15293/PIA15293~medium.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA15293",
+        "width": 1280,
+        "height": 720,
+        "origin": "snapshot"
+      },
+      {
+        "id": "PIA13235",
+        "rover": "curiosity",
+        "sol": null,
+        "camera": null,
+        "takenAt": "2010-07-05T00:00:01.000Z",
+        "title": "Mars rover Curiosity with Newly Installed Wheels",
+        "caption": "Mars rover Curiosity, the centerpiece of NASA Mars Science Laboratory mission, is coming together for extensive testing prior to its late 2011 launch.",
+        "credit": "NASA/JPL-Caltech",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA13235/PIA13235~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA13235/PIA13235~medium.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA13235/PIA13235~large.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA13235",
+        "width": 1920,
+        "height": 1440,
+        "origin": "snapshot"
+      }
+    ],
+    "opportunity": [
+      {
+        "id": "PIA20285",
+        "rover": "opportunity",
+        "sol": null,
+        "camera": null,
+        "takenAt": "2016-01-25T19:10:53.000Z",
+        "title": "Mars Rover Opportunity at Rock Abrasion Target Potts",
+        "caption": "The target beneath the tool turret at the end of the rover's robotic arm in this image from NASA's Mars Exploration Rover Opportunity is \"Private John Potts.\" It lies high on the southern side of \"Marathon Valley,\" which slices through the western rim of Endeavour Crater. The target's informal name refers to a member of the Lewis and Clark Expedition's Corps of Discovery. The image was taken by Opportunity's front hazard avoidance camera on Jan. 5, 2016, during the 4,248th Martian day, or sol, of the rover's work on Mars. This camera is mounted low on the rover and has a wide-angle lens. In this image, the microscopic imager on the turret is pointed downward. Opportunity's examination of this target also used the turret's rock abrasion tool for removing the surface crust and alpha particle X-ray spectrometer for identifying chemical elements in the rock. http://photojournal.jpl.nasa.gov/catalog/PIA20285",
+        "credit": "NASA/JPL-Caltech",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA20285/PIA20285~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA20285/PIA20285~small.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA20285/PIA20285~small.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA20285",
+        "width": 640,
+        "height": 495,
+        "origin": "snapshot"
+      },
+      {
+        "id": "PIA07108",
+        "rover": "opportunity",
+        "sol": null,
+        "camera": null,
+        "takenAt": "2004-12-13T16:58:00.000Z",
+        "title": "Frost on Mars Rover Opportunity",
+        "caption": "Frost on Mars Rover Opportunity",
+        "credit": "NASA/JPL/Cornell",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA07108/PIA07108~thumb.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA07108/PIA07108~thumb.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA07108/PIA07108~thumb.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA07108",
+        "width": 710,
+        "height": 350,
+        "origin": "snapshot"
+      },
+      {
+        "id": "PIA21706",
+        "rover": "opportunity",
+        "sol": null,
+        "camera": null,
+        "takenAt": "2017-06-16T00:00:00.000Z",
+        "title": "Mars Rover Opportunity's View of 'Orion Crater' (Stereo)",
+        "caption": "This view of a small, relatively fresh crater on Mars combines images from the left eye and right eye of the Panoramic Camera (Pancam) on NASA's Opportunity Mars rover, to appear three-dimensional when seen through blue-red glasses with the red lens on the left. The rover paused beside the crater in April 2017, during the 45th anniversary of the Apollo 16 mission to the moon. The rover team chose to call it \"Orion Crater,\" after the Apollo 16 lunar module. The crater's diameter is about 90 feet (27 meters). From the small amount of erosion or filling that Orion Crater has experienced, its age is estimated at no more than 10 million years. It lies on the western rim of Endeavour Crater. For comparison, Endeavor is about 14 miles (22 kilometers) in diameter and more than 3.6 billion years old. The component images were taken on April 26, 2017, during the 4,712th Martian day, or sol, of Opportunity's work on Mars. Apollo 16 astronauts John Young and Charles Duke flew in the Orion lunar module to and from the first human landing in the lunar highlands while Ken Mattingly orbited the moon in the command module, Casper. On the moon, Young and Duke investigated Plum Crater, which is approximately the same size as Mars' Orion Crater. https://photojournal.jpl.nasa.gov/catalog/PIA21706",
+        "credit": "NASA/JPL-Caltech/Cornell Univ./Arizona State Univ.",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA21706/PIA21706~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA21706/PIA21706~medium.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA21706/PIA21706~medium.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA21706",
+        "width": 1280,
+        "height": 201,
+        "origin": "snapshot"
+      },
+      {
+        "id": "PIA21708",
+        "rover": "opportunity",
+        "sol": null,
+        "camera": null,
+        "takenAt": "2017-06-16T00:00:00.000Z",
+        "title": "Mars Rover Opportunity's View of 'Orion Crater'",
+        "caption": "NASA's Opportunity Mars rover passed near this small, relatively fresh crater in April 2017, during the 45th anniversary of the Apollo 16 mission to the moon. The rover team chose to call it \"Orion Crater,\" after the Apollo 16 lunar module. The rover's Panoramic Camera (Pancam) recorded this view. The crater's diameter is about 90 feet (27 meters). From the small amount of erosion or filling that Orion Crater has experienced, its age is estimated at no more than 10 million years. It lies on the western rim of Endeavour Crater. For comparison, Endeavor is about 14 miles (22 kilometers) in diameter and more than 3.6 billion years old. This view combines multiple images taken through three different Pancam filters. The selected filters admit light centered on wavelengths of 753 nanometers (near-infrared), 535 nanometers (green) and 432 nanometers (violet). The three color bands are combined here to show approximately true color. The component images were taken on April 26, 2017, during the 4,712th Martian day, or sol, of Opportunity's work on Mars. Apollo 16 astronauts John Young and Charles Duke flew in the Orion lunar module to and from the first human landing in the lunar highlands while Ken Mattingly orbited the moon in the command module, Casper. On the moon, Young and Duke investigated Plum Crater, which is approximately the same size as Mars' Orion Crater. https://photojournal.jpl.nasa.gov/catalog/PIA21708",
+        "credit": "NASA/JPL-Caltech/Cornell Univ./Arizona State Univ.",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA21708/PIA21708~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA21708/PIA21708~medium.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA21708/PIA21708~medium.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA21708",
+        "width": 1280,
+        "height": 201,
+        "origin": "snapshot"
+      },
+      {
+        "id": "PIA21707",
+        "rover": "opportunity",
+        "sol": null,
+        "camera": null,
+        "takenAt": "2017-06-16T00:00:00.000Z",
+        "title": "Mars Rover Opportunity's View of 'Orion Crater' (Enhanced Color)",
+        "caption": "NASA's Opportunity Mars rover passed near this small, relatively fresh crater in April 2017, during the 45th anniversary of the Apollo 16 mission to the moon. The rover team chose to call it \"Orion Crater,\" after the Apollo 16 lunar module. The rover's Panoramic Camera (Pancam) recorded this view, presented in enhanced color to make differences in surface materials more easily visible. The crater's diameter is about 90 feet (27 meters). From the small amount of erosion or filling that Orion Crater has experienced, its age is estimated at no more than 10 million years. It lies on the western rim of Endeavour Crater. For comparison, Endeavor is about 14 miles (22 kilometers) in diameter and more than 3.6 billion years old. This view combines multiple images taken through three different Pancam filters. The selected filters admit light centered on wavelengths of 753 nanometers (near-infrared), 535 nanometers (green) and 432 nanometers (violet). The component images were taken on April 26, 2017, during the 4,712th Martian day, or sol, of Opportunity's work on Mars. Apollo 16 astronauts John Young and Charles Duke flew in the Orion lunar module to and from the first human landing in the lunar highlands while Ken Mattingly orbited the moon in the command module, Casper. On the moon, Young and Duke investigated Plum Crater, which is approximately the same size as Mars' Orion Crater. https://photojournal.jpl.nasa.gov/catalog/PIA21707",
+        "credit": "NASA/JPL-Caltech/Cornell Univ./Arizona State Univ.",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA21707/PIA21707~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA21707/PIA21707~medium.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA21707/PIA21707~medium.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA21707",
+        "width": 1280,
+        "height": 201,
+        "origin": "snapshot"
+      },
+      {
+        "id": "PIA22071",
+        "rover": "opportunity",
+        "sol": null,
+        "camera": null,
+        "takenAt": "2017-12-06T00:00:00.000Z",
+        "title": "Opportunity's View Downhill Catches Martian Shadows",
+        "caption": "Late-afternoon shadows include one cast by the rover itself in this look toward the floor of Endeavour Crater by NASA's Mars Exploration Rover Opportunity. The rover recorded this scene on Nov. 11, 2017, during the 4,911th Martian day, or sol, of the rover's work on Mars. That was about a week before Opportunity's eighth Martian winter solstice. Opportunity's location is partway down a narrow valley that descends from the crest of the western rim of Endeavour Crater to the crater's floor. This fluid-carved set of troughs, called \"Perseverance Valley,\" is the length of about two football fields, at a slope of about 15 to 17 degrees. The Navigation Camera (Navcam) on Opportunity's mast took the three component images stitched together into this scene. The images were taken about three minutes apart, long enough to see how the shadow was changing on the slope, at the seams between the images. Wheel tracks in the lower right of the scene were made before the rover climbed back uphill for a closer look at some rocks it had passed. The portions of the rover in the shadow at upper right include the mast with the Navcam and Panoramic Camera (Pancam) on top and the UHF radio antenna, which Opportunity uses to transmit images and other data to overflying orbiters for relay to Earth. https://photojournal.jpl.nasa.gov/catalog/PIA22071",
+        "credit": "NASA/JPL-Caltech",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA22071/PIA22071~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA22071/PIA22071~small.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA22071/PIA22071~small.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA22071",
+        "width": 640,
+        "height": 239,
+        "origin": "snapshot"
+      },
+      {
+        "id": "PIA07463",
+        "rover": "opportunity",
+        "sol": null,
+        "camera": null,
+        "takenAt": "2005-03-17T00:00:00.000Z",
+        "title": "Opportunity View on Sol 397 (vertical)",
+        "caption": "NASA's Mars Exploration Rover Opportunity used its navigation camera to take the images combined into this 360-degree view of the rover's surroundings on the 397th martian day, or sol, of its surface mission (March 6, 2005). Opportunity had completed a drive of 124 meters (407 feet) across the rippled flatland of the Meridiani Planum region on the previous sol, but did not drive on this sol. This location is catalogued as Opportunity's site 48. The view is presented here as a vertical projection with geometric and brightness seam correction. http://photojournal.jpl.nasa.gov/catalog/PIA07463",
+        "credit": "NASA/JPL-Caltech",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA07463/PIA07463~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA07463/PIA07463~medium.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA07463/PIA07463~large.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA07463",
+        "width": 1920,
+        "height": 1920,
+        "origin": "snapshot"
+      },
+      {
+        "id": "PIA05251",
+        "rover": "opportunity",
+        "sol": null,
+        "camera": null,
+        "takenAt": "2004-01-24T00:00:00.000Z",
+        "title": "Mars Exploration Rover MER-B Opportunity Landing Site",
+        "caption": "Mars Exploration Rover MER-B Opportunity Landing Site",
+        "credit": "NASA/JPL/Malin Space Science Systems",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA05251/PIA05251~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA05251/PIA05251~small.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA05251/PIA05251~small.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA05251",
+        "width": 426,
+        "height": 640,
+        "origin": "snapshot"
+      },
+      {
+        "id": "PIA21485",
+        "rover": "opportunity",
+        "sol": null,
+        "camera": null,
+        "takenAt": "2017-03-09T21:07:54.000Z",
+        "title": "Active Lifting During Martian Dust Storm",
+        "caption": "This false-color scene from the panoramic camera (Pancam) on NASA's Mars Exploration Rover Opportunity documents movement of dust as a regional dust storm approached the rover's location on Feb. 24, 2017, during the 4,653rd Martian day, or sol, of the rover's work on Mars. Key to detecting the movement is that Pancam color images are combinations of different images taken a short time apart through different color filters. Note that along the horizon, the left portion of the image has a bluish band (with label and arrow in Figure 1). The component image admitting blue light was taken about 150 seconds after the component image admitting red light. A layer of dust-carrying wind hadn't reached this location by the earlier exposure, but had by the later one. This Sol 4653 Opportunity view is toward the north from the rover's location on the western rim of Endeavour Crater in the Meridiani Planum region of Mars. http://photojournal.jpl.nasa.gov/catalog/PIA21485",
+        "credit": "NASA/JPL-Caltech/Cornell/ASU",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA21485/PIA21485~thumb.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA21485/PIA21485~thumb.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA21485/PIA21485~thumb.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA21485",
+        "width": 967,
+        "height": 428,
+        "origin": "snapshot"
+      },
+      {
+        "id": "PIA19141",
+        "rover": "opportunity",
+        "sol": null,
+        "camera": null,
+        "takenAt": "2015-02-10T16:53:55.000Z",
+        "title": "Opportunity Rover Nears Mars Marathon Feat",
+        "caption": "In February 2015, NASA Mars Exploration Rover Opportunity is approaching a cumulative driving distance on Mars equal to the length of a marathon race. This map shows the rover position relative to where it could surpass that distance.",
+        "credit": "NASA/JPL-Caltech/Univ. of Arizona",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA19141/PIA19141~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA19141/PIA19141~medium.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA19141/PIA19141~large.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA19141",
+        "width": 1920,
+        "height": 1176,
+        "origin": "snapshot"
+      },
+      {
+        "id": "PIA17759",
+        "rover": "opportunity",
+        "sol": null,
+        "camera": null,
+        "takenAt": "2014-01-23T18:53:06.000Z",
+        "title": "Self-Portrait by Opportunity Mars Rover in January 2014",
+        "caption": "NASA Mars Exploration Rover Opportunity recorded the component images for this self-portrait about three weeks before completing a decade of work on Mars.",
+        "credit": "NASA/JPL-Caltech/Cornell Univ./Arizona State Univ.",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA17759/PIA17759~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA17759/PIA17759~medium.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA17759/PIA17759~large.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA17759",
+        "width": 1920,
+        "height": 1561,
+        "origin": "snapshot"
+      },
+      {
+        "id": "PIA22217",
+        "rover": "opportunity",
+        "sol": null,
+        "camera": null,
+        "takenAt": "2018-02-15T00:00:00.000Z",
+        "title": "Rock Stripes Pattern in Mars' 'Perseverance Valley'",
+        "caption": "Textured rows on the ground in this portion of \"Perseverance Valley\" are under investigation by NASA's Mars Exploration Rover Opportunity, which used its Navigation Camera (Navcam) to take the component images of this downhill-looking scene. The rover took this image on Jan. 4, 2018, during the 4,958th Martian day, or sol, of its work on Mars, looking downhill from a position about one-third of the way down the valley. Perseverance Valley descends the inboard slope of the western rim of Endeavour Crater. A view on the same sol with the rover's front Hazard Avoidance Camera includes ground even closer to the rover at this site. Opportunity was still working close by as it reached the mission's Sol 5,000 (Feb. 16, 2018). In the portion of the valley seen here, soil and gravel have been shaped into a striped pattern in the foreground and partially bury outcrops visible in the midfield. The long dimensions of the stripes are approximately aligned with the downhill direction. The striped pattern resembles a type of feature on Earth (such as on Hawaii's Mauna Kea) that is caused by repeated cycles of freezing and thawing, though other possible origins are also under consideration for the pattern in Perseverance Valley. The view is spans from north on the left to east-southeast on the right. For scale, the foreground rock clump in the lower right is about 11 inches (28 centimeters) in width. https://photojournal.jpl.nasa.gov/catalog/PIA22217",
+        "credit": "NASA/JPL-Caltech",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA22217/PIA22217~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA22217/PIA22217~medium.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA22217/PIA22217~medium.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA22217",
+        "width": 1280,
+        "height": 465,
+        "origin": "snapshot"
+      }
+    ],
+    "spirit": [
+      {
+        "id": "PIA05040",
+        "rover": "spirit",
+        "sol": null,
+        "camera": null,
+        "takenAt": "2004-01-10T00:00:00.000Z",
+        "title": "Spirit Stretches Out",
+        "caption": "This frame from an animation flips back and forth between images taken before and after deployment of the Mars Exploration Rover Spirit's bogie, a part of the rover's suspension system that extends the wheel base. These images were taken by Spirit's hazard avoidance camera. An animation is available at http://photojournal.jpl.nasa.gov/catalog/PIA05040",
+        "credit": "NASA/JPL-Caltech",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA05040/PIA05040~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA05040/PIA05040~small.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA05040/PIA05040~small.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA05040",
+        "width": 640,
+        "height": 640,
+        "origin": "snapshot"
+      },
+      {
+        "id": "PIA05120",
+        "rover": "spirit",
+        "sol": null,
+        "camera": null,
+        "takenAt": "2004-01-03T06:00:00.000Z",
+        "title": "Mars Exploration Rover MER-A Spirit Landing Site",
+        "caption": "Mars Exploration Rover MER-A Spirit Landing Site",
+        "credit": "NASA/JPL/Malin Space Science Systems",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA05120/PIA05120~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA05120/PIA05120~medium.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA05120/PIA05120~medium.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA05120",
+        "width": 1280,
+        "height": 516,
+        "origin": "snapshot"
+      },
+      {
+        "id": "PIA11996",
+        "rover": "spirit",
+        "sol": null,
+        "camera": null,
+        "takenAt": "2009-04-23T22:20:29.000Z",
+        "title": "Von Braun Mound in Spirit Drive Direction",
+        "caption": "NASA Mars Exploration Rover Spirit used its navigation camera to capture this view of the terrain toward the southeast from the location Spirit reached on the 1,871st Martian day, or sol, of the rover mission on Mars April 8, 2009. The mound on the horizon in the upper left is informally called \"Von Braun\" and is one of the features that rover team has designated as a possible investigation site in future months. From the location where Spirit was when the image was taken, Von Braun is about 160 meters (525 feet) away. http://photojournal.jpl.nasa.gov/catalog/PIA11996",
+        "credit": "NASA/JPL-Caltech",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA11996/PIA11996~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA11996/PIA11996~small.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA11996/PIA11996~small.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA11996",
+        "width": 640,
+        "height": 640,
+        "origin": "snapshot"
+      },
+      {
+        "id": "PIA07410",
+        "rover": "spirit",
+        "sol": null,
+        "camera": null,
+        "takenAt": "2005-03-03T00:00:00.000Z",
+        "title": "Spirit 360-Degree View on Sol 409 (vertical)",
+        "caption": "NASA's Mars Exploration Rover Spirit used its navigation camera to take the images combined into this 360-degree view of the rover's surroundings on Spirit's 409th martian day, or sol (Feb. 26, 2005). Spirit had driven 2 meters (7 feet) on this sol to get in position on \"Cumberland Ridge\" for looking into \"Tennessee Valley\" to the east. This location is catalogued as Spirit's Site 108. Rover-wheel tracks from climbing the ridge are visible on the right. The summit of \"Husband Hill\" is at the center, to the south. This view is presented in a vertical projection with geometric and brightness seam correction. http://photojournal.jpl.nasa.gov/catalog/PIA07410",
+        "credit": "NASA/JPL-Caltech",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA07410/PIA07410~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA07410/PIA07410~medium.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA07410/PIA07410~large.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA07410",
+        "width": 1920,
+        "height": 1920,
+        "origin": "snapshot"
+      },
+      {
+        "id": "PIA05248",
+        "rover": "spirit",
+        "sol": null,
+        "camera": null,
+        "takenAt": "2004-01-23T06:00:00.000Z",
+        "title": "MGS MOC Image of Mars Exploration Rover, Spirit, on Mars",
+        "caption": "MGS MOC Image of Mars Exploration Rover, Spirit, on Mars",
+        "credit": "NASA/JPL/Malin Space Science Systems",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA05248/PIA05248~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA05248/PIA05248~medium.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA05248/PIA05248~large.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA05248",
+        "width": 1919,
+        "height": 1439,
+        "origin": "snapshot"
+      },
+      {
+        "id": "PIA12002",
+        "rover": "spirit",
+        "sol": null,
+        "camera": null,
+        "takenAt": "2009-05-01T17:09:19.000Z",
+        "title": "Spirit Slipping in Soft Ground, Sol 1889",
+        "caption": "NASA's Mars Exploration Rover Spirit slipped in soft ground during short backward drives on the 1,886th and 1,889th Martian days, or sols, of the rover's mission on Mars (April 23 and 26, 2009). Spirit used its front hazard-avoidance camera after driving on Sol 1889 to get this wide-angle view, which shows the soil disturbed by the drives. Spirit drove 1.11 meters (3.6 feet) on Sol 1889 and 1.68 meters (5.5 feet) on Sol 1886. The rover drags its right front wheel, which no longer rotates. For scale, the distance between the wheel tracks is about 1 meter (40 inches). This view is looking northward, with Husband Hill on the horizon. http://photojournal.jpl.nasa.gov/catalog/PIA12002",
+        "credit": "NASA/JPL-Caltech",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA12002/PIA12002~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA12002/PIA12002~small.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA12002/PIA12002~small.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA12002",
+        "width": 640,
+        "height": 640,
+        "origin": "snapshot"
+      },
+      {
+        "id": "PIA12007",
+        "rover": "spirit",
+        "sol": null,
+        "camera": null,
+        "takenAt": "2009-05-11T20:47:46.000Z",
+        "title": "Spirit Wheels Digging into Soft Ground, Sol 1899",
+        "caption": "Wheel slippage during attempts to extricate NASA's Mars Rover Spirit from a patch of soft ground during the preceding two weeks had partially buried the wheels by the 1,899th Martian day, or sol, of the Spirit's mission on Mars (May 6, 2009). Spirit took this image with its front hazard-avoidance camera on Sol 1899. With Spirit in the position shown here, the rover team temporarily suspended driving attempts while studying the ground around Spirit and planning simulation tests of driving options with a test rover at NASA's Jet Propulsion Laboratory in Pasadena, Calif. Driving attempts between the time Spirit took a similar image (PIA12002) 10 sols earlier and when this image was taken moved the rover a total of about 36 centimeters (14 inches). While driving backwards, the rover drags its right front wheel, which no longer rotates. For scale, the distance between the wheel tracks is about 1 meter (40 inches). This view is looking northward, with Husband Hill on the horizon. http://photojournal.jpl.nasa.gov/catalog/PIA12007",
+        "credit": "NASA/JPL-Caltech",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA12007/PIA12007~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA12007/PIA12007~small.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA12007/PIA12007~small.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA12007",
+        "width": 640,
+        "height": 640,
+        "origin": "snapshot"
+      },
+      {
+        "id": "PIA05032",
+        "rover": "spirit",
+        "sol": null,
+        "camera": null,
+        "takenAt": "2004-01-09T00:00:00.000Z",
+        "title": "From Spirit's Perspective",
+        "caption": "This frame from an animation shows the perspective from the navigation camera on the Mars Exploration Rover Spirit before its automated stand-up process. After standing up, the rover is approximately 12 inches higher off of the lander, resulting in a better view of the surrounding terrain. An animation is available at http://photojournal.jpl.nasa.gov/catalog/PIA05032",
+        "credit": "NASA/JPCaltech",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA05032/PIA05032~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA05032/PIA05032~small.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA05032/PIA05032~small.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA05032",
+        "width": 640,
+        "height": 640,
+        "origin": "snapshot"
+      },
+      {
+        "id": "PIA11990",
+        "rover": "spirit",
+        "sol": null,
+        "camera": null,
+        "takenAt": "2009-04-20T20:53:59.000Z",
+        "title": "After a Spirit Drive West of Home Plate",
+        "caption": "NASA's Mars Exploration Rover Spirit drove 6.98 meters (22.9 feet) southeastward on the 1,871st Martian day, or sol, of the rover's mission on Mars (April 8, 2009). As usual since losing the use of its right-front wheel in 2006, Spirit drove backward, dragging the immobile wheel. The rover used its front hazard-avoidance camera after the drive to capture this view looking back at the ground covered. For scale, the distance between the parallel wheel tracks is about 1 meter (40 inches). The drive added to progress in trekking counterclockwise around a low plateau called \"Home Plate.\" Spirit is driving through a valley on the west side of the plateau. Home Plate is not within this image. The hill on the horizon in the upper right is Husband Hill, the summit of which is about 750 meters (nearly half a mile) to the north of Spirit's position. Following this drive, Spirit experienced difficulties that prevented driving during the subsequent week. http://photojournal.jpl.nasa.gov/catalog/PIA11990",
+        "credit": "NASA/JPL-Caltech",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA11990/PIA11990~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA11990/PIA11990~small.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA11990/PIA11990~small.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA11990",
+        "width": 640,
+        "height": 640,
+        "origin": "snapshot"
+      },
+      {
+        "id": "PIA07089",
+        "rover": "spirit",
+        "sol": null,
+        "camera": null,
+        "takenAt": "2004-12-08T00:50:31.000Z",
+        "title": "Digital Elevation Map of Spirit Trek",
+        "caption": "This digital elevation map, produced from satellite data overlain on an image taken by the Mars Orbital Camera on NASA's Mars Global Surveyor spacecraft, shows changes in elevation along the trek of NASA's Mars Exploration Rover Spirit as of the rover's 328th martian day, or sol (Dec. 4, 2004). To that point, Spirit had driven a total of 3.89 kilometers (2.42 miles). The blue area represents the basaltic plains on the floor of Gusev Crater, about 20 meters (66 feet) below the rover's present location. Spirit crossed those plains for several months after landing to the west, off the left edge of this image. The greenish-blue area is the \"West Spur\" of the \"Columbia Hills,\" which Spirit reached on sol 156 (June 11, 2004). Since then, Spirit has been gradually ascending the slopes of the \"West Spur\" in an east-northeasterly direction. Southeast of the rover's current position is a brighter green area that represents an abrupt increase in slope where the \"West Spur\" meets the steeper flanks of the \"Columbia Hills.\" The yellow and red areas represent the highest slopes and peaks. A steep valley east of the rover's location appears, from orbiter images, to have layered outcrops. Scientists are directing the rover to a ridge overlooking the valley to get a better look at what lies ahead. http://photojournal.jpl.nasa.gov/catalog/PIA07089",
+        "credit": "NASA/JPL/MSSS/NMMNHS",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA07089/PIA07089~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA07089/PIA07089~small.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA07089/PIA07089~small.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA07089",
+        "width": 640,
+        "height": 498,
+        "origin": "snapshot"
+      },
+      {
+        "id": "PIA16440",
+        "rover": "spirit",
+        "sol": null,
+        "camera": null,
+        "takenAt": "2012-11-09T19:45:16.000Z",
+        "title": "Spirit Mars Rover in McMurdo Panorama",
+        "caption": "This 360-degree view, called the McMurdo panorama, from NASA Mars Exploration Rover Spirit, where the rover stayed on a small hill known as Low Ridge from April through October 2006.",
+        "credit": "NASA/JPL-Caltech/Cornell Univ./Arizona State Univ.",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA16440/PIA16440~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA16440/PIA16440~medium.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA16440/PIA16440~large.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA16440",
+        "width": 1919,
+        "height": 543,
+        "origin": "snapshot"
+      },
+      {
+        "id": "PIA05570",
+        "rover": "spirit",
+        "sol": null,
+        "camera": null,
+        "takenAt": "2004-03-15T19:32:14.000Z",
+        "title": "Bonneville",
+        "caption": "The rim and interior of a crater nicknamed \"Bonneville\" dominate this 180-degree, false-color mosaic of images taken by the panoramic camera of NASA's Mars Exploration Rover Spirit. Spirit recorded this view on the rover's 68th sol, March 12, 2004, one sol after reaching this location. The rover remaining here in part to get this very high-resolution, color mosaic, from which scientists can gain insight about the depth of the surface material at Bonneville and make future observation plans. On sol 71, Spirit was instructed to drive approximately 15 meters (49 feet) along the crater rim to a new vantage point. The image is a false-color composite made from frames taken with the camera's L2, L5 and L6 filters. http://photojournal.jpl.nasa.gov/catalog/PIA05570",
+        "credit": "NASA/JPL/Cornell",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA05570/PIA05570~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA05570/PIA05570~medium.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA05570/PIA05570~large.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA05570",
+        "width": 1919,
+        "height": 520,
+        "origin": "snapshot"
+      }
+    ],
+    "viking": [
+      {
+        "id": "PIA00565",
+        "rover": null,
+        "sol": null,
+        "camera": null,
+        "takenAt": "1997-02-28T03:03:08.000Z",
+        "title": "Viking Lander 1 U.S. Flag on Mars Surface",
+        "caption": "Viking Lander 1 U.S. Flag on Mars Surface",
+        "credit": "NASA/JPL",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA00565/PIA00565~thumb.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA00565/PIA00565~thumb.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA00565/PIA00565~thumb.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA00565",
+        "width": 207,
+        "height": 512,
+        "origin": "snapshot"
+      },
+      {
+        "id": "PIA10738",
+        "rover": null,
+        "sol": null,
+        "camera": null,
+        "takenAt": "2008-05-30T21:21:04.000Z",
+        "title": "Mars Surface near Viking Lander 1 Footpad",
+        "caption": "Mars Surface near Viking Lander 1 Footpad",
+        "credit": "NASA/JPL",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA10738/PIA10738~thumb.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA10738/PIA10738~thumb.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA10738/PIA10738~thumb.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA10738",
+        "width": 1744,
+        "height": 512,
+        "origin": "snapshot"
+      },
+      {
+        "id": "PIA00396",
+        "rover": null,
+        "sol": null,
+        "camera": null,
+        "takenAt": "1996-12-12T03:03:29.000Z",
+        "title": "Viking Lander 2 First Picture On The Surface Of Mars",
+        "caption": "Viking Lander 2 First Picture On The Surface Of Mars http://photojournal.jpl.nasa.gov/catalog/PIA00396",
+        "credit": "NASA/JPL",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA00396/PIA00396~thumb.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA00396/PIA00396~thumb.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA00396/PIA00396~thumb.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA00396",
+        "width": 1614,
+        "height": 512,
+        "origin": "snapshot"
+      },
+      {
+        "id": "9141929",
+        "rover": null,
+        "sol": null,
+        "camera": null,
+        "takenAt": "1975-08-20T00:00:00.000Z",
+        "title": "Launch Vehicles",
+        "caption": "The Titan III-Centaur carrying the Viking 1 Lander lifted off on August 20, 1975. The Viking Lander conducted a detailed scientific investigation of the planet Mars.",
+        "credit": "NASA/MSFC",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/9141929/9141929~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/9141929/9141929~medium.jpg",
+          "large": "https://images-assets.nasa.gov/image/9141929/9141929~medium.jpg"
+        },
+        "link": "https://images.nasa.gov/details/9141929",
+        "width": 625,
+        "height": 1280,
+        "origin": "snapshot"
+      },
+      {
+        "id": "NHQ201707210014",
+        "rover": null,
+        "sol": null,
+        "camera": null,
+        "takenAt": "2017-07-21T00:00:00.000Z",
+        "title": "NASM Mars Day",
+        "caption": "Visitors learn about the Viking landers at the Smithsonian Institution’s National Air and Space Museum Mars Day, an annual event celebrating the Red Planet with exhibits, speakers, and educational activities, Friday, July 21, 2017 in Washington. Photo Credit: (NASA/Aubrey Gemignani)",
+        "credit": "NASA/NASA/Aubrey Gemignani",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/NHQ201707210014/NHQ201707210014~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/NHQ201707210014/NHQ201707210014~medium.jpg",
+          "large": "https://images-assets.nasa.gov/image/NHQ201707210014/NHQ201707210014~large.jpg"
+        },
+        "link": "https://images.nasa.gov/details/NHQ201707210014",
+        "width": 1920,
+        "height": 1280,
+        "origin": "snapshot"
+      },
+      {
+        "id": "PIA01443",
+        "rover": null,
+        "sol": null,
+        "camera": null,
+        "takenAt": "1998-07-03T14:03:15.000Z",
+        "title": "Mars Orbiter Camera Acquires High Resolution Stereoscopic Images of the Viking One Landing Site",
+        "caption": "This image of the vicinity of the Viking Lander 1 was captured by NASA Mars Global Surveyor MOC camera. site. 3D glasses are necessary to identify surface detail.",
+        "credit": "NASA/JPL/Malin Space Science Systems",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA01443/PIA01443~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA01443/PIA01443~small.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA01443/PIA01443~small.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA01443",
+        "width": 640,
+        "height": 640,
+        "origin": "snapshot"
+      },
+      {
+        "id": "101-KSC-75P-110",
+        "rover": null,
+        "sol": null,
+        "camera": null,
+        "takenAt": "1975-02-06T00:00:00.000Z",
+        "title": "KSC-75p-110",
+        "caption": "CAPE CANAVERAL, Fla. -- At the Kennedy Space Center in Florida, technicians inspect the Viking Lander 2 in Kennedy's Spacecraft Assembly and Encapsulation Facility 1. The first Viking is scheduled for launch from Launch Complex 41 no earlier than Aug. 11, 1975, the second, no earlier than Aug. 21, 1975. Once in orbit around Mars, the lander will detach and descend to the planet's surface to conduct further investigation. The Viking's 440-million-mile journey to the Red Planet will take about 11 months. Photo Credit: NASA",
+        "credit": "NASA/NASA or National Aeronautics and Space Administration",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/101-KSC-75P-110/101-KSC-75P-110~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/101-KSC-75P-110/101-KSC-75P-110~medium.jpg",
+          "large": "https://images-assets.nasa.gov/image/101-KSC-75P-110/101-KSC-75P-110~large.jpg"
+        },
+        "link": "https://images.nasa.gov/details/101-KSC-75P-110",
+        "width": 1920,
+        "height": 1537,
+        "origin": "snapshot"
+      },
+      {
+        "id": "ARC-1963-A-31494",
+        "rover": null,
+        "sol": null,
+        "camera": null,
+        "takenAt": "1963-10-14T00:00:00.000Z",
+        "title": "ARC-1963-A-31494",
+        "caption": "Dr H. 'Chuck' Klein (l) with Dr R. Young looking into the Mars box (simulator), which simulated the environment of Mars for the preparation of life sciences experiments for the Viking lander.",
+        "credit": "NASA/Emerson Shaw",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/ARC-1963-A-31494/ARC-1963-A-31494~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/ARC-1963-A-31494/ARC-1963-A-31494~medium.jpg",
+          "large": "https://images-assets.nasa.gov/image/ARC-1963-A-31494/ARC-1963-A-31494~large.jpg"
+        },
+        "link": "https://images.nasa.gov/details/ARC-1963-A-31494",
+        "width": 1920,
+        "height": 1280,
+        "origin": "snapshot"
+      },
+      {
+        "id": "101-KSC-75P-12",
+        "rover": null,
+        "sol": null,
+        "camera": null,
+        "takenAt": "1975-01-07T00:00:00.000Z",
+        "title": "KSC-75p-12",
+        "caption": "KENNEDY SPACE CENTER, FLA. -- Technicians prepared for removal of Viking Lander 1's aeroshell cover in KSC's Spacecraft Assembly and Encapsulation Facility 2 (SAEF-2) today. The cover remains over the Lander throughout its 440,000,000-mile journey to Mars. After the Lander separates from the Orbiter, the aeroshell will help to decelerate the speed of descent and will serve as a heat shield. After the aeroshell separates, the Lander's parachute will deploy at about 4,000 feet altitude to further slow descent for a soft landing on the Red Planet. The Kennedy Space Center will launch the first Viking from Complex 41, Cape Canaveral, no earlier than Aug. 11. The second Viking will be launched no earlier than Aug. 21.",
+        "credit": "NASA/NASA or National Aeronautics and Space Administration",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/101-KSC-75P-12/101-KSC-75P-12~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/101-KSC-75P-12/101-KSC-75P-12~medium.jpg",
+          "large": "https://images-assets.nasa.gov/image/101-KSC-75P-12/101-KSC-75P-12~large.jpg"
+        },
+        "link": "https://images.nasa.gov/details/101-KSC-75P-12",
+        "width": 1920,
+        "height": 1504,
+        "origin": "snapshot"
+      },
+      {
+        "id": "101-ksc-76pc-303",
+        "rover": null,
+        "sol": null,
+        "camera": null,
+        "takenAt": "1974-02-11T00:00:00.000Z",
+        "title": "101-KSC-76PC-303",
+        "caption": "This is an artist's conception of the sequence of events that will take place just prior to landing a life-detection laboratory on the surface of Mars on July 4, 1976. Above right, the Viking spacecraft, composed of an orbiter and a lander, has been in orbit around the Red Planet since June 19, 1976, taking pictures of the planned landing site to ascertain its safety before releasing the lander (top, left) for its threeto five-hour descent. Protected by aeroshells, the heat-sterilized lander hurtles into the thin Martian atmosphere at a speed of about 10,000 mph, to be slowed first by aerodynamic drag until the shell is discarded, then by parachute (center) and finally by retrorockets to assure a gentle landing. Instruments will study the structure and composition of the Martian atmosphere as the lander drifts down. Viking 2 is scheduled to arrive at Mars on Aug. 7 and touch down on the surface on Sept. 4.",
+        "credit": "NASA/KSC",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/101-ksc-76pc-303/101-ksc-76pc-303~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/101-ksc-76pc-303/101-ksc-76pc-303~medium.jpg",
+          "large": "https://images-assets.nasa.gov/image/101-ksc-76pc-303/101-ksc-76pc-303~large.jpg"
+        },
+        "link": "https://images.nasa.gov/details/101-ksc-76pc-303",
+        "width": 1505,
+        "height": 1920,
+        "origin": "snapshot"
+      },
+      {
+        "id": "101-KSC-75PC-167",
+        "rover": null,
+        "sol": null,
+        "camera": null,
+        "takenAt": "1975-03-27T00:00:00.000Z",
+        "title": "KSC-75pc-167",
+        "caption": "KENNEDY SPACE CENTER, FLA. -- The mated orbiter and lander for Viking A were encapsulated within a Centaur shroud at Spacecraft Assembly and Encapsulation Facility 2 (SAEF-2) today. The spacecraft, one of two to be launched toward Mars atop Titan_Centaurs in August, is to be moved to Launch Complex 41 on March 31 for extensive testing. KSC's Unmanned Launch Operations Directorate is scheduled to launch the twin Vikings during a 10-day period in August.",
+        "credit": "NASA/NASA or National Aeronautics and Space Administration",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/101-KSC-75PC-167/101-KSC-75PC-167~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/101-KSC-75PC-167/101-KSC-75PC-167~medium.jpg",
+          "large": "https://images-assets.nasa.gov/image/101-KSC-75PC-167/101-KSC-75PC-167~large.jpg"
+        },
+        "link": "https://images.nasa.gov/details/101-KSC-75PC-167",
+        "width": 1488,
+        "height": 1920,
+        "origin": "snapshot"
+      },
+      {
+        "id": "PIA26674",
+        "rover": null,
+        "sol": null,
+        "camera": null,
+        "takenAt": "2025-12-03T00:00:00.000Z",
+        "title": "Researchers Test Mars Drone Software in Death Valley",
+        "caption": "The work was among 25 projects funded by NASA’s Mars Exploration Program this past year to push the limits of future technologies. Sand dunes confused the navigation algorithm of the Ingenuity Mars helicopter during several of its last flights, including its 72nd and final flight on the Red Planet in January 2024. The navigation software in development would help future rotorcraft track the surface of especially bland, featureless terrain similar to the barren Dumont Dunes. Tests also included flights over a region in Death Valley called Mars Hill, which is littered with rubbly volcanic rocks and has been used by NASA’s Mars researchers since the 1970s, during preparations for the Viking lander missions.",
+        "credit": "NASA/JPL-Caltech",
+        "sources": {
+          "small": "https://images-assets.nasa.gov/image/PIA26674/PIA26674~small.jpg",
+          "medium": "https://images-assets.nasa.gov/image/PIA26674/PIA26674~medium.jpg",
+          "large": "https://images-assets.nasa.gov/image/PIA26674/PIA26674~large.jpg"
+        },
+        "link": "https://images.nasa.gov/details/PIA26674",
+        "width": 1920,
+        "height": 1279,
+        "origin": "snapshot"
+      }
+    ]
+  }
+}

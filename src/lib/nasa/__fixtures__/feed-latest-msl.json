@@ -1,0 +1,13 @@
+{
+  "latest": "2026-12-10T22:00:58Z",
+  "new_count": 379,
+  "sol_count": 144,
+  "latest_sols": [
+    5099,
+    5098,
+    5096
+  ],
+  "total": 1490194,
+  "type": "msl-latest-images-1.1",
+  "latest_sol": 5099
+}

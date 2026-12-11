@@ -20,7 +20,7 @@ al menos una interacción que no se vea en otros proyectos ("Tu día en Marte").
 ## Fases
 
 ### Fase 0 — Preparación (media jornada)
-- [ ] Leer la doc de Next 16.5 (confirmado: `next/cache` exporta `cacheLife` y `cacheTag` estables) sobre `"use cache"`, `cacheLife`, `cacheTag`, Route Handlers.
+- [x] Leer la doc de Next 16.5 (está en `node_modules/next/dist/docs/` tras `npm install`) sobre `"use cache"`, `cacheLife`, `cacheTag`, Route Handlers.
 - [x] Resolver la sintaxis de filtros del feed (sol, cámara) y comprobar CORS. Anotar el resultado
       en `ARCHITECTURE.md` §3. → `&sol=N` funciona; cámara se filtra en servidor; CORS abierto.
 - [x] Verificar la fórmula del sol → era incorrecta; corregida en `ARCHITECTURE.md` §9.
@@ -42,13 +42,14 @@ Código escrito 2026-12-10; falta verlo en `npm run dev`.
 **Hecho cuando:** la portada ya se ve "terminada" en móvil y escritorio, aunque aún sin datos vivos.
 
 ### Fase 2 — Capa de datos (1 jornada)
-- [ ] `lib/nasa/types.ts` y `lib/mars/rovers.ts` (datos estáticos de misiones).
-- [ ] `lib/nasa/mars-feed.ts`: fetch, timeout, reintento y normalización a `MarsPhoto`. Dos formas
+- [x] `lib/nasa/types.ts` y `lib/mars/rovers.ts` (datos estáticos de misiones).
+- [x] `lib/nasa/mars-feed.ts`: fetch, timeout, reintento y normalización a `MarsPhoto`. Dos formas
       de respuesta: listado general (`total_results`) y por sol (`&sol=N`, `num_images`).
-- [ ] `lib/nasa/image-library.ts` con consultas curadas.
-- [ ] `scripts/make-snapshot.mjs` + `data/snapshot/*.json` + `lib/nasa/fallback.ts`.
-- [ ] `api/health/route.ts`.
-- [ ] Tests unitarios de los normalizadores con respuestas guardadas como fixtures.
+- [x] `lib/nasa/image-library.ts` con consultas curadas.
+- [x] `scripts/make-snapshot.mts` (`npm run snapshot`) + `data/snapshot/snapshot.json` + `lib/nasa/fallback.ts`.
+      ⚠ El snapshot actual es mínimo (5 fotos, de los fixtures): ejecutar `npm run snapshot` en una máquina con acceso a NASA.
+- [x] `api/health/route.ts`.
+- [x] Tests unitarios de los normalizadores con respuestas guardadas como fixtures (Vitest, `npm test`: 35 tests).
 
 **Hecho cuando:** con la red cortada (o NASA simulada caída) las funciones devuelven el snapshot
 con `origin: "snapshot"`.
@@ -62,7 +63,7 @@ con `origin: "snapshot"`.
 **Hecho cuando:** un usuario puede abrir `/gallery`, filtrar y ver una foto ampliada con su crédito.
 
 ### Fase 4 — "Tu día en Marte" (1 jornada)  ← **el diferenciador**
-- [ ] `lib/mars/sol.ts` con tests (casos: fecha previa al aterrizaje, hoy, sol sin fotos, cambio de
+- [x] `lib/mars/sol.ts` con tests (adelantado en la Fase 2) (casos: fecha previa al aterrizaje, hoy, sol sin fotos, cambio de
       sol dentro del mismo día). Usar Mars Sol Date + longitud, ver `ARCHITECTURE.md` §9.
 - [ ] `/my-sol`: selector de fecha, resultado por rover, estados vacíos amables.
 - [ ] Tarjeta compartible (opcional): imagen + "Tu cumpleaños fue el sol N en Marte".

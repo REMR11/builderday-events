@@ -23,9 +23,16 @@ Marte": qué vio cada rover en el sol equivalente a una fecha elegida por el usu
 Sin dependencias nuevas en la fase 1. Se evalúa añadir una librería de animación solo si el CSS
 no alcanza.
 
-> ⚠ **Next.js 16 difiere de versiones anteriores.** `node_modules/next/dist/docs/` no existe en
-> este repo, así que antes de codificar hay que leer la documentación oficial de 16.x sobre
-> `"use cache"`, `cacheLife`, `cacheTag`, Route Handlers y `params`/`searchParams` asíncronos.
+> ✅ **Next.js 16 difiere de versiones anteriores.** Con una instalación limpia la documentación
+> de la versión exacta está en `node_modules/next/dist/docs/` (leída el 2026-12-10). Puntos que
+> afectan al diseño:
+> - Los errores lanzados dentro de `"use cache"` se serializan y pierden su tipo: las funciones en
+>   caché devuelven `{ ok, data | reason }` en lugar de lanzar.
+> - `cacheLife` puede llamarse condicionalmente: éxito → minutos/días, fallo → `"seconds"`.
+> - En serverless (Vercel) la caché en memoria de `"use cache"` no persiste entre peticiones;
+>   si NASA recibe demasiadas llamadas, pasar a `"use cache: remote"`.
+> - Los Route Handlers no admiten `export const revalidate`/`dynamic` con Cache Components;
+>   `/api/health` usa `await connection()` para ejecutarse siempre en tiempo de petición.
 
 ## 3. Fuentes de datos (verificadas el 2026-12-10)
 
@@ -145,7 +152,7 @@ Los componentes **solo** conocen `MarsPhoto`. Cambiar o añadir una fuente impli
 
 - Con `cacheComponents: true`, lo que accede a datos dinámicos debe quedar dentro de `<Suspense>` o
   usar `"use cache"`. Todo acceso a NASA va en funciones con `"use cache"` y `cacheLife`.
-- Perfiles de caché propuestos (⚠ **verificar** nombres y valores exactos en la doc de 16.5):
+- Perfiles de caché (✅ implementados en `lib/nasa/mars-feed.ts` e `image-library.ts`):
   - Feed "latest" y últimas fotos: ~10–15 min (`cacheTag("latest")`).
   - Fotos de un sol concreto: horas/días (los datos de un sol pasado no cambian).
   - Image Library y datos de misiones: ~1 día.

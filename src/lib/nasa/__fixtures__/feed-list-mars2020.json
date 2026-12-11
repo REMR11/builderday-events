@@ -1,0 +1,85 @@
+{
+  "images": [
+    {
+      "sol": 2064,
+      "image_files": {
+        "medium": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/shrlc/SI3_2064_0850201241_457ECM_N0930254SRLC08061_0000LMJ01_800.jpg",
+        "small": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/shrlc/SI3_2064_0850201241_457ECM_N0930254SRLC08061_0000LMJ01_320.jpg",
+        "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/shrlc/SI3_2064_0850201241_457ECM_N0930254SRLC08061_0000LMJ01.png",
+        "large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/shrlc/SI3_2064_0850201241_457ECM_N0930254SRLC08061_0000LMJ01_1200.jpg"
+      },
+      "imageid": "SI3_2064_0850201241_457ECM_N0930254SRLC08061_0000LMJ",
+      "camera": {
+        "instrument": "SHERLOC_WATSON",
+        "filter_name": "OPEN"
+      },
+      "caption": "NASA's Mars Perseverance rover acquired this image using its SHERLOC  WATSON camera, located on the turret at the end of the rover's robotic arm. \n\nThis image was acquired on Dec. 10, 2026 (Sol 2064) at the local mean solar time of 20:39:45.",
+      "sample_type": "Full",
+      "date_taken_mars": "Sol-02064M20:39:45.656",
+      "credit": "NASA/JPL-Caltech",
+      "date_taken_utc": "2026-12-10T19:26:31.035",
+      "json_link": "https://mars.nasa.gov/rss/api/?feed=raw_images&category=mars2020&feedtype=json&id=SI3_2064_0850201241_457ECM_N0930254SRLC08061_0000LMJ",
+      "link": "https://mars.nasa.gov/mars2020/multimedia/raw-images/SI3_2064_0850201241_457ECM_N0930254SRLC08061_0000LMJ",
+      "drive": "254",
+      "title": "Mars Perseverance Sol 2064: WATSON Camera ",
+      "site": 93,
+      "date_received": "2026-12-10T21:58:56Z"
+    },
+    {
+      "sol": 2064,
+      "image_files": {
+        "medium": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/shrlc/SIF_2064_0850201241_457EBY_N0930254SRLC08061_0000LMJ01_800.jpg",
+        "small": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/shrlc/SIF_2064_0850201241_457EBY_N0930254SRLC08061_0000LMJ01_320.jpg",
+        "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/shrlc/SIF_2064_0850201241_457EBY_N0930254SRLC08061_0000LMJ01.png",
+        "large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/shrlc/SIF_2064_0850201241_457EBY_N0930254SRLC08061_0000LMJ01_1200.jpg"
+      },
+      "imageid": "SIF_2064_0850201241_457EBY_N0930254SRLC08061_0000LMJ",
+      "camera": {
+        "instrument": "SHERLOC_WATSON",
+        "filter_name": "OPEN"
+      },
+      "caption": "NASA's Mars Perseverance rover acquired this image using its SHERLOC  WATSON camera, located on the turret at the end of the rover's robotic arm. \n\nThis image was acquired on Dec. 10, 2026 (Sol 2064) at the local mean solar time of 20:39:45.",
+      "sample_type": "Full",
+      "date_taken_mars": "Sol-02064M20:39:45.656",
+      "credit": "NASA/JPL-Caltech",
+      "date_taken_utc": "2026-12-10T19:26:31.035",
+      "json_link": "https://mars.nasa.gov/rss/api/?feed=raw_images&category=mars2020&feedtype=json&id=SIF_2064_0850201241_457EBY_N0930254SRLC08061_0000LMJ",
+      "link": "https://mars.nasa.gov/mars2020/multimedia/raw-images/SIF_2064_0850201241_457EBY_N0930254SRLC08061_0000LMJ",
+      "drive": "254",
+      "title": "Mars Perseverance Sol 2064: WATSON Camera ",
+      "site": 93,
+      "date_received": "2026-12-10T21:58:56Z"
+    },
+    {
+      "sol": 2064,
+      "image_files": {
+        "medium": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/ncam/NLF_2064_0850173255_489ECM_N0930254NCAM00709_09_090J01_800.jpg",
+        "small": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/ncam/NLF_2064_0850173255_489ECM_N0930254NCAM00709_09_090J01_320.jpg",
+        "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/ncam/NLF_2064_0850173255_489ECM_N0930254NCAM00709_09_090J01.png",
+        "large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/ncam/NLF_2064_0850173255_489ECM_N0930254NCAM00709_09_090J01_1200.jpg"
+      },
+      "imageid": "NLF_2064_0850173255_489ECM_N0930254NCAM00709_09_090J",
+      "camera": {
+        "instrument": "NAVCAM_LEFT",
+        "filter_name": "OPEN"
+      },
+      "caption": "NASA's Mars Perseverance rover acquired this image using its onboard Left Navigation Camera (Navcam). The camera is located high on the rover's mast and aids in driving. \n\nThis image was acquired on Dec. 10, 2026 (Sol 2064) at the local mean solar time of 13:05:43.",
+      "sample_type": "Full",
+      "date_taken_mars": "Sol-02064M13:05:43.000",
+      "credit": "NASA/JPL-Caltech",
+      "date_taken_utc": "2026-12-10T11:40:00.157",
+      "json_link": "https://mars.nasa.gov/rss/api/?feed=raw_images&category=mars2020&feedtype=json&id=NLF_2064_0850173255_489ECM_N0930254NCAM00709_09_090J",
+      "link": "https://mars.nasa.gov/mars2020/multimedia/raw-images/NLF_2064_0850173255_489ECM_N0930254NCAM00709_09_090J",
+      "drive": "254",
+      "title": "Mars Perseverance Sol 2064: Left Navigation Camera (Navcam)",
+      "site": 93,
+      "date_received": "2026-12-10T21:58:56Z"
+    }
+  ],
+  "per_page": "3",
+  "total_results": 579942,
+  "type": "mars2020-images-list-1.1",
+  "page": 0,
+  "mission": "mars2020",
+  "total_images": 1057539
+}

@@ -1,0 +1,185 @@
+{
+  "collection": {
+    "version": "1.1",
+    "href": "http://images-api.nasa.gov/search?q=mars%20curiosity&media_type=image",
+    "metadata": {
+      "total_hits": 1648
+    },
+    "items": [
+      {
+        "href": "https://images-assets.nasa.gov/image/LRC-2013-00663/collection.json",
+        "data": [
+          {
+            "center": "LRC",
+            "date_created": "2013-10-24T00:00:00Z",
+            "description": "Mars Curiosity Wheel Mock-up",
+            "keywords": [
+              "Mars",
+              "Curiosity"
+            ],
+            "media_type": "image",
+            "nasa_id": "LRC-2013-00663",
+            "title": "Mars Curiosity Wheel Mock-up",
+            "photographer": "Sandra Gibbs"
+          }
+        ],
+        "links": [
+          {
+            "href": "https://images-assets.nasa.gov/image/LRC-2013-00663/LRC-2013-00663~medium.jpg",
+            "rel": "alternate",
+            "render": "image",
+            "width": 1280,
+            "height": 359
+          },
+          {
+            "href": "https://images-assets.nasa.gov/image/LRC-2013-00663/LRC-2013-00663~small.jpg",
+            "rel": "alternate",
+            "render": "image",
+            "width": 640,
+            "height": 180
+          },
+          {
+            "href": "https://images-assets.nasa.gov/image/LRC-2013-00663/LRC-2013-00663~thumb.jpg",
+            "rel": "preview",
+            "render": "image",
+            "width": 640,
+            "height": 180
+          },
+          {
+            "href": "https://images-assets.nasa.gov/image/LRC-2013-00663/LRC-2013-00663~large.jpg",
+            "rel": "alternate",
+            "render": "image",
+            "width": 1920,
+            "height": 538
+          },
+          {
+            "href": "https://images-assets.nasa.gov/image/LRC-2013-00663/LRC-2013-00663~orig.tif",
+            "rel": "canonical",
+            "render": "image",
+            "width": 9000,
+            "height": 2522
+          }
+        ]
+      },
+      {
+        "href": "https://images-assets.nasa.gov/image/PIA24921/collection.json",
+        "data": [
+          {
+            "center": "JPL",
+            "date_created": "2022-09-14T00:00:00Z",
+            "description": "Intriguing Martian rocks surround NASA's Perseverance rover in this panorama showing an ancient river delta, made from images captured by the Mastcam-Z camera system.",
+            "keywords": [
+              "Mars",
+              "Perseverance (Rover)"
+            ],
+            "media_type": "image",
+            "nasa_id": "PIA24921",
+            "title": "Detailed Panorama of Mars' Jezero Crater Delta"
+          }
+        ],
+        "links": [
+          {
+            "href": "https://images-assets.nasa.gov/image/PIA24921/PIA24921~medium.jpg",
+            "rel": "alternate",
+            "render": "image",
+            "width": 1280,
+            "height": 359
+          },
+          {
+            "href": "https://images-assets.nasa.gov/image/PIA24921/PIA24921~small.jpg",
+            "rel": "alternate",
+            "render": "image",
+            "width": 640,
+            "height": 180
+          },
+          {
+            "href": "https://images-assets.nasa.gov/image/PIA24921/PIA24921~thumb.jpg",
+            "rel": "preview",
+            "render": "image",
+            "width": 640,
+            "height": 180
+          },
+          {
+            "href": "https://images-assets.nasa.gov/image/PIA24921/PIA24921~large.jpg",
+            "rel": "alternate",
+            "render": "image",
+            "width": 1920,
+            "height": 538
+          },
+          {
+            "href": "https://images-assets.nasa.gov/image/PIA24921/PIA24921~orig.tif",
+            "rel": "canonical",
+            "render": "image",
+            "width": 9000,
+            "height": 2522
+          }
+        ]
+      },
+      {
+        "href": "https://images-assets.nasa.gov/image/PIA22228/collection.json",
+        "data": [
+          {
+            "center": "JPL",
+            "date_created": "2018-02-13T00:00:00Z",
+            "description": "This view from orbit shows the area where Opportunity worked, at the head of Perseverance Valley.",
+            "keywords": [
+              "Mars",
+              "Opportunity (Rover)"
+            ],
+            "media_type": "image",
+            "nasa_id": "PIA22228",
+            "title": "From 'Tribulation' to 'Perseverance' on Mars"
+          }
+        ],
+        "links": [
+          {
+            "href": "https://images-assets.nasa.gov/image/PIA22228/PIA22228~medium.jpg",
+            "rel": "alternate",
+            "render": "image",
+            "width": 1280,
+            "height": 359
+          },
+          {
+            "href": "https://images-assets.nasa.gov/image/PIA22228/PIA22228~small.jpg",
+            "rel": "alternate",
+            "render": "image",
+            "width": 640,
+            "height": 180
+          },
+          {
+            "href": "https://images-assets.nasa.gov/image/PIA22228/PIA22228~thumb.jpg",
+            "rel": "preview",
+            "render": "image",
+            "width": 640,
+            "height": 180
+          },
+          {
+            "href": "https://images-assets.nasa.gov/image/PIA22228/PIA22228~large.jpg",
+            "rel": "alternate",
+            "render": "image",
+            "width": 1920,
+            "height": 538
+          },
+          {
+            "href": "https://images-assets.nasa.gov/image/PIA22228/PIA22228~orig.tif",
+            "rel": "canonical",
+            "render": "image",
+            "width": 9000,
+            "height": 2522
+          }
+        ]
+      },
+      {
+        "href": "x",
+        "data": [
+          {
+            "nasa_id": "VIDEO-1",
+            "media_type": "video",
+            "title": "Perseverance video"
+          }
+        ],
+        "links": []
+      }
+    ]
+  }
+}
