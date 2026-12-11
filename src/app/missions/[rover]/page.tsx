@@ -22,7 +22,10 @@ export async function generateMetadata({ params }: PageProps<"/missions/[rover]"
 async function Archive({ mission }: { mission: Mission }) {
   const result = await getArchivePhotos(mission.slug);
   if (result.status !== "ok") return <Unavailable source="NASA Image and Video Library" />;
-  const [lead, ...rest] = result.data.photos;
+  // Primero fotos reales: ilustraciones, mapas y diagramas van al final.
+  const isArt = (t: string) => /illustration|artist|concept|animation|graphic|diagram|map|chart|render/i.test(t);
+  const photos = [...result.data.photos].sort((a, b) => Number(isArt(a.title)) - Number(isArt(b.title)));
+  const [lead, ...rest] = photos;
   if (!lead) return <p className="text-dust">La Image Library no devolvió fotos para esta misión.</p>;
   return (
     <>
