@@ -47,7 +47,15 @@ async function Archive({ mission }: { mission: Mission }) {
   );
 }
 
-export default async function MissionPage({ params }: PageProps<"/missions/[rover]">) {
+export default function MissionPage({ params }: PageProps<"/missions/[rover]">) {
+  return (
+    <Suspense fallback={<Loading label="la misión" className="mx-6 my-16 sm:mx-10" />}>
+      <MissionContent params={params} />
+    </Suspense>
+  );
+}
+
+async function MissionContent({ params }: { params: PageProps<"/missions/[rover]">["params"] }) {
   const mission = findMission((await params).rover);
   if (!mission) notFound();
   const rover = mission.rover ? ROVERS[mission.rover] : null;
