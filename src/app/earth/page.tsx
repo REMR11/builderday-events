@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
-import { EarthFigure } from "@/components/sky/EarthPanels";
+import { EarthFigure, spinFrames } from "@/components/sky/EarthPanels";
+import { EarthSpin } from "@/components/sky/EarthSpin";
 import { Loading, Unavailable } from "@/components/ui/Unavailable";
 import { Section } from "@/components/ui/Section";
 import { formatDateUtc } from "@/lib/format";
@@ -19,6 +20,9 @@ async function EarthDay() {
   const images = result.data;
   return (
     <>
+      <div className="mx-auto mb-20 max-w-2xl">
+        <EarthSpin frames={spinFrames(images)} sizes="(min-width: 672px) 42rem, 100vw" />
+      </div>
       <p className="label mb-8">
         {images.length} fotos · {formatDateUtc(images[0].takenAt)} · de este a oeste, según gira el planeta
       </p>
@@ -27,8 +31,7 @@ async function EarthDay() {
           <li key={image.id}>
             <EarthFigure
               image={image}
-              preload={i === 0}
-              sizes="(min-width: 1024px) 26rem, (min-width: 640px) 50vw, 100vw"
+                            sizes="(min-width: 1024px) 26rem, (min-width: 640px) 50vw, 100vw"
             />
           </li>
         ))}

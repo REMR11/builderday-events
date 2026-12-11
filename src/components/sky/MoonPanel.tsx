@@ -24,7 +24,7 @@ export async function MoonPanel() {
         <figcaption className="label mt-3">Fig. · Render de NASA SVS para {formatDateTimeUtc(m.at)}</figcaption>
       </figure>
       <div>
-        <p className="text-title font-semibold capitalize">{m.phaseName}</p>
+        <p className="text-title capitalize">{m.phaseName}</p>
         <DataList
           className="mt-8"
           items={[

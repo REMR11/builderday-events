@@ -227,3 +227,15 @@ export function normalizeLibrarySearch(
   }
   return out;
 }
+
+/** Cámaras que suelen dar fotos en color y de paisaje, de mejor a peor, para portadas. */
+const SCENIC_CAMERAS = ["MCZ_", "MAST_", "NAVCAM", "NAV_", "FRONT_HAZCAM", "FHAZ"];
+
+/** Elige la foto más "de portada" de una lista (por cámara, conservando el orden reciente). */
+export function pickScenicPhoto(photos: MarsPhoto[]): MarsPhoto | null {
+  for (const prefix of SCENIC_CAMERAS) {
+    const hit = photos.find((p) => p.camera?.toUpperCase().startsWith(prefix));
+    if (hit) return hit;
+  }
+  return photos[0] ?? null;
+}

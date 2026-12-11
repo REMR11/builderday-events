@@ -150,3 +150,15 @@ describe("Image Library", () => {
     expect(photos.map((p) => p.id)).toEqual(["PIA24921"]);
   });
 });
+
+describe("pickScenicPhoto", () => {
+  const base = { rover: "perseverance", sol: 1, takenAt: null, title: "", caption: "", credit: "", sources: { small: "", medium: "", large: "" }, link: null, origin: "raw-feed" } as const;
+  it("prefiere Mastcam-Z, luego Navcam, luego la primera", async () => {
+    const { pickScenicPhoto } = await import("@/lib/nasa/normalize");
+    const p = (id: string, camera: string | null) => ({ ...base, id, camera });
+    expect(pickScenicPhoto([p("a", "SHERLOC_WATSON"), p("b", "NAVCAM_LEFT"), p("c", "MCZ_RIGHT")])?.id).toBe("c");
+    expect(pickScenicPhoto([p("a", "SHERLOC_WATSON"), p("b", "NAVCAM_LEFT")])?.id).toBe("b");
+    expect(pickScenicPhoto([p("a", null)])?.id).toBe("a");
+    expect(pickScenicPhoto([])).toBeNull();
+  });
+});

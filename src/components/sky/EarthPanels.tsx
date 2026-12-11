@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { EarthSpin, type SpinFrame } from "@/components/sky/EarthSpin";
 import { IndexRow } from "@/components/sky/TodayIndex";
 import { Unavailable } from "@/components/ui/Unavailable";
 import { formatDateTimeUtc, formatDateUtc, formatLatLon } from "@/lib/format";
@@ -39,7 +40,18 @@ export function EarthFigure({
   );
 }
 
-/** Portada: la foto más reciente de EPIC centrada en América. */
+const timeUtc = new Intl.DateTimeFormat("es", { hour: "2-digit", minute: "2-digit", hourCycle: "h23", timeZone: "UTC" });
+
+/** Cuadros para la animación (URLs de NASA; nada se guarda). */
+export function spinFrames(images: EarthImage[]): SpinFrame[] {
+  return images.map((img) => ({
+    id: img.id,
+    src: img.sources.medium,
+    label: `${timeUtc.format(new Date(img.takenAt))} UTC`,
+  }));
+}
+
+/** Portada: la Tierra girando con las tomas del último día de EPIC. */
 export async function EarthPreview() {
   const result = await getEarthImages();
   if (result.status !== "ok" || result.data.length === 0) {
@@ -47,8 +59,8 @@ export async function EarthPreview() {
   }
   const image = closestToLongitude(result.data, AMERICAS_LON) ?? result.data[0];
   return (
-    <div className="grid gap-10 md:grid-cols-[minmax(0,26rem)_1fr] md:items-center">
-      <EarthFigure image={image} sizes="(min-width: 768px) 26rem, 100vw" />
+    <div className="grid gap-10 md:grid-cols-[minmax(0,30rem)_1fr] md:items-center">
+      <EarthSpin frames={spinFrames(result.data)} sizes="(min-width: 768px) 30rem, 100vw" />
       <div className="max-w-prose space-y-4 text-dust">
         <p className="text-lg text-sand">
           {result.data.length} fotos de la Tierra completa, tomadas el {formatDateUtc(image.takenAt)} a

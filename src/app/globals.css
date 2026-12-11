@@ -23,10 +23,10 @@
   /* Tipografía */
   --text-display: clamp(3.25rem, 10vw, 9rem);
   --text-display--line-height: 0.88;
-  --text-display--letter-spacing: -0.05em;
+  --text-display--letter-spacing: -0.035em;
   --text-title: clamp(2rem, 4.5vw, 3.75rem);
   --text-title--line-height: 1;
-  --text-title--letter-spacing: -0.035em;
+  --text-title--letter-spacing: -0.02em;
   --text-label: 0.6875rem;
   --text-label--line-height: 1rem;
   --text-label--letter-spacing: 0.14em;
@@ -39,6 +39,7 @@
 @theme inline {
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --font-serif: var(--font-instrument-serif);
 }
 
 @layer base {
@@ -72,6 +73,15 @@
       transition-duration: 0.01ms !important;
       scroll-behavior: auto !important;
     }
+  }
+}
+
+/* Titulares editoriales: serif, sin negrita. */
+@layer base {
+  h1,
+  h2 {
+    font-family: var(--font-serif), Georgia, serif;
+    font-weight: 400;
   }
 }
 

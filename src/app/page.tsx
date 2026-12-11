@@ -1,4 +1,5 @@
 import { Suspense } from "react";
+import { LivePlate } from "@/components/photos/LivePlate";
 import { EarthIndexRow, EarthPreview } from "@/components/sky/EarthPanels";
 import { EventsIndexRow, EventsPreview } from "@/components/sky/EventsPanels";
 import { MoonIndexRow, MoonPanel } from "@/components/sky/MoonPanel";
@@ -17,10 +18,10 @@ export default function Home() {
       <section className="mx-auto grid w-full max-w-page gap-12 px-6 pb-12 pt-16 sm:px-10 lg:grid-cols-[1fr_28rem] lg:gap-16 lg:pt-24">
         <div>
           <p className="label mb-8">Registro diario · fotos y datos de NASA en vivo</p>
-          <h1 className="text-display font-semibold">
+          <h1 className="text-display">
             Marte,
             <br />
-            hoy<span className="text-rust">.</span>
+            <em className="text-rust">hoy.</em>
           </h1>
           <p className="mt-8 max-w-xl text-lg text-dust sm:text-xl">
             Las fotos que los rovers envían cada día, sin filtros. Y alrededor, la Tierra vista desde el
@@ -52,6 +53,10 @@ export default function Home() {
           </ul>
         </aside>
       </section>
+
+      <Suspense fallback={<div className="h-[78svh] min-h-[28rem] bg-ink-raised" aria-busy="true" />}>
+        <LivePlate />
+      </Suspense>
 
       <Section index="02" eyebrow="Tierra · EPIC" title="Nuestro planeta, desde un millón y medio de km">
         <Suspense fallback={<Loading label="EPIC" />}>
