@@ -13,7 +13,7 @@ import {
   useConversationStatus,
 } from "@elevenlabs/react";
 import { usePathname, useRouter } from "next/navigation";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import {
   describeScreen,
   filterGallery,
@@ -23,7 +23,9 @@ import {
   resolvePhoto,
   type ToolOutcome,
 } from "@/lib/voice/tools";
-import { getVoiceScreen } from "./voice-screen";
+import { markTourOffered, sessionOptions, shouldOfferTour, type VoiceMode } from "@/lib/voice/tour";
+import { VoicePhotoViewer } from "./VoicePhotoViewer";
+import { closePhoto, getOpenPhotoId, getScreenPhotos, openPhoto } from "./voice-screen";
 
 type Params = Record<string, unknown>;
 
@@ -31,6 +33,7 @@ export function VoiceAgent() {
   return (
     <ConversationProvider>
       <SiteTools />
+      <VoicePhotoViewer />
       <VoiceButton />
     </ConversationProvider>
   );
@@ -54,29 +57,28 @@ function SiteTools() {
   useConversationClientTool("elegir_fecha_mi_sol", (p: Params) =>
     run(pickMySolDate(p, -new Date().getTimezoneOffset())),
   );
+  // Al navegar, la foto abierta deja de tener sentido.
+  useEffect(() => closePhoto(), [pathname]);
 
-  useConversationClientTool("leer_pantalla", () => {
-    const screen = getVoiceScreen();
-    return describeScreen({
+  useConversationClientTool("leer_pantalla", () =>
+    describeScreen({
       pathname: window.location.pathname,
       search: window.location.search,
-      photos: screen?.photos ?? [],
-      openPhotoId: screen?.openPhotoId ?? null,
-    });
-  });
+      photos: getScreenPhotos(),
+      openPhotoId: getOpenPhotoId(),
+    }),
+  );
 
   useConversationClientTool("abrir_foto", (p: Params) => {
-    const screen = getVoiceScreen();
-    const target = resolvePhoto(screen?.photos ?? [], p);
+    const target = resolvePhoto(getScreenPhotos(), p);
     if ("error" in target) return target.error;
-    screen!.openPhoto(target.id);
+    openPhoto(target.id);
     return `Abrí la foto ${target.id}.`;
   });
 
   useConversationClientTool("cerrar_foto", () => {
-    const screen = getVoiceScreen();
-    if (!screen?.openPhotoId) return "No hay ninguna foto abierta.";
-    screen.closePhoto();
+    if (!getOpenPhotoId()) return "No hay ninguna foto abierta.";
+    closePhoto();
     return "Cerré la foto.";
   });
 
@@ -91,17 +93,34 @@ function SiteTools() {
   return null;
 }
 
+const noopSubscribe = () => () => {};
+
 function VoiceButton() {
   const { startSession, endSession } = useConversationControls();
   const { status, message } = useConversationStatus();
   const { isSpeaking } = useConversationMode();
   const [error, setError] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
+  const [tourDismissed, setTourDismissed] = useState(false);
+  // Primera visita: invitar al tour. El navegador exige un clic para el micrófono y el audio,
+  // por eso el tour arranca desde la invitación y no solo. En el servidor nunca se ofrece.
+  const firstVisit = useSyncExternalStore(
+    noopSubscribe,
+    () => shouldOfferTour(window.localStorage),
+    () => false,
+  );
+  const offerTour = firstVisit && !tourDismissed;
 
   const connected = status === "connected";
   const connecting = busy || status === "connecting";
 
-  async function start() {
+  function dismissTour() {
+    markTourOffered(window.localStorage);
+    setTourDismissed(true);
+  }
+
+  async function start(mode: VoiceMode = "libre") {
+    if (offerTour) dismissTour();
     setError(null);
     setBusy(true);
     try {
@@ -117,7 +136,7 @@ function VoiceButton() {
       if (!res.ok || !body.conversationToken) throw new Error(body.error ?? "No se pudo conectar.");
       startSession({
         conversationToken: body.conversationToken,
-        dynamicVariables: { pagina_inicial: window.location.pathname },
+        ...sessionOptions(mode, window.location.pathname),
       });
     } catch (e) {
       setError(e instanceof Error ? e.message : "No se pudo conectar.");
@@ -136,6 +155,34 @@ function VoiceButton() {
           {shownError}
         </p>
       )}
+      {offerTour && !connected && !connecting && (
+        <div
+          role="dialog"
+          aria-label="Tour guiado por voz"
+          className="max-w-72 rounded-2xl border border-ink-line bg-ink-raised p-4 text-sm text-sand shadow-lg"
+        >
+          <p className="font-serif text-lg leading-snug">¿Un recorrido guiado por voz?</p>
+          <p className="mt-1 text-xs text-dust">
+            Tu guía te lleva por el sitio y te muestra las fotos de los rovers. Usa el micrófono.
+          </p>
+          <div className="mt-3 flex gap-2">
+            <button
+              type="button"
+              onClick={() => start("tour")}
+              className="rounded-full bg-rust px-4 py-1.5 text-xs font-medium text-ink hover:bg-terracotta"
+            >
+              Empezar el tour
+            </button>
+            <button
+              type="button"
+              onClick={dismissTour}
+              className="rounded-full border border-ink-line px-4 py-1.5 text-xs text-dust hover:border-dust"
+            >
+              Ahora no
+            </button>
+          </div>
+        </div>
+      )}
       {connected && (
         <p aria-live="polite" className="rounded-full bg-ink-raised px-3 py-1 text-xs text-dust">
           {isSpeaking ? "Hablando…" : "Escuchando…"}
@@ -143,7 +190,7 @@ function VoiceButton() {
       )}
       <button
         type="button"
-        onClick={connected ? endSession : start}
+        onClick={connected ? endSession : () => start()}
         disabled={connecting}
         aria-label={label}
         title={label}

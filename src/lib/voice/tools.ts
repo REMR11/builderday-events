@@ -5,6 +5,7 @@
  * hay que navegar más un texto para el agente. Así las tools no dependen del diseño de las páginas
  * y se pueden probar sin navegador. Ver docs/VOICE_AGENT.md.
  */
+import { MISSIONS } from "@/lib/mars/missions";
 import { ROVERS } from "@/lib/mars/rovers";
 import { solForCalendarDate } from "@/lib/mars/sol";
 import type { RoverId } from "@/lib/nasa/types";
@@ -18,7 +19,8 @@ export const PAGES = {
   galeria: "/gallery",
   misiones: "/missions",
   "mi-sol": "/my-sol",
-  acerca: "/about",
+  tierra: "/earth",
+  eventos: "/events",
 } as const;
 export type PageKey = keyof typeof PAGES;
 
@@ -47,9 +49,12 @@ const PAGE_ALIASES: Record<string, PageKey> = {
   "my-sol": "mi-sol",
   "tu dia en marte": "mi-sol",
   "mi dia en marte": "mi-sol",
-  acerca: "acerca",
-  about: "acerca",
-  creditos: "acerca",
+  tierra: "tierra",
+  earth: "tierra",
+  "la tierra": "tierra",
+  eventos: "eventos",
+  events: "eventos",
+  "eventos naturales": "eventos",
 };
 
 export function parsePage(value: unknown): PageKey | null {
@@ -92,15 +97,16 @@ export function navigate(params: { pagina?: unknown }): ToolOutcome {
 // ─── ver_mision ─────────────────────────────────────────────────────────────────────────────────
 
 export function openMission(params: { rover?: unknown }): ToolOutcome {
-  const rover = parseRover(params.rover);
-  if (!rover) {
-    return { reply: `No conozco ese rover. Opciones: ${ROVER_IDS.join(", ")}.` };
+  const v = typeof params.rover === "string" ? fold(params.rover) : "";
+  const mission = v
+    ? MISSIONS.find((m) => m.slug === v || fold(m.name) === v || fold(m.name).split(/\s+/)[0] === v)
+    : undefined;
+  if (!mission) {
+    return { reply: `No conozco esa misión. Opciones: ${MISSIONS.map((m) => m.slug).join(", ")}.` };
   }
-  const r = ROVERS[rover];
-  const estado = r.endedAt ? `misión terminada el ${r.endedAt.slice(0, 10)}` : "sigue activo";
   return {
-    href: `/missions/${rover}`,
-    reply: `Abrí la misión de ${r.name}: aterrizó el ${r.landedAt.slice(0, 10)} en ${r.landingSite} y ${estado}.`,
+    href: `/missions/${mission.slug}`,
+    reply: `Abrí la misión ${mission.name} (${mission.years}, ${mission.site}). ${mission.summary}`,
   };
 }
 
@@ -167,7 +173,7 @@ export function pickMySolDate(params: { fecha?: unknown }, utcOffsetMinutes = 0)
 
   return valid
     ? {
-        href: `/my-sol?date=${encodeURIComponent(fecha)}`,
+        href: `/my-sol?date=${encodeURIComponent(fecha)}&tz=${utcOffsetMinutes}`,
         reply: `Abrí "Tu día en Marte" para el ${fecha}. ${lines.join(". ")}.`,
       }
     : { reply: "No pude calcular el sol para esa fecha." };
