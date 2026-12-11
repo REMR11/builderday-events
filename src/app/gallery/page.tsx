@@ -24,6 +24,9 @@ async function GalleryContent({ searchParams }: { searchParams: Search }) {
   const rover: LiveRoverId = isLiveRoverId(roverParam) ? roverParam : "perseverance";
   const solParam = first(sp.sol);
   const sol = solParam && /^\d+$/.test(solParam) ? Number(solParam) : null;
+  // Filtro por instrumento (lo usa el agente de voz): "NAVCAM" encuentra NAVCAM_LEFT y NAVCAM_RIGHT.
+  const cameraParam = first(sp.camera)?.toUpperCase();
+  const camera = cameraParam && /^[A-Z0-9_]{2,40}$/.test(cameraParam) ? cameraParam : null;
 
   const latest = await getLatestInfo(rover);
   let photos: MarsPhoto[] | null = null;
@@ -41,6 +44,10 @@ async function GalleryContent({ searchParams }: { searchParams: Search }) {
   } catch (e) {
     if (e instanceof InvalidQueryError) error = e.message;
     else throw e;
+  }
+  if (photos && camera) {
+    photos = photos.filter((p) => p.camera?.toUpperCase().startsWith(camera));
+    heading += ` · ${camera}`;
   }
 
   return (

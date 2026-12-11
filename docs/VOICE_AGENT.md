@@ -19,26 +19,18 @@ parámetros y navega a una URL de la lista permitida, o usa el registro de panta
 | Tool | Parámetros | Efecto |
 |---|---|---|
 | `leer_pantalla` | — | Página, filtros, foto abierta y fotos visibles. |
-| `navegar` | `pagina` | `/`, `/gallery`, `/missions`, `/my-sol`, `/about`. |
-| `elegir_fecha_mi_sol` | `fecha` (AAAA-MM-DD) | `/my-sol?date=…` y devuelve el sol de cada rover (`sol.ts`). |
+| `navegar` | `pagina` | `/`, `/gallery`, `/missions`, `/my-sol`, `/earth`, `/events`. |
+| `elegir_fecha_mi_sol` | `fecha` (AAAA-MM-DD) | `/my-sol?date=…&tz=…` y devuelve el sol de cada rover (`sol.ts`). |
 | `filtrar_galeria` | `rover?`, `camara?`, `sol?` | `/gallery?rover=&camera=&sol=`. |
-| `abrir_foto` / `cerrar_foto` | `posicion` o `id` | Usa el registro de pantalla. |
+| `abrir_foto` / `cerrar_foto` | `posicion` o `id` | Abre la foto en `VoicePhotoViewer`. |
 | `ver_mision` | `rover` | `/missions/[rover]`. |
 
 ## Contrato con las páginas
 
-- `/gallery` lee `rover`, `camera` y `sol` de `searchParams` (ya definido en ARCHITECTURE.md).
-- `/my-sol` lee `date` (AAAA-MM-DD) de `searchParams`.
-- Galería y Tu día en Marte llaman a:
-
-```tsx
-useVoiceScreen({
-  photos: visibles.map((p) => ({ id: p.id, rover: p.rover, camera: p.camera, sol: p.sol, date: p.earthDate })),
-  openPhotoId,
-  openPhoto: setOpenPhotoId,
-  closePhoto: () => setOpenPhotoId(null),
-});
-```
+- `/gallery` lee `rover`, `sol` y `camera` (prefijo del instrumento) de `searchParams`.
+- `/my-sol` lee `date` (AAAA-MM-DD) y `tz` (minutos respecto de UTC, positivo al este).
+- `PhotoSheet` publica sus fotos con `<VoicePhotos />`, así cualquier página que use la hoja de
+  contactos queda visible para `leer_pantalla` y `abrir_foto` sin tocar nada más.
 
 ## Configuración
 

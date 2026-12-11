@@ -2,47 +2,63 @@
 /**
  * Registro de lo que hay en pantalla para el agente de voz.
  *
- * Las páginas que muestran fotos (galería, Tu día en Marte) llaman a `useVoiceScreen` para
- * publicar sus fotos visibles y cómo abrir/cerrar una. Las client tools leen de aquí, así nunca
- * dependen del DOM ni del diseño.
- *
- * @example
- *   useVoiceScreen({ photos, openPhotoId, openPhoto: setOpenId, closePhoto: () => setOpenId(null) });
+ * Cada hoja de fotos (`PhotoSheet`) publica sus fotos con `<VoicePhotos />`; una página puede
+ * tener varias (Tu día en Marte muestra una por rover) y se concatenan en orden de montaje.
+ * La foto abierta por el agente se muestra en `<VoicePhotoViewer />`, montado junto al botón.
+ * Así las client tools nunca dependen del DOM ni del diseño.
  */
-import { useEffect, useRef } from "react";
+import { useSyncExternalStore } from "react";
 import type { ScreenPhoto } from "@/lib/voice/tools";
 
-export type VoiceScreen = {
-  photos: ScreenPhoto[];
-  openPhotoId: string | null;
-  openPhoto: (id: string) => void;
-  closePhoto: () => void;
-};
+/** Lo mínimo que necesita el visor, además de lo que se describe al agente. */
+export type VoicePhoto = ScreenPhoto & { src: string; alt: string; credit: string; link: string | null };
 
-let current: VoiceScreen | null = null;
+const sheets = new Map<symbol, VoicePhoto[]>();
+let openPhotoId: string | null = null;
+let version = 0;
+const listeners = new Set<() => void>();
 
-export function getVoiceScreen(): VoiceScreen | null {
-  return current;
+function emit() {
+  version++;
+  listeners.forEach((l) => l());
 }
 
-export function useVoiceScreen(screen: VoiceScreen): void {
-  const ref = useRef(screen);
-  ref.current = screen;
+export function registerSheet(photos: VoicePhoto[]): () => void {
+  const key = Symbol("sheet");
+  sheets.set(key, photos);
+  emit();
+  return () => {
+    sheets.delete(key);
+    if (openPhotoId && !getScreenPhotos().some((p) => p.id === openPhotoId)) openPhotoId = null;
+    emit();
+  };
+}
 
-  useEffect(() => {
-    const proxy: VoiceScreen = {
-      get photos() {
-        return ref.current.photos;
-      },
-      get openPhotoId() {
-        return ref.current.openPhotoId;
-      },
-      openPhoto: (id) => ref.current.openPhoto(id),
-      closePhoto: () => ref.current.closePhoto(),
-    };
-    current = proxy;
-    return () => {
-      if (current === proxy) current = null;
-    };
-  }, []);
+export function getScreenPhotos(): VoicePhoto[] {
+  return [...sheets.values()].flat();
+}
+
+export function getOpenPhotoId(): string | null {
+  return openPhotoId;
+}
+
+export function openPhoto(id: string): void {
+  openPhotoId = id;
+  emit();
+}
+
+export function closePhoto(): void {
+  openPhotoId = null;
+  emit();
+}
+
+function subscribe(listener: () => void) {
+  listeners.add(listener);
+  return () => listeners.delete(listener);
+}
+
+/** Foto abierta (o null), reactiva. */
+export function useOpenPhoto(): VoicePhoto | null {
+  useSyncExternalStore(subscribe, () => version, () => 0);
+  return openPhotoId ? (getScreenPhotos().find((p) => p.id === openPhotoId) ?? null) : null;
 }

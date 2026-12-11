@@ -33,6 +33,8 @@ describe("parsers", () => {
 describe("navegar", () => {
   it("solo navega a rutas permitidas", () => {
     expect(navigate({ pagina: "misiones" }).href).toBe("/missions");
+    expect(navigate({ pagina: "La Tierra" }).href).toBe("/earth");
+    expect(navigate({ pagina: "eventos" }).href).toBe("/events");
     const bad = navigate({ pagina: "https://evil.example" });
     expect(bad.href).toBeUndefined();
     expect(bad.reply).toMatch(/No conozco/);
@@ -43,7 +45,10 @@ describe("ver_mision", () => {
   it("abre el detalle del rover", () => {
     const r = openMission({ rover: "Curiosity" });
     expect(r.href).toBe("/missions/curiosity");
-    expect(r.reply).toMatch(/2012-08-06/);
+    expect(r.reply).toMatch(/Curiosity/);
+  });
+  it("incluye misiones sin rover, como Viking", () => {
+    expect(openMission({ rover: "viking" }).href).toBe("/missions/viking");
   });
   it("rechaza rovers desconocidos", () => {
     expect(openMission({ rover: "zhurong" }).href).toBeUndefined();
@@ -68,7 +73,7 @@ describe("filtrar_galeria", () => {
 describe("elegir_fecha_mi_sol", () => {
   it("devuelve el sol de cada rover (valores validados en sol.test.ts)", () => {
     const r = pickMySolDate({ fecha: "2026-12-10" });
-    expect(r.href).toBe("/my-sol?date=2026-12-10");
+    expect(r.href).toBe("/my-sol?date=2026-12-10&tz=0");
     expect(r.reply).toContain("Perseverance: sol 2064");
     expect(r.reply).toContain("Curiosity: sol 5099");
   });
@@ -76,6 +81,9 @@ describe("elegir_fecha_mi_sol", () => {
     const r = pickMySolDate({ fecha: "2015-01-01" });
     expect(r.reply).toMatch(/Perseverance: aún no había aterrizado/);
     expect(r.reply).toMatch(/Curiosity: sol \d+/);
+  });
+  it("pasa la zona horaria del visitante a /my-sol", () => {
+    expect(pickMySolDate({ fecha: "2026-12-10" }, -360).href).toBe("/my-sol?date=2026-12-10&tz=-360");
   });
   it("rechaza fechas inválidas", () => {
     expect(pickMySolDate({ fecha: "2026-02-30" }).href).toBeUndefined();

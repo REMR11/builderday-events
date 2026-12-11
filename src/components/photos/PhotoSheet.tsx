@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { VoicePhotos } from "@/components/voice/VoicePhotos";
 import type { MarsPhoto } from "@/lib/nasa";
 
 /**
@@ -11,6 +12,21 @@ export function PhotoSheet({ photos, columns = "wide" }: { photos: MarsPhoto[]; 
       ? "grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6"
       : "grid-cols-2 sm:grid-cols-3";
   return (
+    <>
+    <VoicePhotos
+      photos={photos.map((p) => ({
+        id: p.id,
+        rover: p.rover,
+        camera: p.camera,
+        sol: p.sol,
+        date: p.takenAt,
+        title: p.title,
+        src: p.sources.large ?? p.sources.medium,
+        alt: p.caption ? p.caption.slice(0, 180) : p.title,
+        credit: p.credit,
+        link: p.link,
+      }))}
+    />
     <ol className={`grid gap-px bg-line ${grid}`}>
       {photos.map((photo, i) => (
         <li key={photo.id} className="group relative bg-ink">
@@ -32,6 +48,7 @@ export function PhotoSheet({ photos, columns = "wide" }: { photos: MarsPhoto[]; 
         </li>
       ))}
     </ol>
+    </>
   );
 }
 

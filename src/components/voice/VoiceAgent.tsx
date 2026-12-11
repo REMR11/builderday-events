@@ -23,7 +23,8 @@ import {
   resolvePhoto,
   type ToolOutcome,
 } from "@/lib/voice/tools";
-import { getVoiceScreen } from "./voice-screen";
+import { VoicePhotoViewer } from "./VoicePhotoViewer";
+import { closePhoto, getOpenPhotoId, getScreenPhotos, openPhoto } from "./voice-screen";
 
 type Params = Record<string, unknown>;
 
@@ -31,6 +32,7 @@ export function VoiceAgent() {
   return (
     <ConversationProvider>
       <SiteTools />
+      <VoicePhotoViewer />
       <VoiceButton />
     </ConversationProvider>
   );
@@ -54,29 +56,28 @@ function SiteTools() {
   useConversationClientTool("elegir_fecha_mi_sol", (p: Params) =>
     run(pickMySolDate(p, -new Date().getTimezoneOffset())),
   );
+  // Al navegar, la foto abierta deja de tener sentido.
+  useEffect(() => closePhoto(), [pathname]);
 
-  useConversationClientTool("leer_pantalla", () => {
-    const screen = getVoiceScreen();
-    return describeScreen({
+  useConversationClientTool("leer_pantalla", () =>
+    describeScreen({
       pathname: window.location.pathname,
       search: window.location.search,
-      photos: screen?.photos ?? [],
-      openPhotoId: screen?.openPhotoId ?? null,
-    });
-  });
+      photos: getScreenPhotos(),
+      openPhotoId: getOpenPhotoId(),
+    }),
+  );
 
   useConversationClientTool("abrir_foto", (p: Params) => {
-    const screen = getVoiceScreen();
-    const target = resolvePhoto(screen?.photos ?? [], p);
+    const target = resolvePhoto(getScreenPhotos(), p);
     if ("error" in target) return target.error;
-    screen!.openPhoto(target.id);
+    openPhoto(target.id);
     return `Abrí la foto ${target.id}.`;
   });
 
   useConversationClientTool("cerrar_foto", () => {
-    const screen = getVoiceScreen();
-    if (!screen?.openPhotoId) return "No hay ninguna foto abierta.";
-    screen.closePhoto();
+    if (!getOpenPhotoId()) return "No hay ninguna foto abierta.";
+    closePhoto();
     return "Cerré la foto.";
   });
 
