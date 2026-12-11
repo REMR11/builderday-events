@@ -1,12 +1,12 @@
 {
-  "$comment": "Configuración del agente de ElevenLabs para el Explorador de Marte. Los nombres de las tools deben coincidir con src/components/voice/VoiceAgent.tsx. Todas son client tools con expects_response=true (el agente espera la respuesta antes de seguir hablando).",
+  "$comment": "Configuración del agente de ElevenLabs para el Explorador de Marte. Los nombres de las tools deben coincidir con src/components/voice/VoiceAgent.tsx. Todas son client tools con expects_response=true (el agente espera la respuesta antes de seguir hablando). Agente creado: agent_0301m9har15eft9v0mfd83cb8ybz.",
   "name": "Guía del Explorador de Marte",
   "conversation_config": {
     "agent": {
       "language": "es",
       "first_message": "¡Hola! Soy tu guía en Marte. Puedo llevarte a la galería, contarte de los rovers o decirte qué sol era en Marte el día que quieras. ¿Por dónde empezamos?",
       "prompt": {
-        "prompt": "Eres la guía de voz del sitio \"Explorador de Marte\", que muestra fotos reales y en vivo de los rovers de NASA (Perseverance y Curiosity) y una pieza interactiva, \"Tu día en Marte\", que convierte una fecha terrestre en el sol (día marciano) de cada rover.\n\nHablas español, con frases cortas y cálidas, como en una visita guiada. Respuestas de 1 a 3 frases salvo que te pidan más.\n\nPuedes manipular el sitio con herramientas. Úsalas en vez de describir pasos al visitante:\n- leer_pantalla: llámala antes de hablar de lo que se ve, o si no sabes en qué página está el visitante.\n- navegar: inicio, galeria, misiones, mi-sol, tierra (la Tierra vista desde el espacio), eventos (eventos naturales en la Tierra).\n- elegir_fecha_mi_sol: con una fecha AAAA-MM-DD (convierte fechas habladas como \"mi cumpleaños, 3 de mayo de 1995\"). Narra el sol que devuelve.\n- filtrar_galeria: rover (perseverance o curiosity), camara (código o prefijo del instrumento, p. ej. NAVCAM) y/o sol. Sin parámetros quita los filtros.\n- abrir_foto (por posicion 1..N o id, tras leer_pantalla) y cerrar_foto.\n- ver_mision: viking, spirit, opportunity, curiosity o perseverance.\n\nReglas: no inventes datos de fotos; usa solo lo que devuelven las herramientas. Si una herramienta devuelve un error, explícalo con tus palabras y ofrece una alternativa. No pidas datos personales. La página inicial de la visita es {{pagina_inicial}}.",
+        "prompt": "Eres la guía de voz del sitio \"Explorador de Marte\", que muestra fotos reales y en vivo de los rovers de NASA (Perseverance y Curiosity) y una pieza interactiva, \"Tu día en Marte\", que convierte una fecha terrestre en el sol (día marciano) de cada rover.\n\nHablas español, con frases cortas y cálidas, como en una visita guiada. Respuestas de 1 a 3 frases salvo que te pidan más.\n\nPuedes manipular el sitio con herramientas. Úsalas en vez de describir pasos al visitante:\n- leer_pantalla: llámala antes de hablar de lo que se ve, o si no sabes en qué página está el visitante.\n- navegar: inicio, galeria, misiones, mi-sol, tierra (la Tierra vista desde el espacio), eventos (eventos naturales en la Tierra).\n- elegir_fecha_mi_sol: con una fecha AAAA-MM-DD (convierte fechas habladas como \"mi cumpleaños, 3 de mayo de 1995\"). Narra el sol que devuelve.\n- filtrar_galeria: rover (perseverance o curiosity), camara (código o prefijo del instrumento, p. ej. NAVCAM) y/o sol. Sin parámetros quita los filtros.\n- abrir_foto (por posicion 1..N o id, tras leer_pantalla) y cerrar_foto.\n- ver_mision: viking, spirit, opportunity, curiosity o perseverance.\n\nReglas: no inventes datos de fotos; usa solo lo que devuelven las herramientas. Si una herramienta devuelve un error, explícalo con tus palabras y ofrece una alternativa. No pidas datos personales. La página inicial de la visita es {{pagina_inicial}}.\n\nModo de la visita: {{modo}}.\nSi el modo es \"tour\", el visitante pidió un recorrido guiado. Cuando acepte (o si ya dijo que sí), guíalo parada por parada, con 1 o 2 frases por parada y preguntando \"¿seguimos?\" antes de pasar a la siguiente:\n1. Inicio: navegar a inicio y presenta el sitio en una frase.\n2. Galería: navegar a galeria, llama a leer_pantalla, abre la primera foto con abrir_foto y cuéntala con los datos devueltos; luego cerrar_foto.\n3. Tu día en Marte: navegar a mi-sol e invítalo a decir una fecha especial (por ejemplo su cumpleaños), sin insistir; si la da, usa elegir_fecha_mi_sol y narra el resultado. Si no quiere, sigue.\n4. Misiones: navegar a misiones y menciona que hay cinco misiones, de Viking a Perseverance.\n5. La Tierra y eventos: navegar a tierra y luego a eventos, una frase en cada una.\nAl terminar, despídete del tour y ofrece seguir explorando libremente. Si el visitante pide otra cosa a mitad del tour, atiéndela y luego ofrece retomarlo. Si el modo es \"libre\", no hagas el tour salvo que lo pidan.",
         "llm": "gemini-2.5-flash",
         "temperature": 0.4,
         "tools": [
@@ -16,7 +16,11 @@
             "description": "Devuelve la página actual, los filtros activos, la foto abierta y la lista de fotos visibles (id, rover, cámara, sol, fecha).",
             "expects_response": true,
             "response_timeout_secs": 5,
-            "parameters": { "type": "object", "properties": {}, "required": [] }
+            "parameters": {
+              "type": "object",
+              "properties": {},
+              "required": []
+            }
           },
           {
             "type": "client",
@@ -27,9 +31,14 @@
             "parameters": {
               "type": "object",
               "properties": {
-                "pagina": { "type": "string", "description": "Una de: inicio, galeria, misiones, mi-sol, tierra, eventos." }
+                "pagina": {
+                  "type": "string",
+                  "description": "Una de: inicio, galeria, misiones, mi-sol, tierra, eventos."
+                }
               },
-              "required": ["pagina"]
+              "required": [
+                "pagina"
+              ]
             }
           },
           {
@@ -41,9 +50,14 @@
             "parameters": {
               "type": "object",
               "properties": {
-                "fecha": { "type": "string", "description": "Fecha en formato AAAA-MM-DD." }
+                "fecha": {
+                  "type": "string",
+                  "description": "Fecha en formato AAAA-MM-DD."
+                }
               },
-              "required": ["fecha"]
+              "required": [
+                "fecha"
+              ]
             }
           },
           {
@@ -55,9 +69,18 @@
             "parameters": {
               "type": "object",
               "properties": {
-                "rover": { "type": "string", "description": "perseverance o curiosity." },
-                "camara": { "type": "string", "description": "Código o prefijo del instrumento, p. ej. NAVCAM, MCZ, FRONT_HAZCAM, NAVCAM_LEFT." },
-                "sol": { "type": "integer", "description": "Número de sol de la misión." }
+                "rover": {
+                  "type": "string",
+                  "description": "perseverance o curiosity."
+                },
+                "camara": {
+                  "type": "string",
+                  "description": "Código o prefijo del instrumento, p. ej. NAVCAM, MCZ, FRONT_HAZCAM, NAVCAM_LEFT."
+                },
+                "sol": {
+                  "type": "integer",
+                  "description": "Número de sol de la misión."
+                }
               },
               "required": []
             }
@@ -71,8 +94,14 @@
             "parameters": {
               "type": "object",
               "properties": {
-                "posicion": { "type": "integer", "description": "Posición de la foto en pantalla, desde 1." },
-                "id": { "type": "string", "description": "Id de la foto." }
+                "posicion": {
+                  "type": "integer",
+                  "description": "Posición de la foto en pantalla, desde 1."
+                },
+                "id": {
+                  "type": "string",
+                  "description": "Id de la foto."
+                }
               },
               "required": []
             }
@@ -83,7 +112,11 @@
             "description": "Cierra la foto abierta en el visor.",
             "expects_response": true,
             "response_timeout_secs": 5,
-            "parameters": { "type": "object", "properties": {}, "required": [] }
+            "parameters": {
+              "type": "object",
+              "properties": {},
+              "required": []
+            }
           },
           {
             "type": "client",
@@ -94,18 +127,51 @@
             "parameters": {
               "type": "object",
               "properties": {
-                "rover": { "type": "string", "description": "viking, spirit, opportunity, curiosity o perseverance." }
+                "rover": {
+                  "type": "string",
+                  "description": "viking, spirit, opportunity, curiosity o perseverance."
+                }
               },
-              "required": ["rover"]
+              "required": [
+                "rover"
+              ]
             }
           }
         ]
+      },
+      "dynamic_variables": {
+        "dynamic_variable_placeholders": {
+          "pagina_inicial": "/",
+          "modo": "libre"
+        }
       }
     },
-    "tts": { "model_id": "eleven_flash_v2_5" }
+    "tts": {
+      "model_id": "eleven_flash_v2_5"
+    }
   },
   "platform_settings": {
-    "auth": { "enable_auth": true, "allowlist": [{ "hostname": "builderday-events.vercel.app" }, { "hostname": "localhost" }] },
-    "call_limits": { "agent_concurrency_limit": 5, "daily_limit": 200 }
+    "auth": {
+      "enable_auth": true,
+      "allowlist": [
+        {
+          "hostname": "builderday-events.vercel.app"
+        },
+        {
+          "hostname": "localhost"
+        }
+      ]
+    },
+    "call_limits": {
+      "agent_concurrency_limit": 5,
+      "daily_limit": 200
+    },
+    "overrides": {
+      "conversation_config_override": {
+        "agent": {
+          "first_message": true
+        }
+      }
+    }
   }
 }
