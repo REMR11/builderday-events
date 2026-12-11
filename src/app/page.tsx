@@ -1,10 +1,14 @@
 import Image from "next/image";
+import { Suspense } from "react";
+import { EarthIndexRow, EarthPreview } from "@/components/sky/EarthPanels";
+import { EventsIndexRow, EventsPreview } from "@/components/sky/EventsPanels";
+import { MoonIndexRow, MoonPanel } from "@/components/sky/MoonPanel";
+import { IndexRow, RoverSols } from "@/components/sky/TodayIndex";
 import { ButtonLink } from "@/components/ui/Button";
-import { Chip } from "@/components/ui/Chip";
-import { GlowBackground } from "@/components/ui/GlowBackground";
+import { Loading } from "@/components/ui/Unavailable";
 import { Section } from "@/components/ui/Section";
 
-// Hero estático (Fase 1). En la Fase 3 se reemplaza por "Última foto desde Marte".
+// Foto fija de la portada (Image Library). En la Fase 3 se suma "Última foto desde Marte" en vivo.
 const heroPhoto = {
   src: "https://images-assets.nasa.gov/image/PIA24921/PIA24921~large.jpg",
   width: 1920,
@@ -14,22 +18,24 @@ const heroPhoto = {
   caption: "Delta del cráter Jezero · Perseverance · Mastcam-Z",
 };
 
+function PendingRow({ term }: { term: string }) {
+  return <IndexRow href="#" term={term} value="consultando…" />;
+}
+
 export default function Home() {
   return (
     <>
-      <section className="relative isolate flex min-h-[92svh] flex-col justify-end overflow-hidden">
-        <GlowBackground />
-        <div className="relative mx-auto w-full max-w-page px-6 pb-16 pt-40 sm:px-10">
-          <div className="mb-8 flex flex-wrap gap-2">
-            <Chip>Perseverance · sol 2064</Chip>
-            <Chip>Curiosity · sol 5099</Chip>
-          </div>
-          <h1 className="max-w-[12ch] text-display font-semibold">
-            Marte, <span className="text-rust">hoy.</span>
+      <section className="mx-auto grid w-full max-w-page gap-12 px-6 pb-12 pt-16 sm:px-10 lg:grid-cols-[1fr_28rem] lg:gap-16 lg:pt-24">
+        <div>
+          <p className="label mb-8">Registro diario · fotos y datos de NASA en vivo</p>
+          <h1 className="text-display font-semibold">
+            Marte,
+            <br />
+            hoy<span className="text-rust">.</span>
           </h1>
           <p className="mt-8 max-w-xl text-lg text-dust sm:text-xl">
-            Las fotos que los rovers de NASA envían cada día, sin filtros. Y el sol marciano en el
-            que cayó cualquier fecha de tu vida.
+            Las fotos que los rovers envían cada día, sin filtros. Y alrededor, la Tierra vista desde el
+            espacio, la Luna de esta noche y los eventos naturales en curso.
           </p>
           <div className="mt-10 flex flex-wrap gap-3">
             <ButtonLink href="/gallery">Ver la galería</ButtonLink>
@@ -38,25 +44,65 @@ export default function Home() {
             </ButtonLink>
           </div>
         </div>
+
+        <aside aria-label="Hoy" className="self-end">
+          <p className="label mb-3 text-sand">Hoy</p>
+          <ul className="border-t border-line-strong">
+            <Suspense fallback={<PendingRow term="Rovers" />}>
+              <RoverSols />
+            </Suspense>
+            <Suspense fallback={<PendingRow term="Luna" />}>
+              <MoonIndexRow />
+            </Suspense>
+            <Suspense fallback={<PendingRow term="Tierra" />}>
+              <EarthIndexRow />
+            </Suspense>
+            <Suspense fallback={<PendingRow term="Eventos" />}>
+              <EventsIndexRow />
+            </Suspense>
+          </ul>
+        </aside>
       </section>
 
-      <Section eyebrow="Jezero · 18,4° N 77,5° E" className="pt-0">
+      <section className="mx-auto w-full max-w-page px-6 sm:px-10">
         <figure>
-          <div className="overflow-hidden rounded-2xl border border-ink-line bg-ink-raised">
-            <Image
-              src={heroPhoto.src}
-              width={heroPhoto.width}
-              height={heroPhoto.height}
-              alt={heroPhoto.alt}
-              sizes="(min-width: 76rem) 76rem, 100vw"
-              className="h-auto w-full"
-            />
-          </div>
-          <figcaption className="mt-4 flex flex-col gap-1 font-mono text-xs text-dust sm:flex-row sm:justify-between">
-            <span>{heroPhoto.caption}</span>
-            <span>Crédito: {heroPhoto.credit}</span>
+          <Image
+            src={heroPhoto.src}
+            width={heroPhoto.width}
+            height={heroPhoto.height}
+            alt={heroPhoto.alt}
+            sizes="(min-width: 80rem) 80rem, 100vw"
+            preload
+            className="h-auto w-full"
+          />
+          <figcaption className="mt-3 flex flex-col gap-1 sm:flex-row sm:justify-between">
+            <span className="label text-sand">Fig. 01 · {heroPhoto.caption}</span>
+            <span className="label">Crédito: {heroPhoto.credit}</span>
           </figcaption>
         </figure>
+      </section>
+
+      <Section index="02" eyebrow="Tierra · EPIC" title="Nuestro planeta, desde un millón y medio de km">
+        <Suspense fallback={<Loading label="EPIC" />}>
+          <EarthPreview />
+        </Suspense>
+      </Section>
+
+      <Section id="luna" index="03" eyebrow="Luna · Dial-a-Moon" title="La Luna, ahora">
+        <Suspense fallback={<Loading label="Dial-a-Moon" />}>
+          <MoonPanel />
+        </Suspense>
+      </Section>
+
+      <Section
+        index="04"
+        eyebrow="Eventos naturales · EONET"
+        title="Lo que está pasando en la Tierra"
+        aside="Incendios, tormentas, volcanes y más, con actividad en los últimos 30 días."
+      >
+        <Suspense fallback={<Loading label="EONET" />}>
+          <EventsPreview />
+        </Suspense>
       </Section>
     </>
   );

@@ -43,6 +43,9 @@ no alcanza.
 | **NASA Image and Video Library** `https://images-api.nasa.gov/search` | ✅ 200, sin API key | Fotos históricas/curadas, hero, misiones antiguas |
 | Mars Rover Photos API `api.nasa.gov/mars-photos/...` | ❌ **404** (archivada) | **No usar** |
 | APOD `api.nasa.gov/planetary/apod` | ⚠ 503 en las pruebas | **No depender**; opcional |
+| **EPIC** `https://epic.gsfc.nasa.gov/api/natural` (y `/date/YYYY-MM-DD`) | ✅ 200, sin key (verificado 2026-12-11; último día 2026-12-08) | `/earth` y portada: la Tierra completa desde DSCOVR. Imágenes en `epic.gsfc.nasa.gov/archive/natural/YYYY/MM/DD/{jpg,png,thumbs}/` |
+| **EONET v3** `https://eonet.gsfc.nasa.gov/api/v3/events?status=open&days=30` | ✅ 200, sin key | `/events` y portada: eventos naturales abiertos |
+| **Dial-a-Moon (NASA SVS)** `https://svs.gsfc.nasa.gov/api/dialamoon/YYYY-MM-DDTHH:mm` | ✅ 200, sin key; sin CORS (solo servidor) | Portada: fase, iluminación y render de la Luna. La URL de la imagen llega en `http://` y se pasa a `https://` |
 
 Hechos útiles del feed (comprobados):
 - Respuesta: `{ images[], per_page, page, total_results, total_images, mission, type }`.
@@ -63,7 +66,7 @@ Hechos útiles del feed (comprobados):
   `camera.instrument` sobre la respuesta de `&sol=N`; "cargar más" pagina esa lista en nuestro lado.
 - ✅ **verificado — CORS:** el feed responde `Access-Control-Allow-Origin: *` y la Image Library
   también acepta `fetch` desde otro origen. Aun así se mantiene D1 (todo por el servidor), por
-  caché, respaldo y para no enviar campos pesados al cliente.
+  caché, estado "no disponible" uniforme y para no enviar campos pesados al cliente.
 - Curiosity (`msl`) devuelve `date_taken_mars: "UNK"`; Perseverance trae `Sol-02000M13:16:53`.
 - La Image Library con consultas amplias es ruidosa (`q=mars` devuelve, por ejemplo, un evento en
   Mars, Pennsylvania). Usar consultas curadas (`mars perseverance`, `mars curiosity`, `mars viking`)
@@ -85,10 +88,12 @@ punto único para degradar con gracia, (c) el feed devuelve campos pesados (`cam
                   ├─ src/lib/nasa/*   cliente + normalizadores (1 por fuente)
                   │       │
                   │       ├─► mars.nasa.gov  (feed raw_images)
-                  │       └─► images-api.nasa.gov
+                  │       ├─► images-api.nasa.gov
+                  │       ├─► epic.gsfc.nasa.gov   (Tierra)
+                  │       ├─► eonet.gsfc.nasa.gov  (eventos naturales)
+                  │       └─► svs.gsfc.nasa.gov    (Luna)
                   │
-                  ├─ "use cache" + cacheLife/cacheTag  (capa de caché)
-                  └─ src/data/snapshot/*.json          (respaldo estático si NASA falla)
+                  └─ "use cache" + cacheLife/cacheTag  (capa de caché; nada se guarda en el repo, D10)
 ```
 
 ## 5. Estructura de carpetas propuesta
@@ -109,7 +114,8 @@ src/
       photos/route.ts          GET proxy paginado (para "cargar más")
       health/route.ts          GET estado de cada fuente (útil el día de la demo)
   components/
-    ui/                        Button, Chip, Section, GlowBackground...
+    ui/                        Button, Chip, Section, DataList, Unavailable/Loading
+    sky/                       paneles de Tierra (EPIC), Luna y eventos (EONET), índice "Hoy"
     gallery/                   PhotoGrid, PhotoCard, FilterBar, Lightbox
     missions/                  Timeline, RoverCard
   lib/
@@ -117,12 +123,14 @@ src/
       mars-feed.ts             fetch + normalización del feed raw_images
       image-library.ts         fetch + normalización de images-api
       types.ts                 tipos de dominio (MarsPhoto, Rover, ...)
-      fallback.ts              lee el snapshot cuando NASA falla
+      epic.ts eonet.ts moon.ts clientes de Tierra, eventos y Luna
+      normalize-earth.ts       normalizadores puros de esas tres fuentes
+      index.ts                 API para páginas: devuelve Live<T> (ok | unavailable)
     mars/
       rovers.ts                datos estáticos de misiones (fechas de aterrizaje, etc.)
       sol.ts                   conversión fecha terrestre ⇄ sol
-  data/
-    snapshot/                  JSON con ~30 fotos por rover para modo respaldo
+    earth/page.tsx             la Tierra, último día publicado (EPIC)
+    events/page.tsx            eventos naturales abiertos (EONET)
 docs/
   ARCHITECTURE.md  PLAN.md
 ```
@@ -141,7 +149,7 @@ type MarsPhoto = {
   caption: string;
   credit: string;        // "NASA/JPL-Caltech" etc.
   sources: { small: string; medium: string; large: string; full?: string };
-  origin: "raw-feed" | "image-library" | "snapshot";
+  origin: "raw-feed" | "image-library" | "epic";
 };
 ```
 
@@ -167,10 +175,16 @@ Los componentes **solo** conocen `MarsPhoto`. Cambiar o añadir una fuente impli
 En las pruebas del día de este documento, 2 de 5 endpoints probados fallaron (404 y 503). Por eso:
 
 1. **Timeouts** cortos y 1 reintento en `lib/nasa/*`.
-2. **Respaldo en cascada:** fuente principal → última respuesta cacheada → `data/snapshot`.
-3. La UI recibe `{ photos, origin }` y muestra un aviso discreto cuando `origin === "snapshot"`.
-4. `/api/health` consulta cada fuente y devuelve su estado, para revisarlo antes de presentar.
-5. El snapshot se genera con un script (`scripts/make-snapshot.mjs`) y se versiona en el repo.
+2. **Sin copias guardadas (D10):** el sitio solo consume las APIs. La cadena es fuente en vivo →
+   última respuesta en la caché de Next (que sigue sirviéndose como *stale* mientras se revalida)
+   → estado "Fuente no disponible". Un fallo se cachea solo 1 minuto (`cacheLife("seconds")`).
+3. `lib/nasa/index.ts` devuelve `Live<T>` = `{ status: "ok", data }` o `{ status: "unavailable", reason }`.
+   Cada sección va en su propio `<Suspense>` y muestra `<Unavailable>` si su fuente falla; el resto
+   de la página sigue funcionando.
+4. `/api/health` consulta las seis fuentes (2 feeds, Image Library, EPIC, EONET, Dial-a-Moon) y
+   devuelve su estado, para revisarlo antes de presentar.
+5. `next/image` sirve las fotos desde los servidores de NASA; su caché de optimización es
+   temporal, no un almacenamiento propio.
 
 ## 9. Pieza interactiva: "Tu día en Marte" (`/my-sol`)
 
@@ -206,20 +220,22 @@ Se muestran las fotos de ese sol por rover. Casos límite: fecha anterior al ate
 amable + el rover más cercano), o sol sin fotos (se ofrece el sol vecino más cercano con datos).
 Es **lógica pura** en `lib/mars/sol.ts`, fácil de probar con tests unitarios.
 
-## 10. Identidad visual (referencia: minimalismo tipo Grok, con color)
+## 10. Identidad visual: "catálogo científico" (cambiada el 2026-12-11)
 
-No se clona ningún sitio; se toman principios: monocromo como base, mucho espacio, tipografía
-grande, un solo adorno (el resplandor de color).
+El resplandor con degradados se descartó: el usuario lo vio "muy IA". La nueva dirección toma
+como referencia una ficha de archivo o un catálogo de museo: la foto de NASA es la protagonista y
+todo lo demás es información ordenada.
 
-- **Base:** casi negro `#07060A`, texto `#F4EFEA`, atenuado `#9A938C`.
-- **Acentos (paleta de Marte):** óxido `#D4552B`, terracota `#B8472A`, ámbar `#F2A65A`,
-  azul del crepúsculo marciano `#6FA8DC` (se usa poco).
-- **Resplandor:** 2–3 manchas de color difuminadas detrás del hero, con grano fino. Las tarjetas
-  son casi sólidas; el texto nunca va sobre el degradado crudo (contraste mínimo AA).
-- **Tipografía:** Geist (ya en el proyecto) para títulos y texto; Geist Mono para datos (sol,
-  cámara, coordenadas). Titulares muy grandes, pocos pesos.
-- **Movimiento:** solo CSS al principio (fundidos, ligero parallax del resplandor). Respetar
-  `prefers-reduced-motion`.
+- **Plano:** sin degradados, resplandores, desenfoques ni sombras. Esquinas rectas.
+- **Base:** casi negro `#0B0B0C`, texto `#ECEBE8`, atenuado `#8E8C88`; líneas de 1 px `#2A2A2C`
+  (fuerte `#4A4A4E`) para separar filas, secciones y tablas.
+- **Un solo acento:** óxido `#D4552B`, para datos vivos, hover y el punto del titular. El ámbar
+  `#F2A65A` queda solo para el foco de teclado.
+- **Tipografía:** Geist en titulares muy grandes; Geist Mono en mayúsculas pequeñas (`label`) para
+  rótulos, números de ficha ("02 · Tierra"), soles, coordenadas y créditos. Cifras tabulares.
+- **Estructura:** secciones numeradas con línea superior, tablas y listas de datos (`DataList`),
+  pies de foto tipo "Fig. 01 · …" con crédito siempre visible.
+- **Movimiento:** casi nada (cambios de color al pasar el cursor). Respetar `prefers-reduced-motion`.
 - Los colores y fuentes viven como tokens en `globals.css` (`@theme`), nunca como valores sueltos.
 
 ## 11. Accesibilidad y rendimiento
@@ -250,3 +266,6 @@ grande, un solo adorno (el resplandor de color).
 | D7 | Idioma del sitio (es / en / ambos) | Abierta (provisional: español) |
 | D8 | Filtrar por sol con `&sol=N` y la cámara en servidor | Tomada (verificado) |
 | D9 | Sol por Mars Sol Date + longitud; regla "mediodía local" | Tomada (verificado) |
+| D10 | No guardar contenido de NASA: solo consumir las APIs (caché de Next); si fallan, estado "no disponible". Supabase, si se usa, guarda solo referencias (IDs, sol, fecha) | Tomada (usuario, 2026-12-11) |
+| D11 | Estilo "catálogo científico" plano, sin degradados | Tomada (usuario, 2026-12-11) |
+| D12 | Sumar Tierra (EPIC), eventos naturales (EONET) y Luna (Dial-a-Moon) | Tomada (usuario, 2026-12-11) |

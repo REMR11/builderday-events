@@ -5,8 +5,11 @@
 
 export type RoverId = "perseverance" | "curiosity" | "opportunity" | "spirit";
 
-/** De dónde salió un dato: fuente viva o respaldo estático. */
-export type PhotoOrigin = "raw-feed" | "image-library" | "snapshot";
+/**
+ * De qué API salió un dato. El sitio no guarda contenido de NASA: todo se consume en vivo
+ * (con caché de Next) y, si una fuente falla, la UI muestra un estado "no disponible".
+ */
+export type PhotoOrigin = "raw-feed" | "image-library" | "epic";
 
 export type PhotoSources = {
   small: string;
@@ -38,10 +41,14 @@ export type MarsPhoto = {
   origin: PhotoOrigin;
 };
 
-/** Lo que reciben las páginas: fotos + de dónde vienen (para el aviso de modo respaldo). */
-export type PhotoResult = {
+/**
+ * Resultado para las páginas: los datos o el motivo por el que la fuente no respondió.
+ * Nunca hay contenido de respaldo guardado (decisión D10).
+ */
+export type Live<T> = { status: "ok"; data: T } | { status: "unavailable"; reason: string };
+
+export type PhotoPage = {
   photos: MarsPhoto[];
-  origin: PhotoOrigin;
   /** Total disponible en la fuente antes de paginar, si se conoce. */
   total: number | null;
 };
@@ -52,7 +59,6 @@ export type LatestInfo = {
   recentSols: number[];
   /** ISO UTC de la última actualización del feed. */
   updatedAt: string | null;
-  origin: PhotoOrigin;
 };
 
 /**
@@ -60,3 +66,70 @@ export type LatestInfo = {
  * (pierden su tipo al serializarse), se devuelven como valor.
  */
 export type FetchOutcome<T> = { ok: true; data: T } | { ok: false; reason: string };
+
+// ---------- Tierra (EPIC), eventos naturales (EONET) y Luna (Dial-a-Moon) ----------
+
+/** Foto de la Tierra completa tomada por la cámara EPIC del satélite DSCOVR. */
+export type EarthImage = {
+  /** `identifier` de EPIC (p. ej. "20261208003633"). */
+  id: string;
+  takenAt: string;
+  caption: string;
+  /** Punto de la Tierra que queda en el centro de la foto. */
+  centroid: { lat: number; lon: number };
+  sources: { thumb: string; medium: string; full: string };
+  credit: string;
+};
+
+export type EventCategoryId =
+  | "wildfires"
+  | "severeStorms"
+  | "volcanoes"
+  | "seaLakeIce"
+  | "floods"
+  | "earthquakes"
+  | "drought"
+  | "dustHaze"
+  | "landslides"
+  | "manmade"
+  | "snow"
+  | "tempExtremes"
+  | "waterColor";
+
+/** Evento natural en curso o reciente, según EONET. */
+export type NaturalEvent = {
+  id: string;
+  title: string;
+  category: { id: string; label: string };
+  /** null si sigue abierto. */
+  closedAt: string | null;
+  firstSeenAt: string | null;
+  lastSeenAt: string | null;
+  /** Última posición conocida [lon, lat] (centroide si es un polígono). */
+  position: [number, number] | null;
+  magnitude: { value: number; unit: string } | null;
+  sources: { id: string; url: string }[];
+  link: string;
+};
+
+export type MoonPhaseName =
+  | "nueva"
+  | "creciente"
+  | "cuarto creciente"
+  | "gibosa creciente"
+  | "llena"
+  | "gibosa menguante"
+  | "cuarto menguante"
+  | "menguante";
+
+/** Cómo se veía la Luna desde la Tierra en un instante (NASA SVS Dial-a-Moon). */
+export type MoonPhase = {
+  at: string;
+  /** Porcentaje iluminado (0–100). */
+  illumination: number;
+  /** Días desde la última luna nueva. */
+  ageDays: number;
+  phaseName: MoonPhaseName;
+  distanceKm: number;
+  image: { url: string; width: number; height: number; alt: string };
+};

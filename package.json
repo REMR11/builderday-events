@@ -8,8 +8,7 @@
     "start": "next start",
     "lint": "eslint",
     "test": "vitest run",
-    "test:watch": "vitest",
-    "snapshot": "node --experimental-strip-types scripts/make-snapshot.mts"
+    "test:watch": "vitest"
   },
   "dependencies": {
     "next": "16.5.1",

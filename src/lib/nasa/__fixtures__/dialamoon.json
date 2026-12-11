@@ -1,0 +1,19 @@
+{
+  "image": {
+    "url": "http://svs.gsfc.nasa.gov/vis/a000000/a005500/a005587/frames/730x730_1x1_30p/moon.8076.jpg",
+    "filename": "moon.8076.jpg",
+    "alt_text": "Moon",
+    "width": 730,
+    "height": 730
+  },
+  "time": "2026-12-10T12:00",
+  "phase": 2.04,
+  "obscuration": 0.0,
+  "age": 1.464,
+  "diameter": 1764.5,
+  "distance": 406206.1,
+  "j2000_ra": 18.5,
+  "j2000_dec": -25.1,
+  "subsolar_lon": 81.2,
+  "subsolar_lat": 1.4
+}

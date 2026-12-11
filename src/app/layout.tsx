@@ -19,7 +19,8 @@ export const metadata: Metadata = {
     default: "Explorador de Marte",
     template: "%s · Explorador de Marte",
   },
-  description: "Explora Marte con fotos reales de los rovers de NASA.",
+  description:
+    "Marte, la Tierra y la Luna hoy, con fotos y datos que NASA publica cada día, consultados en vivo.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

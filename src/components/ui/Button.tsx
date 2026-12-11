@@ -4,11 +4,11 @@ import type { ComponentPropsWithoutRef } from "react";
 type Variant = "primary" | "ghost";
 
 const base =
-  "inline-flex h-12 items-center justify-center gap-2 rounded-full px-6 text-sm font-medium transition-colors";
+  "inline-flex h-11 items-center justify-center gap-3 px-5 font-mono text-xs uppercase tracking-[0.14em] transition-colors";
 
 const variants: Record<Variant, string> = {
-  primary: "bg-sand text-ink hover:bg-amber",
-  ghost: "border border-ink-line text-sand hover:border-dust hover:bg-ink-raised",
+  primary: "bg-sand text-ink hover:bg-rust hover:text-ink",
+  ghost: "border border-line-strong text-sand hover:border-sand",
 };
 
 type ButtonLinkProps = ComponentPropsWithoutRef<typeof Link> & { variant?: Variant };

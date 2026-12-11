@@ -1,0 +1,32 @@
+[
+  {
+    "identifier": "20261208015236",
+    "caption": "This image was taken by NASA's EPIC camera onboard the NOAA DSCOVR spacecraft",
+    "image": "epic_1b_20261208015236",
+    "version": "03",
+    "centroid_coordinates": { "lat": -10.21, "lon": 151.33 },
+    "date": "2026-12-08 01:48:08"
+  },
+  {
+    "identifier": "20261208003633",
+    "caption": "This image was taken by NASA's EPIC camera onboard the NOAA DSCOVR spacecraft",
+    "image": "epic_1b_20261208003633",
+    "version": "03",
+    "centroid_coordinates": { "lat": -10.18, "lon": 170.52 },
+    "date": "2026-12-08 00:31:45"
+  },
+  {
+    "identifier": "20261208180612",
+    "caption": "This image was taken by NASA's EPIC camera onboard the NOAA DSCOVR spacecraft",
+    "image": "epic_1b_20261208180612",
+    "version": "03",
+    "centroid_coordinates": { "lat": -10.35, "lon": -88.91 },
+    "date": "2026-12-08 18:01:22"
+  },
+  {
+    "identifier": "broken",
+    "caption": "Sin coordenadas",
+    "image": "epic_1b_broken",
+    "date": "2026-12-08 19:00:00"
+  }
+]

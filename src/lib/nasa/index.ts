@@ -1,21 +1,28 @@
 /**
  * API pública de datos para páginas y Route Handlers.
- * Fuente viva → si falla, snapshot. Siempre devuelve `origin` para el aviso de modo respaldo.
+ * Todo se consume en vivo desde NASA (con caché de Next). No hay contenido guardado (D10):
+ * si una fuente falla se devuelve `{ status: "unavailable" }` y la UI muestra ese estado.
  */
 import { isLiveRoverId, type LiveRoverId } from "@/lib/mars/rovers";
-import {
-  snapshotArchive,
-  snapshotLatest,
-  snapshotRecent,
-  snapshotSol,
-} from "@/lib/nasa/fallback";
+import { fetchOpenEvents } from "@/lib/nasa/eonet";
+import { fetchEpicDay, fetchEpicLatest } from "@/lib/nasa/epic";
 import { fetchArchive, type ArchiveQueryKey } from "@/lib/nasa/image-library";
 import { fetchLatest, fetchRecent, fetchSol } from "@/lib/nasa/mars-feed";
+import { fetchMoonAt, fetchMoonNow } from "@/lib/nasa/moon";
 import { camerasIn, filterByCamera } from "@/lib/nasa/normalize";
-import type { LatestInfo, MarsPhoto, PhotoResult } from "@/lib/nasa/types";
+import type {
+  EarthImage,
+  FetchOutcome,
+  LatestInfo,
+  Live,
+  MarsPhoto,
+  MoonPhase,
+  NaturalEvent,
+  PhotoPage,
+} from "@/lib/nasa/types";
 
 export { isLiveRoverId };
-export type { LatestInfo, MarsPhoto, PhotoResult };
+export type { EarthImage, LatestInfo, Live, MarsPhoto, MoonPhase, NaturalEvent, PhotoPage };
 
 /** Máximo por página: evita que /api/photos sea un proxy abierto (ARCHITECTURE.md §12). */
 export const MAX_PAGE_SIZE = 50;
@@ -35,34 +42,35 @@ function clampLimit(limit: number | undefined, fallback = 24): number {
   return Math.min(limit, MAX_PAGE_SIZE);
 }
 
-function logFallback(what: string, reason: string) {
-  console.warn(`[nasa] ${what}: usando snapshot (${reason})`);
+/** Convierte el resultado de caché en `Live`, dejando rastro en el log si la fuente falló. */
+function toLive<T>(what: string, outcome: FetchOutcome<T>): Live<T> {
+  if (outcome.ok) return { status: "ok", data: outcome.data };
+  console.warn(`[nasa] ${what}: no disponible (${outcome.reason})`);
+  return { status: "unavailable", reason: outcome.reason };
 }
 
-export async function getLatestInfo(rover: LiveRoverId): Promise<LatestInfo> {
-  const result = await fetchLatest(rover);
-  if (result.ok) return { ...result.data, origin: "raw-feed" };
-  logFallback(`latest ${rover}`, result.reason);
-  return snapshotLatest(rover);
+// ---------- Marte ----------
+
+export async function getLatestInfo(rover: LiveRoverId): Promise<Live<LatestInfo>> {
+  return toLive(`latest ${rover}`, await fetchLatest(rover));
 }
 
 export async function getRecentPhotos(
   rover: LiveRoverId,
   { limit, page = 0, camera }: { limit?: number; page?: number; camera?: string | null } = {},
-): Promise<PhotoResult> {
+): Promise<Live<PhotoPage>> {
   const num = clampLimit(limit);
   if (!Number.isInteger(page) || page < 0) throw new InvalidQueryError("page debe ser un entero ≥ 0");
 
-  const result = await fetchRecent(rover, num, page);
-  if (result.ok) {
-    return { photos: filterByCamera(result.data.photos, camera), origin: "raw-feed", total: result.data.total };
-  }
-  logFallback(`recent ${rover}`, result.reason);
-  const photos = filterByCamera(snapshotRecent(rover), camera);
-  return { photos: photos.slice(page * num, (page + 1) * num), origin: "snapshot", total: photos.length };
+  const result = toLive(`recent ${rover}`, await fetchRecent(rover, num, page));
+  if (result.status !== "ok") return result;
+  return {
+    status: "ok",
+    data: { photos: filterByCamera(result.data.photos, camera), total: result.data.total },
+  };
 }
 
-export type SolPhotoResult = PhotoResult & {
+export type SolPhotoPage = PhotoPage & {
   sol: number;
   /** Cámaras del sol completo (antes de filtrar), para el FilterBar. */
   cameras: { camera: string; count: number }[];
@@ -72,45 +80,62 @@ export async function getSolPhotos(
   rover: LiveRoverId,
   sol: number,
   { limit, offset = 0, camera }: { limit?: number; offset?: number; camera?: string | null } = {},
-): Promise<SolPhotoResult> {
+): Promise<Live<SolPhotoPage>> {
   if (!Number.isInteger(sol) || sol < 0) throw new InvalidQueryError("sol debe ser un entero ≥ 0");
   if (!Number.isInteger(offset) || offset < 0) throw new InvalidQueryError("offset debe ser un entero ≥ 0");
   const num = clampLimit(limit);
 
   const latest = await getLatestInfo(rover);
-  if (sol > latest.latestSol) {
-    throw new InvalidQueryError(`El sol ${sol} todavía no ocurre (último: ${latest.latestSol})`);
+  if (latest.status === "ok" && sol > latest.data.latestSol) {
+    throw new InvalidQueryError(`El sol ${sol} todavía no ocurre (último: ${latest.data.latestSol})`);
   }
-  const isSettled = sol <= latest.latestSol - SETTLED_AFTER_SOLS;
+  // Sin dato del último sol no sabemos si el sol está "cerrado": caché corta.
+  const isSettled = latest.status === "ok" && sol <= latest.data.latestSol - SETTLED_AFTER_SOLS;
 
-  const result = await fetchSol(rover, sol, isSettled);
-  let all: MarsPhoto[];
-  let origin: PhotoResult["origin"];
-  if (result.ok) {
-    all = result.data;
-    origin = "raw-feed";
-  } else {
-    logFallback(`sol ${rover}/${sol}`, result.reason);
-    all = snapshotSol(rover, sol);
-    origin = "snapshot";
-  }
+  const result = toLive(`sol ${rover}/${sol}`, await fetchSol(rover, sol, isSettled));
+  if (result.status !== "ok") return result;
 
-  const filtered = filterByCamera(all, camera);
+  const filtered = filterByCamera(result.data, camera);
   return {
-    sol,
-    photos: filtered.slice(offset, offset + num),
-    origin,
-    total: filtered.length,
-    cameras: camerasIn(all),
+    status: "ok",
+    data: {
+      sol,
+      photos: filtered.slice(offset, offset + num),
+      total: filtered.length,
+      cameras: camerasIn(result.data),
+    },
   };
 }
 
-export async function getArchivePhotos(key: ArchiveQueryKey): Promise<PhotoResult> {
-  const result = await fetchArchive(key);
-  if (result.ok && result.data.length > 0) {
-    return { photos: result.data, origin: "image-library", total: result.data.length };
+export async function getArchivePhotos(key: ArchiveQueryKey): Promise<Live<PhotoPage>> {
+  const result = toLive(`archive ${key}`, await fetchArchive(key));
+  if (result.status !== "ok") return result;
+  return { status: "ok", data: { photos: result.data, total: result.data.length } };
+}
+
+// ---------- Tierra, eventos naturales y Luna ----------
+
+const ISO_DAY = /^\d{4}-\d{2}-\d{2}$/;
+
+/** Fotos de la Tierra del último día publicado, o de `date` ("YYYY-MM-DD"). */
+export async function getEarthImages(date?: string): Promise<Live<EarthImage[]>> {
+  if (date !== undefined && !ISO_DAY.test(date)) {
+    throw new InvalidQueryError("date debe tener el formato YYYY-MM-DD");
   }
-  logFallback(`archive ${key}`, result.ok ? "sin resultados" : result.reason);
-  const photos = snapshotArchive(key);
-  return { photos, origin: "snapshot", total: photos.length };
+  return toLive(`epic ${date ?? "latest"}`, await (date ? fetchEpicDay(date) : fetchEpicLatest()));
+}
+
+export async function getOpenEvents(days = 30): Promise<Live<NaturalEvent[]>> {
+  if (!Number.isInteger(days) || days < 1 || days > 365) {
+    throw new InvalidQueryError("days debe ser un entero entre 1 y 365");
+  }
+  return toLive(`eonet ${days}d`, await fetchOpenEvents(days));
+}
+
+/** La Luna ahora, o en un instante "YYYY-MM-DDTHH:mm" (UTC). */
+export async function getMoon(time?: string): Promise<Live<MoonPhase>> {
+  if (time !== undefined && !/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/.test(time)) {
+    throw new InvalidQueryError("time debe tener el formato YYYY-MM-DDTHH:mm");
+  }
+  return toLive(`moon ${time ?? "now"}`, await (time ? fetchMoonAt(time) : fetchMoonNow()));
 }

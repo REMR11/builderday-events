@@ -1,4 +1,4 @@
-/** Sin dependencias de Next: lo usa también scripts/make-snapshot.mts. */
+/** Consultas curadas a la Image Library (sin dependencias de Next, se prueban aisladas). */
 import type { RoverId } from "@/lib/nasa/types";
 
 /**

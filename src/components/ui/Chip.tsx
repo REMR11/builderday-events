@@ -5,14 +5,12 @@ type ChipProps = ComponentPropsWithoutRef<"span"> & {
   active?: boolean;
 };
 
-/** Etiqueta pequeña para datos: rover, cámara, sol. */
+/** Etiqueta pequeña para datos: rover, cámara, sol, categoría. */
 export function Chip({ active = false, className = "", ...rest }: ChipProps) {
-  const tone = active
-    ? "border-rust bg-rust/15 text-amber"
-    : "border-ink-line bg-ink-raised text-dust";
+  const tone = active ? "border-rust text-rust" : "border-line text-dust";
   return (
     <span
-      className={`inline-flex items-center rounded-full border px-3 py-1 font-mono text-xs ${tone} ${className}`}
+      className={`inline-flex items-center border px-2 py-0.5 font-mono text-xs ${tone} ${className}`}
       {...rest}
     />
   );

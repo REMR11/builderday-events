@@ -1,42 +1,39 @@
 @import "tailwindcss";
 
 /*
- * Tokens de diseño — Explorador de Marte (ver docs/ARCHITECTURE.md §10).
- * Usar siempre estas utilidades (bg-ink, text-rust, etc.), nunca valores sueltos.
+ * Tokens de diseño — estilo "catálogo científico" (docs/ARCHITECTURE.md §10).
+ * Plano y sin degradados, resplandores ni desenfoques: negro casi puro, líneas de 1 px,
+ * rótulos en mono como en una ficha de archivo, la foto manda y un solo acento (óxido).
+ * Usar siempre estas utilidades (bg-ink, text-rust, border-line…), nunca valores sueltos.
  */
 @theme {
-  /* Base casi monocroma */
-  --color-ink: #07060a;
-  --color-ink-raised: #121016;
-  --color-ink-line: #26222b;
-  --color-sand: #f4efea;
-  --color-dust: #9a938c;
+  /* Base monocroma */
+  --color-ink: #0b0b0c;
+  --color-ink-raised: #141415;
+  --color-line: #2a2a2c;
+  --color-line-strong: #4a4a4e;
+  --color-sand: #ecebe8;
+  --color-dust: #8e8c88;
 
-  /* Acentos de Marte */
+  /* Único acento: óxido marciano. Se usa para datos vivos y enlaces activos, no para decorar. */
   --color-rust: #d4552b;
-  --color-terracotta: #b8472a;
-  --color-amber: #f2a65a;
-  --color-dusk: #6fa8dc;
+  /* Solo para el foco de teclado (contraste alto). */
+  --color-focus: #f2a65a;
 
-  /* Tipografía: tamaños de titulares grandes */
-  --text-display: clamp(3rem, 9vw, 8.5rem);
-  --text-display--line-height: 0.92;
-  --text-display--letter-spacing: -0.045em;
+  /* Tipografía */
+  --text-display: clamp(3.25rem, 10vw, 9rem);
+  --text-display--line-height: 0.88;
+  --text-display--letter-spacing: -0.05em;
   --text-title: clamp(2rem, 4.5vw, 3.75rem);
   --text-title--line-height: 1;
-  --text-title--letter-spacing: -0.03em;
+  --text-title--letter-spacing: -0.035em;
+  --text-label: 0.6875rem;
+  --text-label--line-height: 1rem;
+  --text-label--letter-spacing: 0.14em;
 
-  /* Espaciado de secciones */
-  --spacing-section: clamp(5rem, 12vw, 10rem);
-  --container-page: 76rem;
-
-  /* Animación del resplandor */
-  --animate-drift: drift 22s ease-in-out infinite alternate;
-
-  @keyframes drift {
-    0% { transform: translate3d(0, 0, 0) scale(1); }
-    100% { transform: translate3d(4%, -6%, 0) scale(1.12); }
-  }
+  /* Espaciado */
+  --spacing-section: clamp(4rem, 10vw, 8rem);
+  --container-page: 80rem;
 }
 
 @theme inline {
@@ -53,6 +50,7 @@
     background-color: var(--color-ink);
     color: var(--color-sand);
     font-family: var(--font-sans), system-ui, sans-serif;
+    font-feature-settings: "tnum" 1;
   }
 
   ::selection {
@@ -61,7 +59,7 @@
   }
 
   :focus-visible {
-    outline: 2px solid var(--color-amber);
+    outline: 2px solid var(--color-focus);
     outline-offset: 3px;
   }
 
@@ -75,4 +73,14 @@
       scroll-behavior: auto !important;
     }
   }
+}
+
+/* Rótulo de ficha: mono, mayúsculas, pequeño. */
+@utility label {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: var(--text-label);
+  line-height: var(--text-label--line-height);
+  letter-spacing: var(--text-label--letter-spacing);
+  text-transform: uppercase;
+  color: var(--color-dust);
 }

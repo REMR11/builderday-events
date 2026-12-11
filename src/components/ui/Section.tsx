@@ -1,18 +1,31 @@
 import type { ComponentPropsWithoutRef, ReactNode } from "react";
 
 type SectionProps = ComponentPropsWithoutRef<"section"> & {
-  /** Rótulo pequeño en mono sobre el título (p. ej. "01 — Galería"). */
+  /** Número de ficha, p. ej. "02". */
+  index?: string;
+  /** Rótulo en mono junto al número (p. ej. "Tierra · EPIC"). */
   eyebrow?: string;
   title?: ReactNode;
+  /** Texto o enlace a la derecha del título (fuente, total…). */
+  aside?: ReactNode;
 };
 
-export function Section({ eyebrow, title, children, className = "", ...rest }: SectionProps) {
+/** Sección tipo ficha de catálogo: línea superior, rótulo en mono y título grande. */
+export function Section({ index, eyebrow, title, aside, children, className = "", ...rest }: SectionProps) {
   return (
     <section className={`mx-auto w-full max-w-page px-6 py-section sm:px-10 ${className}`} {...rest}>
-      {eyebrow && (
-        <p className="mb-4 font-mono text-xs uppercase tracking-[0.2em] text-dust">{eyebrow}</p>
+      {(index || eyebrow) && (
+        <div className="mb-8 flex items-baseline gap-4 border-t border-line pt-3">
+          {index && <span className="label text-sand">{index}</span>}
+          {eyebrow && <span className="label">{eyebrow}</span>}
+        </div>
       )}
-      {title && <h2 className="mb-10 text-title font-semibold text-sand">{title}</h2>}
+      {(title || aside) && (
+        <div className="mb-10 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+          {title && <h2 className="max-w-[18ch] text-title font-semibold text-sand">{title}</h2>}
+          {aside && <div className="text-sm text-dust sm:max-w-sm sm:text-right">{aside}</div>}
+        </div>
+      )}
       {children}
     </section>
   );

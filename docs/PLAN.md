@@ -11,10 +11,10 @@ al menos una interacción que no se vea en otros proyectos ("Tu día en Marte").
 
 ## Criterio de éxito (para jurado y demo)
 
-1. Primera impresión fuerte en los primeros 5 segundos (hero, tipografía, resplandor).
+1. Primera impresión fuerte en los primeros 5 segundos (titular, foto real, índice "Hoy").
 2. Datos reales y vivos: la galería muestra fotos del sol más reciente.
 3. Una interacción memorable (`/my-sol`).
-4. Funciona el día de la demo aunque NASA falle (modo respaldo).
+4. Si una API de NASA falla el día de la demo, solo esa sección muestra "no disponible" (D10).
 5. Rápido, accesible y responsive.
 
 ## Fases
@@ -33,9 +33,9 @@ al menos una interacción que no se vea en otros proyectos ("Tu día en Marte").
 
 ### Fase 1 — Cimientos visuales (1 jornada)
 - [x] Tokens de color, tipografía y espaciado en `globals.css` (`@theme`).
-- [x] Componentes base: `Section`, `Button`, `Chip`, `GlowBackground` (manchas + grano).
+- [x] Componentes base: `Section`, `Button`, `Chip` (el `GlowBackground` original se retiró en la Fase 2b).
 - [x] Layout global: cabecera mínima, pie con créditos de NASA.
-- [x] Portada con hero estático (título grande + resplandor + una imagen real).
+- [x] Portada con hero estático (título grande + una imagen real).
 
 Código escrito 2026-12-10; falta verlo en `npm run dev`.
 
@@ -46,13 +46,22 @@ Código escrito 2026-12-10; falta verlo en `npm run dev`.
 - [x] `lib/nasa/mars-feed.ts`: fetch, timeout, reintento y normalización a `MarsPhoto`. Dos formas
       de respuesta: listado general (`total_results`) y por sol (`&sol=N`, `num_images`).
 - [x] `lib/nasa/image-library.ts` con consultas curadas.
-- [x] `scripts/make-snapshot.mts` (`npm run snapshot`) + `data/snapshot/snapshot.json` + `lib/nasa/fallback.ts`.
-      ⚠ El snapshot actual es mínimo (5 fotos, de los fixtures): ejecutar `npm run snapshot` en una máquina con acceso a NASA.
+- [x] ~~Snapshot de respaldo~~ → retirado el 2026-12-11 (D10: no se guarda contenido de NASA).
 - [x] `api/health/route.ts`.
 - [x] Tests unitarios de los normalizadores con respuestas guardadas como fixtures (Vitest, `npm test`: 35 tests).
 
-**Hecho cuando:** con la red cortada (o NASA simulada caída) las funciones devuelven el snapshot
-con `origin: "snapshot"`.
+**Hecho cuando:** con NASA caída las funciones devuelven `{ status: "unavailable" }` y la página
+sigue cargando con el aviso en la sección afectada.
+
+### Fase 2b — Estilo "catálogo científico" + Tierra, Luna y eventos (hecha 2026-12-11)
+- [x] Quitar snapshot, `fallback.ts`, script y `GlowBackground`; `lib/nasa` devuelve `Live<T>`.
+- [x] Nuevo estilo plano (ARCHITECTURE §10): tokens, `Section` numerada, `DataList`, `Unavailable`.
+- [x] Clientes con caché: `epic.ts`, `eonet.ts`, `moon.ts` + `normalize-earth.ts` con tests.
+- [x] Portada con índice "Hoy" (soles, Luna, Tierra, eventos) y secciones de Tierra, Luna y eventos.
+- [x] `/earth` (último día de EPIC) y `/events` (eventos abiertos de EONET, 30 días).
+- [x] `/api/health` con las seis fuentes.
+
+**Hecho cuando:** `npm test`, `tsc` y `next build` pasan y en Vercel las tres fuentes nuevas cargan.
 
 ### Fase 3 — Galería (1–1,5 jornadas)  ← **MVP termina aquí**
 - [ ] `/gallery` con filtros por rover, cámara y sol (en la URL vía `searchParams`).
@@ -75,31 +84,37 @@ con `origin: "snapshot"`.
 - [ ] `/missions/[rover]`: ficha, fechas, instrumentos, fotos destacadas de la Image Library.
 - [ ] `/about`: fuentes, licencias, cómo se construyó.
 
+### Fase 5b — Supabase, solo referencias (opcional, si suma a la competencia)
+Coherente con D10: Supabase **nunca** guarda fotos ni copias de respuestas de NASA.
+- [ ] Auth anónima + tabla `favorites (user_id, source, nasa_id, rover, sol, saved_at)` con RLS:
+      se guarda el ID y la foto se vuelve a pedir a NASA al mostrarla.
+- [ ] "Comparte tu sol": tabla `shared_sols (slug, date, rover, sol)`; la página compartida
+      consulta el feed en vivo con esos datos.
+- [ ] Realtime Presence: "N personas explorando el sol X ahora" (no guarda nada).
+
 ### Fase 6 — Pulido y entrega (1 jornada)
 - [ ] Animaciones sutiles + `prefers-reduced-motion`.
 - [ ] Revisión de accesibilidad y de rendimiento (Lighthouse en móvil).
 - [ ] Metadata, Open Graph, favicon, textos finales.
-- [ ] Despliegue en Vercel y prueba con la red de NASA bloqueada.
+- [ ] Despliegue en Vercel y prueba con una fuente de NASA caída (debe verse "no disponible" solo ahí).
 - [ ] Guion de demo de 2–3 minutos y capturas.
 
 ## Riesgos y mitigación
 
 | Riesgo | Prob. | Impacto | Mitigación |
 |---|---|---|---|
-| NASA no responde el día de la demo | Media (ya hubo 404 y 503) | Alto | Snapshot + `/api/health` + probar antes |
+| NASA no responde el día de la demo | Media (ya hubo 404 y 503) | Alto | Caché de Next (sirve lo último mientras revalida) + `/api/health` + secciones independientes con "no disponible" |
 | Filtros del feed no documentados | Alta | Medio | Filtrar en servidor; Fase 0 lo resuelve |
 | Next 16 cambia APIs de caché | Media | Medio | Leer la doc en Fase 0; aislar en `lib/nasa` |
 | Imágenes pesadas = sitio lento | Media | Medio | Variantes `small/medium`, `sizes`, lazy |
 | Exceso de alcance | Alta | Alto | Cortar desde la Fase 5/6 hacia arriba |
-| Aspecto genérico "de IA" | Media | Alto | Un solo adorno (resplandor), tipografía grande, revisar contra referencias |
+| Aspecto genérico "de IA" | Media | Alto | Estilo plano "catálogo científico" (D11), sin degradados; la foto manda |
 
-## Referencias visuales ya recopiladas
+## Referencias visuales
 
-Monopo Saigon (color en movimiento sobre oscuro), Lumen Atlas (superficies casi negras con
-degradado), guías de aurora gradient (2–4 manchas + grano), y el minimalismo monocromo de Grok como
-base. Ver la conversación original; al elegir nombre y paleta final, guardar aquí los enlaces
-definitivos.
+Dirección "catálogo científico" (ARCHITECTURE §10): fichas de archivo, catálogos de museo y
+publicaciones científicas. Las referencias de degradados (aurora, Lumen Atlas) quedaron descartadas.
 
 ## Siguiente paso inmediato
 
-Ejecutar la **Fase 0**. Antes de empezar, confirmar D4–D7 de `ARCHITECTURE.md` §13.
+Fase 3 (galería). Siguen abiertas D4–D7 de `ARCHITECTURE.md` §13.

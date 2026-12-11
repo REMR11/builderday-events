@@ -1,0 +1,45 @@
+{
+  "title": "EONET Events",
+  "events": [
+    {
+      "id": "EONET_100",
+      "title": "Wildfire  near Example, Chile",
+      "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_100",
+      "closed": null,
+      "categories": [{ "id": "wildfires", "title": "Wildfires" }],
+      "sources": [{ "id": "IRWIN", "url": "https://example.org/fire/100" }],
+      "geometry": [
+        { "magnitudeValue": 1200, "magnitudeUnit": "acres", "date": "2026-12-09T14:00:00Z", "type": "Point", "coordinates": [-71.5, -35.2] },
+        { "magnitudeValue": 800, "magnitudeUnit": "acres", "date": "2026-12-07T10:00:00Z", "type": "Point", "coordinates": [-71.6, -35.1] }
+      ]
+    },
+    {
+      "id": "EONET_200",
+      "title": "Tropical Cyclone Example",
+      "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_200",
+      "closed": null,
+      "categories": [{ "id": "severeStorms", "title": "Severe Storms" }],
+      "sources": [{ "id": "JTWC", "url": "https://example.org/storm/200" }],
+      "geometry": [
+        { "magnitudeValue": 65, "magnitudeUnit": "kts", "date": "2026-12-10T06:00:00Z", "type": "Point", "coordinates": [130.1, 12.4] }
+      ]
+    },
+    {
+      "id": "EONET_300",
+      "title": "Iceberg A99",
+      "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_300",
+      "closed": null,
+      "categories": [{ "id": "seaLakeIce", "title": "Sea and Lake Ice" }],
+      "sources": [],
+      "geometry": [
+        { "magnitudeValue": null, "magnitudeUnit": null, "date": "2026-12-01T00:00:00Z", "type": "Polygon", "coordinates": [[[0, 0], [2, 0], [2, 2], [0, 2]]] }
+      ]
+    },
+    {
+      "id": "EONET_400",
+      "title": "Wildfire 2",
+      "categories": [{ "id": "wildfires", "title": "Wildfires" }],
+      "geometry": []
+    }
+  ]
+}
