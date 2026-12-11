@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { FavoriteButton } from "@/components/community/FavoriteButton";
 import { VoicePhotos } from "@/components/voice/VoicePhotos";
 import type { MarsPhoto } from "@/lib/nasa";
 
@@ -30,6 +31,16 @@ export function PhotoSheet({ photos, columns = "wide" }: { photos: MarsPhoto[]; 
     <ol className={`grid gap-px bg-line ${grid}`}>
       {photos.map((photo, i) => (
         <li key={photo.id} className="group relative bg-ink">
+          <FavoriteButton
+            favorite={{
+              source: photo.origin,
+              nasa_id: photo.id,
+              rover: photo.rover,
+              sol: photo.sol,
+              image_url: photo.sources.medium,
+              link: photo.link,
+            }}
+          />
           <a href={photo.link ?? photo.sources.full ?? photo.sources.large} title={photo.title}>
             <div className="relative aspect-square overflow-hidden">
               <Image

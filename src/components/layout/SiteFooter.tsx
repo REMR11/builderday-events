@@ -1,3 +1,6 @@
+import Link from "next/link";
+import { PresenceCount } from "@/components/community/PresenceCount";
+
 const sources = [
   { href: "https://mars.nasa.gov/", label: "mars.nasa.gov (imágenes crudas de los rovers)" },
   { href: "https://images.nasa.gov/", label: "NASA Image and Video Library" },
@@ -26,7 +29,13 @@ export function SiteFooter() {
             foto. Este sitio no guarda copias: todo se pide a las APIs al visitar la página.
           </p>
         </div>
-        <p className="label self-end">Sitio no oficial · sin afiliación con NASA</p>
+        <div className="flex flex-col gap-3 self-end sm:items-end">
+          <PresenceCount />
+          <Link href="/favorites" className="label hover:text-sand">
+            Tus favoritos ★
+          </Link>
+          <p className="label">Sitio no oficial · sin afiliación con NASA</p>
+        </div>
       </div>
     </footer>
   );
