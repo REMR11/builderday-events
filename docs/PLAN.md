@@ -86,11 +86,10 @@ sigue cargando con el aviso en la sección afectada.
 
 ### Fase 5b — Supabase, solo referencias (opcional, si suma a la competencia)
 Coherente con D10: Supabase **nunca** guarda fotos ni copias de respuestas de NASA.
-- [ ] Auth anónima + tabla `favorites (user_id, source, nasa_id, rover, sol, saved_at)` con RLS:
-      se guarda el ID y la foto se vuelve a pedir a NASA al mostrarla.
-- [ ] "Comparte tu sol": tabla `shared_sols (slug, date, rover, sol)`; la página compartida
-      consulta el feed en vivo con esos datos.
-- [ ] Realtime Presence: "N personas explorando el sol X ahora" (no guarda nada).
+Código hecho el 2026-12-11 (ver `docs/SUPABASE.md`); falta crear el proyecto y cargar las claves.
+- [x] Auth anónima + tabla `favorites` con RLS: se guarda el ID y la foto se vuelve a pedir a NASA.
+- [x] "Comparte tu sol": tabla `shared_sols (slug, day, tz_minutes)`; `/s/[slug]` lleva a `/my-sol`.
+- [x] Realtime Presence: "N explorando ahora" en el pie (no guarda nada).
 
 ### Fase 6 — Pulido y entrega (1 jornada)
 - [ ] Animaciones sutiles + `prefers-reduced-motion`.

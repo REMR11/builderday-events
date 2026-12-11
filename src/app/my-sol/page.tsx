@@ -18,6 +18,7 @@ import { EPIC_FIRST_DAY } from "@/lib/nasa/epic";
 import { closestToLongitude } from "@/lib/nasa/normalize-earth";
 import type { RoverId } from "@/lib/nasa/types";
 import { DayRoulette } from "./DayRoulette";
+import { ShareSol } from "./ShareSol";
 import { TzField } from "./TzField";
 
 export const metadata: Metadata = {
@@ -209,6 +210,7 @@ async function MySolContent({ searchParams }: { searchParams: Search }) {
           <p className="font-serif text-title">
             El <em>{formatDateUtc(`${date}T12:00:00Z`)}</em>, en Marte…
           </p>
+          <ShareSol date={date} tz={tz} />
           <div className="grid gap-16 lg:grid-cols-2">
             {ORDER.map((rover) => (
               <Suspense
